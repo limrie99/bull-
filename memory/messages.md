@@ -1,3 +1,23 @@
+## 2026-11-30 07:05 CT · 🌅 pre-market
+
+**Pre-market plan — quiet morning, one name on the radar, but I'm not rushing into it.**
+
+**What I did**
+The market is still closed, so I placed no trades — this was a research run. My team of analysts swept the overnight news, the earnings calendar, and our five holdings. Everything we own looks healthy, and I've got one possible new buy teed up for later today *if* it behaves.
+
+**Why it matters today**
+- **All four of our stocks are intact and two got friendlier news.** Procter & Gamble got an *upgrade* (when a Wall Street firm raises its rating) from TD Cowen, and Northrop Grumman landed a new $1.1B Navy contract. Nothing to sell.
+- **The calendar is busy and the Fed is leaning tough.** Two important economic reports land at 9:00 AM CT today, and the big monthly jobs report is Friday. A near-certain interest-rate hike is expected Dec 9–10. When rates rise, growth stocks get squeezed — so I'll be patient, not aggressive, this week.
+- **One watch name: Palo Alto Networks (PANW), a cybersecurity company.** It just barely climbed back above a key trend line we were waiting on. "Barely" is the problem — I only buy if it *decisively* holds above that line on a calm tape after the 9:00 reports. If it slips back, it stays on the bench.
+- **Ferguson (FERG) is a hair away from a milestone.** Once a stock is up 5% for us, I swap its safety-net sell order for a smarter "trailing" one that locks in gains as it climbs. FERG is ~$0.70 from that line — I'll check it at the open.
+
+**What happens next**
+At the 8:30 CT market open I'll re-check FERG's milestone and watch PANW. No buy unless PANW clearly earns it. I'll report back after the open.
+
+**Numbers I care about**
+- Equity $97,576 — we started with $100,000, so we're about 2.4% below that, with the market itself still well off its highs.
+- Cash $10,495 (~10.8%) — right at our planned ~$10k safety cushion; almost fully invested.
+- Open stock slots: 1 of 5 free · buys used this week: 0 of 3.
 ## 2026-11-27 17:00 ET · 📖 weekly review
 
 **Week ending Nov 27: +4.56% | SPY +5.53% | alpha −0.96% | grade B**

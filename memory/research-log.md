@@ -1,3 +1,46 @@
+# 2026-11-30 ~07:05 ET — PRE-MARKET (Mon, normal full session) · Opus 4.8 · NO TRADES
+
+**Clock gate.** `market_clock.py --slot pre-market --claim --owner pre-market` → **status DUE** (New York 07:03 EST, 3.7 min into the 7:00 AM ET window; winter cron `0 12 UTC` = real ring, not an early summer alarm), **claim CLAIMED** (owner pre-market, date 2026-11-30, no competing claim). Alpaca `/v2/clock` **is_open=false** (next_open 2026-11-30 09:30, next_close 16:00 ET) → market closed, research only, NO TRADES. 4 required keys non-empty; EQUIBLES empty (skip). Inbox **no Pending**; Astra **no proposals**.
+
+**Live Alpaca @ pre-market.** Equity **$97,576.21**; last_equity $97,475.95; cash $10,495.23 (10.76%); long_mv ~$87,081; status ACTIVE, trading_blocked false. Positions 5; **open-orders exactly 4** (FERG hard 232.61 `ea91d0f9`; NOC hard 506.26 `59a67c62`; RSG trail 231.111 `135c200e`; PG trail 157.104 `272e2864`); SPY 59 unencumbered. Marks are Friday 13:00 ET half-day closes (market still shut): FERG 261.91 (+4.71%), NOC 560.00 (+2.87%), PG 173.33 (+17.07%), RSG 253.26 (+16.17%), SPY 729.95 (−3.92%). Conviction sleeve **4/5 — one open slot.** Weekly conviction buys **0/3** (new week 11/30–12/04).
+
+**4-agent fan-out on Perplexity sonar-pro (all 4 returned). Feeds flagged future-dating/reliability noise → levels directional, verify live at open.**
+
+## Market context
+- **Regime: cautiously risk-on this morning, structurally DEFENSIVE underneath → STAND-DOWN day for fresh conviction buys.** Futures green (ES ~+0.64%, NQ ~+0.87%, Dow ~+0.30%; tech leading), Asia firm (Nikkei +1.55%, Hang Seng +0.48%). BUT 10Y ~4.95% (near cycle highs), 2Y ~4.70%, DXY ~104.2 firm, gold ~$3,683, oil WTI ~$84 / Brent ~$96.
+- **Rate backdrop caps upside.** Dec 9–10 FOMC: a 25bp HIKE is ~99% priced (CME FedWatch) — effectively a done deal; the risk is in the dot plot / 2027 guidance tone, not the Dec move.
+- **Data gauntlet this week (all ET, binaries flagged):** MON 11/30 — 9:45a Chicago PMI, **10:00a ISM Manufacturing (HIGH/binary)**, **10:00a JOLTS (HIGH/binary)**. WED 12/2 — 8:15a ADP, **10:00a ISM Services (HIGH/binary)**. **FRI 12/4 — 8:30a November NFP (VERY HIGH, the week's biggest binary)**, 10:00a UMich. Takeaway: do NOT initiate fresh single-name beta into the 10:00a ISM/JOLTS prints today, and be cautious committing fresh risk ahead of Friday payrolls into a hawkish Fed.
+
+## Portfolio watch (all 4 theses INTACT — zero sell signals)
+- **FERG** INTACT — no new material news 11/27–11/30; BofA Buy PT $320 reiterated (11/18/26), Citi Buy (10/27), consensus OW avg PT ~$291 (data refresh 11/30). **★ +5% conversion watch:** closed +4.71% ($261.91), ~$0.72 under the +5% line (~$262.63). If it prints ≥$262.63 at/after the open, **convert the −7% hard stop (232.61 `ea91d0f9`) → 10% trailing stop** — this is the market-open routine's top task.
+- **NOC** INTACT (constructive) — Navy $1.13B E-130J TACAMO contract-mod (11/25) + ~$1.6B PAC-3; rose ~1% 11/27 in a defense rally; analyst reiterated Buy PT $635 (11/27), flagged B-21 fixed-price execution as the watch-item (not new). Convert at +5% (~$571.59); now +2.87%, not close.
+- **PG** INTACT (strengthening) — **★ TD Cowen UPGRADE Hold→Buy, PT $180→$193 (11/30)**; BNP PT $189→$197 (11/25). +17.07%, 10% trailing floor 157.104 well above entry. HOLD winner.
+- **RSG** INTACT — quiet; Bernstein Hold $230 (11/24, snapshot-refreshed, not a new action). +16.17%, trailing floor 231.111. HOLD winner.
+- **SPY floor** −3.92% ($729.95), no stop by design, ~44% of book. It IS the benchmark.
+- Shutdown/defense-budget status could NOT be confirmed resolved — treat as unverified, not a thesis risk.
+
+## Buy candidates (signals matched + conviction)
+- **★ PANW (Palo Alto Networks, cybersecurity software, beta ~1.1–1.2, NON-DEFENSIVE) — Conviction ~75–77 (B+), the lead CONDITIONAL gate-clearer for market-open.** Signals: #1 (recent beat+raise + raised FY guide), #3 (secular cybersecurity), #4 (KeyBanc OW $450, Phillip Securities Buy $418), #6 now **borderline-met** — price ~$366.76 vs 50-day ~$366.01 = **JUST reclaimed (~0.2% above), MARGINAL not decisive.** Entry looks clean (not extended, not a knife-catch) but the reclaim is thin. **BUY CONDITION for market-open: confirm LIVE on Alpaca that PANW is holding DECISIVELY above ~$367 on a SETTLED post-10:00a tape (after the ISM/JOLTS reaction) AND re-score Conviction ≥70 AND it's not slipping back under the 50-day. If it slips under, STAND DOWN and keep it on the watchlist.** Sizing: ≤B+ band (10–15%); not acutely rate-vetoed (software but not the SNPS >70x-P/E long-duration bucket) — still, honor the stand-down discipline and do NOT chase a thin reclaim into the 10a prints. Fund via a small SPY trim if cash would dip under the cushion; −7% hard GTC stop at the actual fill.
+- **DELL (tech/AI servers, beta ~1.44, NON-DEFENSIVE) — ~60–63 (B)**: 2 signals (#1 big beat+raise 11/24–25 — EPS $9.45, rev $54.9B, FY27 rev guide →$202B/AI-server →$78B; #3 secular AI-infra) BUT #6 FAILS — ~$316.96 still BELOW its 50-day → not clean / knife-catch risk. **WATCH — needs a 50-day reclaim.**
+- **Fresh beat+raise (clean of blackout, below gate): ADSK, BBY, ZM** — ADSK rev beat but shares slipped; BBY (~55, weak/mixed consumer-electronics tailwind, no fresh upgrade); ZM beat+raise but no 2nd clean signal / no secular edge. All below the 2-signal + ≥70 gate → not actionable.
+- **HPE — BLOCKED (reports ~12/3, inside the 3-day earnings blackout).** The "already beat+raised" scout hit was a hallucination — it is PRE-earnings. Revisit after the 12/3 print.
+
+## Earnings blackout (OFF-LIMITS for new buys, within 3 trading days)
+- **CRM, NTAP, MRVL, OKTA + MDB, SNOW, NTSK** — all report Tue 12/1 or Wed 12/2 (third-party calendars conflict on the exact day/order — one clustering has NTAP/MRVL/OKTA/MDB Tue 12/1 AMC and CRM/SNOW/NTSK Wed 12/2 AMC; dates are estimates, not IR-confirmed, but every one reports within 3 trading days either way, so all stay blacked out). **HPE** ~12/3 also blacked out.
+- No large-cap reliably confirmed reporting TODAY (Mon 11/30).
+
+## Sell candidates
+- **NONE.** All four conviction theses INTACT; no −7% breach, no thesis break, no guidance cut, no downgrade, no litigation, no exec departure. Zero stops fired. SPY sleeve no stop by design.
+
+## Handoff → market-open (Mon 2026-11-30, 09:30 ET)
+- **Clock gate first:** `market_clock.py --slot market-open --claim --owner market-open`; confirm `/v2/clock` is_open=true before any order.
+- **★ TOP TASK — FERG +5% conversion:** check FERG live. If it prints ≥~$262.63, cancel the −7% hard stop (232.61 `ea91d0f9`) and place a 10% trailing stop (qty 44, GTC). NOC convert at +5% (~$571.59) — not close.
+- **PANW is the ONE conditional buy:** only if it holds DECISIVELY above ~$367 on a settled post-10:00a tape AND re-scores ≥70. **Do NOT buy into the 10:00a ISM/JOLTS prints; do NOT chase a thin reclaim.** If it confirms: ≤B+ sizing (10–15%), fund via small SPY trim if needed, −7% hard GTC at fill. Macro regime is a stand-down for fresh beta — the bar is higher today.
+- **No other stock buy planned.** DELL below-trend (wait for 50-day reclaim); HPE blacked out; others below gate. One slot stays open.
+- **SPY same-day sweep (standing):** run `spy_floor.py`; cash $10,495.23 is ~$495 above the $10k cushion (<1 SPY share) → expect `action: none` unless a stop or a trim frees cash. If a PANW buy needs funding, trim SPY first.
+- **Daily loss cap** still blocks buys on a day down >3% intraday.
+
+---
 # 2026-11-27 ~16:00 ET — MARKET CLOSE (Fri, BLACK FRIDAY HALF-DAY, closed 13:00 ET) · Opus 4.8 · NO TRADES
 
 **Clock gate.** Summer UTC alarm `0 20` rang early (20:02 UTC = 15:02 ET EST) → `market_clock.py --slot market-close` returned **status EARLY (exit 4)**, 57 min before the 16:00 ET anchor (the daylight-saving miss — did NOT treat as the close, did NOT shift the cron). Ran `--wait` (backgrounded, slept ~57 min to 16:00 ET); at 16:00 ET New York time → **status DUE**. Alpaca `/v2/clock` **is_open=false** (half-day bell already rang at 13:00 ET; next_open 2026-11-30 09:30, next_close 2026-11-30 16:00) → re-ran with `--clock-is-open false --next-close 2026-11-30T16:00` → exchange="The bell has rung… scorecard can run". `--claim --owner market-close` → **CLAIMED** (no competing winter-alarm claim; prior claims only pre-market + market-open). Claim pushed `HEAD:main` (d99bb20→6926192) BEFORE the scorecard. 4 required keys non-empty; EQUIBLES empty (skip). Inbox **no Pending**; Astra **no proposals**.

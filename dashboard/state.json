@@ -1,15 +1,15 @@
 {
-  "last_update": "2026-11-27 17:00 ET",
-  "last_routine": "weekly-review",
+  "last_update": "2026-11-30 07:05 ET",
+  "last_routine": "pre-market",
   "mode": "paper",
-  "equity": 97514.04,
+  "equity": 97576.21,
   "cash": 10495.23,
-  "day_pl": 978.74,
-  "day_pl_pct": 1.01,
-  "week_pl_pct": 4.56,
-  "spy_week_pct": 5.53,
-  "alpha_week_pct": -0.96,
-  "week_grade": "B",
+  "day_pl": null,
+  "day_pl_pct": null,
+  "week_pl_pct": null,
+  "spy_week_pct": null,
+  "alpha_week_pct": null,
+  "week_grade": null,
   "positions": [
     {
       "symbol": "FERG",
@@ -23,32 +23,32 @@
       "symbol": "NOC",
       "qty": 18,
       "avg_cost": 544.37,
-      "current": 561.47,
-      "pl_pct": 3.14,
+      "current": 560.0,
+      "pl_pct": 2.87,
       "stop": 506.26
     },
     {
       "symbol": "PG",
       "qty": 65,
       "avg_cost": 148.06,
-      "current": 172.84,
-      "pl_pct": 16.74,
+      "current": 173.33,
+      "pl_pct": 17.07,
       "stop": 157.104
     },
     {
       "symbol": "RSG",
       "qty": 44,
       "avg_cost": 218.0,
-      "current": 253.23,
-      "pl_pct": 16.16,
+      "current": 253.26,
+      "pl_pct": 16.17,
       "stop": 231.111
     },
     {
       "symbol": "SPY",
       "qty": 59,
       "avg_cost": 759.746,
-      "current": 729.01,
-      "pl_pct": -4.05,
+      "current": 729.95,
+      "pl_pct": -3.92,
       "stop": null
     }
   ],
@@ -120,6 +120,12 @@
   ],
   "latest_messages": [
     {
+      "ts": "2026-11-30 07:05 ET",
+      "routine": "pre-market",
+      "headline": "Pre-market plan — quiet morning, one watch name (Palo Alto), but a high bar into a busy data week",
+      "body": "No trades (market closed; research run). All four holdings healthy and two got friendlier news — P&G got an upgrade from TD Cowen ($193 target) and Northrop landed a new $1.1B Navy contract. The backdrop is cautious: rates are near cycle highs, a December rate hike is ~99% expected, and two important economic reports land at 9 AM CT today with the big jobs report Friday — so I'll be patient, not aggressive. One possible buy: Palo Alto (cybersecurity) just barely climbed back above a key trend line; I only buy if it holds that line decisively on a calm tape, otherwise it stays on the bench. Ferguson is ~$0.70 from the +5% level where I upgrade its stop to a trailing one — I'll check at the open. Equity $97,576, cash $10,495 (~11%), 0/3 weekly buys, one slot open."
+    },
+    {
       "ts": "2026-11-27 17:00 ET",
       "routine": "weekly-review",
       "headline": "Week ending Nov 27: +4.56% | SPY +5.53% | alpha −0.96% | grade B",
@@ -160,12 +166,6 @@
       "routine": "midday",
       "headline": "Midday: steady, no changes — the morning inflation scare has nearly fully faded; we're ~flat and beating the market by +1.1% today",
       "body": "Hotter-than-expected PCE inflation dropped the market ~2.5% at the open, but by lunchtime it climbed most of the way back and we're essentially flat (−$67, −0.07%) vs the S&P 500 down −1.17%. No trades: no stop is near, nothing hit +5% to upgrade its stop, and no thesis broke. Deere's earnings today missed on profit (farm-equipment specific) but management flagged strong construction, infrastructure, and data-center demand — good for Ferguson, so I'm holding with confidence. Ahead for the week too. Full wrap at the close; markets closed Thursday, half-day Friday."
-    },
-    {
-      "ts": "2026-11-25 09:33 ET",
-      "routine": "market-open",
-      "headline": "Open: no trades — hot inflation report dropped the market ~2.5%, our calmer book down just 1.1% and beating it by +1.4%",
-      "body": "October PCE inflation came in hotter than expected, making the Fed more likely to keep rates high — the market opened sharply lower. I didn't buy into the scared tape (Palo Alto still below its $367 line). No stops fired; all four theses are intact. Our defensive names (PG +17%, RSG +16%) and cash cushion cut the drop by more than half, nudging us back ahead for the week. Re-check at midday with Deere's earnings as a Ferguson health-check. 0/3 weekly buys, one slot open."
     }
   ]
 }
