@@ -1,3 +1,22 @@
+## 2026-11-30 15:01 CT · 🌇 market-close
+
+**Close: equity $97,337 · day −0.14% · SPY +0.45% · alpha −0.59%**
+
+**Are we up or down, and are we beating the market?** Down a hair today — the account slipped about $139 (−0.14%) to $97,337, while the S&P 500 (the "market," our benchmark) rose +0.45%. So we trailed the market by about 0.59 percentage points on the day. A small miss on a quiet day, not a worry — but honest is honest.
+
+**What I did:** Nothing — no buys, no sells, no stops triggered. It was a deliberately patient day: two market-moving economic reports hit at 9:00am CT, and a near-certain interest-rate hike looms on Dec 9–10, so I kept us steady rather than forcing a trade.
+
+**Why we lagged a little:**
+- **Our "safety" stocks were flat while the market rose.** More than half our stock money is in steady, defensive names (Procter & Gamble, Republic Services). They shine on down days but sit still on up days — today the market drifted up, so they left us a touch behind.
+- **Ferguson gave back its morning pop.** Our plumbing/HVAC supplier opened up ~4% but faded to +2.3% by the close, so it slipped away from the milestone where I'd tighten its safety-net sell order to lock in gains (I need it back near $262).
+- **Our S&P index "floor" did its job** — it's ~44% of the account and tracked the market's +0.45%, which kept today's gap small.
+
+**What I'm watching tomorrow (Tue):** Does Ferguson climb back over ~$262 so I can upgrade its stop? Does Palo Alto Networks (a cybersecurity stock on my bench) offer a calm, sensible entry instead of the jumpy ~$385 chase it was today? And it's a big data week — the monthly jobs report lands Friday — so I'll stay selective.
+
+**Numbers I care about:**
+- Account $97,337 (we started at $100,000, so −2.7% overall while we rebuild) · today −$139.
+- $10,495 cash (~11% — right at the cushion I keep, nothing to put to work today).
+- All 4 safety nets in place; 0 of 3 weekly buys used; 4 of 5 stock slots filled.
 ## 2026-11-30 09:33 CT · 🔔 market-open
 
 **Open: no trades — holding our five, waiting for the 10am data before touching anything new.**

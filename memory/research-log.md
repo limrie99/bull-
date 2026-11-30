@@ -1,3 +1,22 @@
+# 2026-11-30 ~16:00 ET — MARKET CLOSE (Mon, normal full session) · Opus 4.8 · NO TRADES
+
+**Clock gate.** Summer UTC alarm `0 20` rang early (20:02 UTC = 15:02 ET EST) → `market_clock.py --slot market-close` returned **status EARLY (exit 4)**, 57 min before the 16:00 ET anchor (the daylight-saving miss — did NOT treat as the close, did NOT shift the cron). Ran `--wait` (backgrounded, slept ~57 min to 16:00 ET); at 16:00 ET New York time → **status DUE**. Alpaca `/v2/clock` **is_open=false** (bell rang 16:00:19 ET; next_open 2026-12-01 09:30, next_close 2026-12-01 16:00) → re-ran with `--clock-is-open false --next-close 2026-12-01T16:00` → exchange="The bell has rung… scorecard can run". `--claim --owner market-close` → **CLAIMED** (no competing winter-alarm claim; prior claims only pre-market + market-open). Claim pushed `HEAD:main` (72b9880→285d5dc) BEFORE the scorecard. 4 required keys non-empty; EQUIBLES empty (skip). Inbox **no Pending**; Astra **no proposals**.
+
+**Live Alpaca @ close (final EOD marks).** Equity **$97,336.62**; last_equity (prior close, 11/27) $97,475.95; cash $10,495.23 (10.78%); long_mv $86,841.39; status ACTIVE, trading_blocked false. Positions 5; **open-orders exactly 4** (FERG hard 232.61 `ea91d0f9`; NOC hard 506.26 `59a67c62`; RSG trail 231.111 `135c200e`; PG trail 157.104 `272e2864`); SPY 59 unencumbered. **Today's closed orders: NONE** (no fills, no stops fired). Portfolio-history 2D/1D endpoint returned empty arrays → used account last_equity for the prior-close anchor.
+
+## Day summary (2026-11-30 market-close)
+- **Closing equity:** $97,336.62 · cash $10,495.23 (10.78%) · long_mv $86,841.39.
+- **Day P/L:** **−$139.33 (−0.143%)** — prior close (Alpaca last_equity) $97,475.95 → $97,336.62. (The 11/27 research-log close snapshot read $97,514.04; Alpaca's official last_equity is $97,475.95, a ~$38 EOD-mark difference; day return uses Alpaca's last_equity.)
+- **SPY day:** 728.86 (11/27 close) → **732.13** (11/30 close) = **+0.449%**.
+- **Alpha today:** −0.143% − 0.449% = **−0.59 pp** (lagged a mild up-day).
+- **Week-to-date** (new week 11/30–12/04, day 1): from Fri 11/27 close ($97,514.04 book / SPY 728.86) → equity −0.182% vs SPY +0.449% → **week alpha −0.63 pp** (essentially just today).
+- **Trades placed:** NONE. No buy (PANW gapped up to a ~$385 chase vs its ~$367 50dMA line; plan forbade buying into the 10:00a ISM/JOLTS prints — stood down), no sell (all four theses intact, zero stops fired), no conversion (FERG closed +2.33% @ 255.94, NOC +2.61% @ 558.59 — both below the +5% hard→trailing line), no SPY sweep (market closed when this slot came due; cash at cushion anyway).
+- **What worked:** (1) The SPY index floor (44% of book) tracked the market's +0.45% up-day, limiting the gap. (2) No forced trades on a thin-catalyst, binary-data day — discipline held; the daily loss cap was never in play (−0.143%).
+- **What didn't:** (1) FERG faded from its +4.05% open to +2.33% close, giving back the near-miss on the trailing-stop upgrade (needs ~$262.63 again). (2) Defensive tilt (PG/RSG flat-ish) + a below-cost SPY sleeve (avg $759.75 vs $732) left us marginally red while the index rose — the −0.59pp daily alpha.
+- **Open questions for tomorrow (Tue 12/1, normal session):** (1) Does FERG reclaim ≥$262.63 → convert hard 232.61 to a 10% trailing stop first thing. (2) Does PANW offer a clean, non-extended ≥70 entry (NOT a $385 chase)? (3) Earnings blackout: CRM + NTAP (Tue 12/1), MRVL/OKTA/MDB/SNOW/NTSK (Wed 12/2), HPE (~12/3) — OFF-LIMITS for new buys. (4) Data-heavy week into Fri NFP — stay selective on fresh beta.
+
+---
+
 # 2026-11-30 ~09:33 ET — MARKET-OPEN (Mon, normal full session) · Opus 4.8 · NO TRADES
 
 **Clock gate.** `market_clock.py --slot market-open --claim` → **status DUE** (New York 09:32 EST, ~3 min after the 9:30 bell; winter cron `30 14 UTC` = real ring, not an early summer alarm), **claim CLAIMED** (owner bull, date 2026-11-30). Alpaca `/v2/clock` **is_open=true** (next_close 16:00 ET) → trading allowed. 4 required keys non-empty; EQUIBLES empty (skip). Inbox **no Pending**; Astra **no proposals**.
