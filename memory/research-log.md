@@ -1,3 +1,24 @@
+# 2026-11-30 ~09:33 ET — MARKET-OPEN (Mon, normal full session) · Opus 4.8 · NO TRADES
+
+**Clock gate.** `market_clock.py --slot market-open --claim` → **status DUE** (New York 09:32 EST, ~3 min after the 9:30 bell; winter cron `30 14 UTC` = real ring, not an early summer alarm), **claim CLAIMED** (owner bull, date 2026-11-30). Alpaca `/v2/clock` **is_open=true** (next_close 16:00 ET) → trading allowed. 4 required keys non-empty; EQUIBLES empty (skip). Inbox **no Pending**; Astra **no proposals**.
+
+**Account (live 09:33 ET).** Equity $97,545.06; last_equity $97,475.95 → intraday **+$69.11 (+0.07%)**, far above the −3% daily loss cap (not hit). Cash $10,495.23 (10.76%); long_mv $87,049.83; status ACTIVE, trading_blocked false. Buying_power $285,720.44 is margin — not used.
+
+**Positions (live).** FERG 44 @250.12 px260.25 **+4.05%** mv$11,451.00; NOC 18 @544.37 px557.40 +2.40% mv$10,033.29; PG 65 @148.06 px172.99 +16.84% mv$11,244.35; RSG 44 @218.00 px252.63 +15.88% mv$11,115.72; SPY 59 @759.746 px732.23 −3.62% mv$43,201.57. Open orders verified **exactly 4** (FERG hard 232.61 `ea91d0f9`; NOC hard 506.26 `59a67c62`; PG trail floor 157.104 `272e2864`; RSG trail floor 231.111 `135c200e`); SPY 59 unencumbered.
+
+**Decision: NO TRADES.**
+- **FERG +5% conversion (pre-market's top task) — NOT triggered.** Entry 250.12 × 1.05 = **$262.63** conversion line. FERG opened at **$260.25 (+4.05%)**, below Friday's $261.91 and ~$2.38 under the line. Hard stop 232.61 stays as-is. Re-check at midday/close.
+- **NOC** +2.40% — far from its +5% line (~$571.59). No action.
+- **PANW — the one conditional buy — STOOD DOWN.** It is 09:33 ET, BEFORE the 10:00a ISM Mfg + JOLTS binary prints; the pre-market plan explicitly forbids buying into those prints and requires a SETTLED post-10a tape. Compounding: PANW last trade **$385.78** = a gap-up well above the ~$367 50dMA line (the "thin reclaim" has become a chase), on a wide/thin opening quote (bid 375 / ask 386.27 ≈ 3% spread = untradeable without a bad fill). Both the timing gate and the clean-entry test fail. Re-assess at midday on a settled tape; buy ONLY on a clean, non-extended ≥70 entry — do NOT chase ~$385.
+- **SPY same-day sweep.** `spy_floor.py --equity 97545.06 --cash 10495.23 --spy-price 732.23` → **action: none** ("cash already within one SPY share of the cushion"). cash_after $10,495.23, buffer $10,000, spy_target 89.75% (empty slots default to SPY). No sweep.
+- **Sell signals:** none. All 4 theses INTACT; no −7% breach, no thesis break, no guidance cut, downgrade, litigation, or exec departure.
+
+**Caps/state after run.** Sleeve 4/5 (one open slot). Weekly conviction buys 0/3 (week 11/30–12/04). Defensive 2/4 (PG, RSG) — room under the 2-of-5 cap. Cash 10.76% (at cushion). No Telegram push (no-trade market-open is not a push event).
+
+**Handoff → midday:** clock gate; FERG +5% conversion if ≥$262.63; PANW the one conditional buy on a settled post-10a tape (clean non-extended ≥70 only, not a chase near $385); confirm exactly 4 open orders; SPY sweep expect action:none.
+
+---
+
 # 2026-11-30 ~07:05 ET — PRE-MARKET (Mon, normal full session) · Opus 4.8 · NO TRADES
 
 **Clock gate.** `market_clock.py --slot pre-market --claim --owner pre-market` → **status DUE** (New York 07:03 EST, 3.7 min into the 7:00 AM ET window; winter cron `0 12 UTC` = real ring, not an early summer alarm), **claim CLAIMED** (owner pre-market, date 2026-11-30, no competing claim). Alpaca `/v2/clock` **is_open=false** (next_open 2026-11-30 09:30, next_close 16:00 ET) → market closed, research only, NO TRADES. 4 required keys non-empty; EQUIBLES empty (skip). Inbox **no Pending**; Astra **no proposals**.

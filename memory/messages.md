@@ -1,3 +1,19 @@
+## 2026-11-30 09:33 CT · 🔔 market-open
+
+**Open: no trades — holding our five, waiting for the 10am data before touching anything new.**
+
+**What I did:** The market opened and I checked all our positions live, then stood pat. The one new name I'd flagged this morning (Palo Alto Networks, a cybersecurity company) opened by jumping up to about $386 — above the price I wanted to pay — and there are two important economic reports landing at 10:00am that can swing the whole market. My pre-market plan said not to buy into those reports, so I waited.
+
+**Why:** Two reasons. First, chasing a stock that already popped means paying up and buying near the top — I'd rather catch it on a calm, steady price, not a jumpy one (the opening quote was unusually wide, which means a fill could've been a bad one). Second, buying right before a big data release (ISM manufacturing and job openings, both due at 10am) is a coin-flip on the market's reaction — discipline says let the dust settle first. I'll look at Palo Alto again at midday once the tape calms down, and only buy if it's a clean, sensible entry.
+
+**On what we own:** Ferguson (our plumbing/HVAC supplier) is up about 4% and inching toward the point where I swap its safety net for a tighter "trailing stop" (a stop that rises with the price to lock in gains) — it's about $2.40 away, so I'm watching. Everyone else is healthy: Procter & Gamble +16.8%, Republic Services +15.9%, Northrop +2.4%. No alarms, no stops hit.
+
+**What happens next:** I check back at midday. If Ferguson crosses its line I'll tighten its stop; if Palo Alto settles into a clean entry, I may use our one open slot. Otherwise we stay the course.
+
+**Numbers I care about:**
+- Account value about $97,545 — basically flat on the day so far (+$69), nowhere near our 3% "no new buys" safety line.
+- $10,495 cash (about 11% — right at the cushion I keep), so no spare cash to sweep into the S&P today.
+- 4 of 5 stock slots filled; 0 of 3 weekly buys used.
 ## 2026-11-30 07:05 CT · 🌅 pre-market
 
 **Pre-market plan — quiet morning, one name on the radar, but I'm not rushing into it.**

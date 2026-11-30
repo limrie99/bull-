@@ -1,8 +1,8 @@
 {
-  "last_update": "2026-11-30 07:05 ET",
-  "last_routine": "pre-market",
+  "last_update": "2026-11-30 09:33 ET",
+  "last_routine": "market-open",
   "mode": "paper",
-  "equity": 97576.21,
+  "equity": 97545.06,
   "cash": 10495.23,
   "day_pl": null,
   "day_pl_pct": null,
@@ -15,40 +15,40 @@
       "symbol": "FERG",
       "qty": 44,
       "avg_cost": 250.12,
-      "current": 261.91,
-      "pl_pct": 4.71,
+      "current": 260.25,
+      "pl_pct": 4.05,
       "stop": 232.61
     },
     {
       "symbol": "NOC",
       "qty": 18,
       "avg_cost": 544.37,
-      "current": 560.0,
-      "pl_pct": 2.87,
+      "current": 557.4,
+      "pl_pct": 2.4,
       "stop": 506.26
     },
     {
       "symbol": "PG",
       "qty": 65,
       "avg_cost": 148.06,
-      "current": 173.33,
-      "pl_pct": 17.07,
+      "current": 172.99,
+      "pl_pct": 16.84,
       "stop": 157.104
     },
     {
       "symbol": "RSG",
       "qty": 44,
       "avg_cost": 218.0,
-      "current": 253.26,
-      "pl_pct": 16.17,
+      "current": 252.63,
+      "pl_pct": 15.88,
       "stop": 231.111
     },
     {
       "symbol": "SPY",
       "qty": 59,
       "avg_cost": 759.746,
-      "current": 729.95,
-      "pl_pct": -3.92,
+      "current": 732.23,
+      "pl_pct": -3.62,
       "stop": null
     }
   ],
@@ -120,6 +120,12 @@
   ],
   "latest_messages": [
     {
+      "ts": "2026-11-30 09:33 ET",
+      "routine": "market-open",
+      "headline": "Open: no trades — holding our five, waiting for the 10am data before touching anything new",
+      "body": "A quiet, disciplined open. The one name I'd flagged — Palo Alto (cybersecurity) — gapped UP to ~$386 at the open, above the price I wanted, and two market-moving reports (ISM manufacturing + job openings) land at 10am. My plan said not to buy into those reports, so I waited; I'll reconsider Palo Alto at midday only if it settles into a clean, sensible entry (no chasing ~$385). No sell — zero stops fired, all four theses intact. Ferguson is +4.05%, ~$2.40 below the +5% line where I upgrade its stop to a trailing one — it opened a touch softer than Friday, so no upgrade yet. Equity $97,545 (+$69, basically flat on the day, nowhere near the −3% no-buy line), cash $10,495 (~11%, right at the cushion so no S&P sweep today), 4/5 slots filled, 0/3 weekly buys."
+    },
+    {
       "ts": "2026-11-30 07:05 ET",
       "routine": "pre-market",
       "headline": "Pre-market plan — quiet morning, one watch name (Palo Alto), but a high bar into a busy data week",
@@ -160,12 +166,6 @@
       "routine": "market-close",
       "headline": "Close: equity $96,450 · day +0.24% · SPY −0.30% · alpha +0.54% — a green finish, and we beat the market today",
       "body": "A quiet, disciplined green day. We finished up ~$228 (+0.24%) while the S&P 500 slipped −0.30%, so we beat the market by ~+0.54% today. This morning's hot-inflation scare (−2.5% at the open) fully reversed by the close; no trades — no stop near, nothing at +5% to upgrade, no thesis broke, and Ferguson firmed up on Deere's strong construction/data-center commentary. Honest note: the market out-rallied us late, so week-to-date we're +3.42% vs +3.77%, a hair behind. Closed Thursday (Thanksgiving), half-day Friday."
-    },
-    {
-      "ts": "2026-11-25 13:00 ET",
-      "routine": "midday",
-      "headline": "Midday: steady, no changes — the morning inflation scare has nearly fully faded; we're ~flat and beating the market by +1.1% today",
-      "body": "Hotter-than-expected PCE inflation dropped the market ~2.5% at the open, but by lunchtime it climbed most of the way back and we're essentially flat (−$67, −0.07%) vs the S&P 500 down −1.17%. No trades: no stop is near, nothing hit +5% to upgrade its stop, and no thesis broke. Deere's earnings today missed on profit (farm-equipment specific) but management flagged strong construction, infrastructure, and data-center demand — good for Ferguson, so I'm holding with confidence. Ahead for the week too. Full wrap at the close; markets closed Thursday, half-day Friday."
     }
   ]
 }
