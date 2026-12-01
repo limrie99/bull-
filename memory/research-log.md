@@ -47,6 +47,24 @@
 - **Calendar:** Tue 12/1 normal full session; data-heavy week into Fri NFP + Dec 9–10 FOMC. Blackout (new buys): NTAP/MRVL/OKTA/MDB (12/1), CRM/SNOW (12/2).
 
 ---
+# 2026-12-01 ~16:00 ET — MARKET CLOSE (Tue, normal full session) · Opus 4.8 · NO TRADES
+
+**Clock gate.** Summer UTC alarm `0 20` rang early (20:02 UTC = 15:02 ET EST) → `market_clock.py --slot market-close` returned **status EARLY (exit 4)**, 57 min before the 16:00 ET anchor (the daylight-saving miss — did NOT treat as the close, did NOT shift the cron). Ran `--wait` (backgrounded, slept ~57 min to 16:00 ET); at 16:00 ET New York time → **status DUE**. Alpaca `/v2/clock` **is_open=false** (bell rang 16:00 ET; next_open 2026-12-02 09:30, next_close 2026-12-02 16:00) → re-ran with `--clock-is-open false --next-close 2026-12-01T16:00` → exchange="The bell has rung… scorecard can run". `--claim --owner market-close` → **CLAIMED** (no competing winter-alarm claim; prior claims only pre-market + market-open). Claim pushed `HEAD:main` (5ea03cc→6a600d0) BEFORE the scorecard. 4 required keys non-empty; EQUIBLES empty (skip). Inbox **no Pending**; Astra **no proposals**.
+
+**Live Alpaca @ close (final EOD marks).** Equity **$97,552.75**; last_equity (prior close, 11/30) $97,372.01; cash $10,495.23 (10.76%); long_mv $87,057.52; status ACTIVE, trading_blocked false. Positions 5; **open-orders exactly 4** (FERG hard 232.61 `ea91d0f9`; NOC hard 506.26 `59a67c62`; RSG trail 231.111 `135c200e`; PG trail 157.104 `272e2864`); SPY 59 unencumbered. **Today's closed orders: NONE** (no fills, no stops fired). EOD marks: FERG $258.72 (+3.44%), NOC $554.95 (+1.94%), PG $172.04 (+16.20%), RSG $247.19 (+13.39%), SPY $739.40 (−2.68% from entry). Portfolio-history 5D/1D equity chain [97475.95 (11/27), 97372.01 (11/30)] confirms the prior-close anchor.
+
+## Day summary (2026-12-01 market-close)
+- **Closing equity:** $97,552.75 · cash $10,495.23 (10.76%) · long_mv $87,057.52.
+- **Day P/L:** **+$180.74 (+0.186%)** — prior close (Alpaca last_equity) $97,372.01 → $97,552.75.
+- **SPY day:** 732.13 (11/30 close) → **739.16** (12/01 close) = **+0.960%** (verified via data.alpaca bars + latest trade 739.16).
+- **Alpha today:** +0.186% − 0.960% = **−0.77 pp** (gained, but lagged a strong index up-day).
+- **Week-to-date** (week 11/30–12/04, day 2): baseline Fri 11/27 close (Alpaca) $97,475.95 / SPY 728.86 → book (97,552.75−97,475.95)/97,475.95 = **+0.079%** vs SPY (739.16−728.86)/728.86 = **+1.413%** → **WTD alpha −1.33 pp**.
+- **Trades placed:** NONE. No buy (no clean ≥70 gate-clearer; PANW watch-only chase, HPE rejected, remaining tech names in blackout), no sell (all four theses intact, zero stops fired), no conversion (FERG +3.44% @ 258.72, NOC +1.94% @ 554.95 — both below the +5% hard→trailing line), no SPY sweep (market closed when this slot came due; cash at cushion anyway).
+- **What worked:** (1) FERG was the day's bright spot — rose to +3.44% (258.72), closing the gap toward its +5% trailing-stop upgrade (~$262.63). (2) The SPY index floor (44.7% of book) rallied with the market (−3.10% → −2.68% from entry on the day), capturing most of the up-day. (3) Discipline held: no forced beta into a binary-data week; daily loss cap never in play.
+- **What didn't:** (1) We lagged SPY's +0.96% day (−0.77 pp alpha) because defensive PG/RSG and lower-beta NOC softened while the index ran — the index-heavy up-days are exactly when a defensive tilt underperforms. (2) RSG gave back the most intraday (+15.38% open → +13.39% close), and NOC eased (+2.95% → +1.94%).
+- **Open questions for tomorrow (Wed 12/2):** (1) Does FERG reclaim ≥$262.63 → convert hard 232.61 to a 10% trailing stop. (2) Overnight earnings reactions — NTAP/MRVL/OKTA/MDB report tonight (12/1 AMC); still blackout for new buys. (3) ISM Services 10:00 ET (binary) — stay selective on fresh beta ahead of it. (4) One conviction slot still open; no clean non-defensive ≥70 entry yet.
+
+---
 # 2026-11-30 ~16:00 ET — MARKET CLOSE (Mon, normal full session) · Opus 4.8 · NO TRADES
 
 **Clock gate.** Summer UTC alarm `0 20` rang early (20:02 UTC = 15:02 ET EST) → `market_clock.py --slot market-close` returned **status EARLY (exit 4)**, 57 min before the 16:00 ET anchor (the daylight-saving miss — did NOT treat as the close, did NOT shift the cron). Ran `--wait` (backgrounded, slept ~57 min to 16:00 ET); at 16:00 ET New York time → **status DUE**. Alpaca `/v2/clock` **is_open=false** (bell rang 16:00:19 ET; next_open 2026-12-01 09:30, next_close 2026-12-01 16:00) → re-ran with `--clock-is-open false --next-close 2026-12-01T16:00` → exchange="The bell has rung… scorecard can run". `--claim --owner market-close` → **CLAIMED** (no competing winter-alarm claim; prior claims only pre-market + market-open). Claim pushed `HEAD:main` (72b9880→285d5dc) BEFORE the scorecard. 4 required keys non-empty; EQUIBLES empty (skip). Inbox **no Pending**; Astra **no proposals**.

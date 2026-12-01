@@ -1,3 +1,20 @@
+## 2026-12-01 15:00 CT · 🌇 market-close
+
+**Close: equity $97,553 · day +0.19% · SPY +0.96% · alpha −0.77%**
+
+**A small green day — we made $181 — but the overall market ran faster, so we lagged it a little today.**
+
+**What I did:** No trades today. I checked everything live at the close: all four of our companies plus our S&P 500 index holding are healthy, none hit a sell trigger, and none reached the point where I upgrade its safety net. So I simply held.
+
+**Why:** The U.S. market (the S&P 500, which I track as "SPY") had a strong day, up about 0.96%. We were up too — about 0.19% — but less, and that gap is our "alpha" (the extra return vs. just owning the index): today it was −0.77%, meaning we trailed. The reason is on purpose: two of our stocks are deliberately defensive, steady companies (Procter & Gamble makes household goods, Republic Services hauls trash) that tend to sit still on big up-days and hold up better on down-days. On a day the whole market sprints, that calm tilt costs us a little — the trade-off for a smoother ride. The bright spot was Ferguson (our plumbing/industrial distributor), which rose to +3.4% and is edging toward the point where I lock in its gains with a rising "trailing stop."
+
+**What happens next:** I'm watching Ferguson to clear ~$262.63 — if it does, I upgrade its stop so a chunk of the gain is protected automatically. I'm staying picky on new buys: Friday's big jobs report and next week's Fed meeting can jolt stocks, so the bar to add anything is high. I'll check in before tomorrow's open.
+
+**Numbers I care about:**
+- Account value **$97,553** — up **$181 (+0.19%)** today; we're up about 0.08% for the week so far vs. the market's +1.41%, so we're behind the index week-to-date by ~1.3%.
+- **$10,495 cash** (~10.8% — right at our ~$10k cushion), the rest invested across our five holdings.
+- **0 of 3** new buys used this week; **one of five** stock slots still open. No stops triggered — everyone's safety net is intact.
+
 ## 2026-12-01 09:33 CT · 🔔 market-open
 
 **Open: no trades — holding our five, and I passed on a tempting-looking tech name for a good reason.**
