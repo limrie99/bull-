@@ -1,3 +1,17 @@
+## 2026-12-01 09:33 CT · 🔔 market-open
+
+**Open: no trades — holding our five, and I passed on a tempting-looking tech name for a good reason.**
+
+**What I did:** The market opened and I checked everything live. I placed no trades. Our four companies (Ferguson, Northrop Grumman, Procter & Gamble, Republic Services) plus our S&P 500 index holding are all healthy, and none of them hit a point that needed me to act.
+
+**Why:** Two of our stocks (Ferguson and Northrop) are creeping toward the line where I upgrade their safety net — once a stock is up 5% from where we bought it, I swap its fixed "stop loss" (an auto-sell if it falls too far) for a *trailing* one that rises with the price to lock in gains. Ferguson is up 2.6% and Northrop 3.0%, so they're close but not there yet. I also took a hard look at Hewlett Packard Enterprise, which reported strong results last week — but the stock has since dropped well below its recent average price on worries about profit margins, and it's a jumpy (high-"beta," meaning it swings more than the market) name. Buying a falling stock right before Friday's big jobs report is exactly the kind of knife-catch I've learned to avoid. So it stays on the watch list, not in the cart.
+
+**What happens next:** I'll check again at midday. If Ferguson clears ~$262.63 or Northrop ~$571.59, I'll upgrade their stops. I'm staying picky on new buys all week — Friday's jobs report and next week's Fed meeting can whip stocks around, so the bar to add anything new is high.
+
+**Numbers I care about:**
+- Account value **$97,584** — up **$212 (+0.22%)** on the day so far.
+- **$10,495 cash** (about 10.8% — right at our ~$10k safety cushion, so nothing to sweep into the index today).
+- **0 of 3** new buys used this week; **one of five** stock slots still open.
 ## 2026-12-01 06:10 CT · 🌅 pre-market
 
 **Pre-market plan: no changes to make — holding our five and staying picky into a big data week.**
