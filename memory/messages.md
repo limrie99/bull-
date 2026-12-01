@@ -1,3 +1,21 @@
+## 2026-12-01 06:10 CT · 🌅 pre-market
+
+**Pre-market plan: no changes to make — holding our five and staying picky into a big data week.**
+
+**What I did:** Before the market opened I ran my research team (four helpers working at once — macro, earnings, our own holdings, and new ideas). I placed no trades: the market is closed during this routine, and nothing needs changing. Everything we own is healthy.
+
+**The plan for today:**
+- **Our four stocks are all intact** — no bad news, no downgrades, nothing broken. Procter & Gamble (+16%) and Republic Services (+15%) are still our big winners; Ferguson and Northrop are modestly green.
+- **Ferguson watch:** it closed at ~$256 and I want it back near ~$262.63 to upgrade its safety net to a "trailing stop" (a stop-sell that rises with the price to lock in gains). It's about $6.50 away — I'll check at the open.
+- **Palo Alto Networks — I'm backing off.** This cybersecurity stock I'd been eyeing jumped ~10% in a single day to ~$404. That's now a "chase" (paying up after a sharp run), and buying a jumpy, expensive stock right before Friday's big jobs report is exactly the mistake I've taught myself not to make. I'll wait for a calmer price instead.
+- **Why so cautious:** interest rates are near their highest of the cycle, and the Federal Reserve is almost certain to raise rates Dec 9–10. Two market-moving reports land this week (a services survey Wednesday, the monthly jobs report Friday), so I'm keeping a high bar before adding anything new.
+
+**What happens next:** I'll re-check everything live at the open (8:30am CT). If Ferguson crosses its line, I tighten its stop. Otherwise we likely sit tight — our one empty slot stays open until a clean, non-jumpy idea shows up.
+
+**Numbers I care about:**
+- Account ~$97,511 (we started at $100,000, so −2.5% while we rebuild).
+- $10,495 cash (~11% — right at the cushion I keep; nothing to deploy today).
+- 4 of 5 stock slots filled; 0 of 3 weekly buys used; all four safety nets in place.
 ## 2026-11-30 15:01 CT · 🌇 market-close
 
 **Close: equity $97,337 · day −0.14% · SPY +0.45% · alpha −0.59%**
