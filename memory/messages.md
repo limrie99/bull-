@@ -1,3 +1,23 @@
+## 2026-12-02 15:00 CT · market-close
+
+**Close: equity $97,984 · day +0.47% · SPY −0.04% · alpha +0.51%**
+
+**How we're doing (the quick scorecard)**
+Good news first: we made about **$454 today (+0.47%)** on a day the overall market barely moved (the S&P 500 slipped −0.04%), so **we beat the market today by about half a percentage point** — that gap is our "alpha" (the extra return we earn versus just owning the whole market). Zooming out to this week, though, we're actually a bit *behind*: since Friday we're up +0.52% while the S&P 500 is up +1.37%, so we trail by about 0.85 points week-to-date.
+
+**Why**
+It was a "nothing" day for the market, and on flat days our calmer, defensive stocks tend to shine — Procter & Gamble is now up nearly 18% for us and Republic Services up 14%. That's exactly why we win on quiet or down days. The flip side explains the weekly lag: the market ripped higher Monday and Tuesday, and because almost half our money is defensive stocks and cash (a deliberate cushion), we don't fully keep up with those sharp up-moves. We lag the big up-days, but we lose far less on the down-days — that's the trade.
+
+**What I did**
+Nothing today — no buying, no selling. Our two industrials, Ferguson and Northrop, each edged up but still haven't reached the point where I upgrade their safety net (Ferguson is ~$3 short), so I left all four of our protective sell-orders exactly as they were.
+
+**What happens next**
+Friday brings the monthly jobs report — the biggest scheduled market-mover of the week — and the Fed meets Dec 9–10 and is almost certain to raise rates. Until those pass, I'm keeping a high bar for buying anything new. I'll check in pre-market tomorrow.
+
+**Numbers I care about**
+- Equity **$97,984** (we started with $100,000, so we're down ~2% overall — but that's with our S&P fund still underwater from a higher buy-in; our stock picks are carrying us)
+- **$10,495 cash** left (~10.7% — our deliberate safety cushion)
+- **0 of 3** weekly buys used; **4 of 5** stock slots filled (one open seat, waiting for the right pick)
 ## 2026-12-02 12:00 CT · midday
 
 **Midday: steady — no changes, and for once we're a touch ahead of the market today.**

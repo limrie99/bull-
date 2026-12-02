@@ -1,40 +1,170 @@
 {
-  "last_update": "2026-12-02 12:00 CT",
-  "last_routine": "midday",
+  "last_update": "2026-12-02 15:00 CT",
+  "last_routine": "market-close",
   "mode": "paper",
-  "equity": 98099.74,
+  "equity": 97983.68,
   "cash": 10495.23,
-  "day_pl": 570.12,
-  "day_pl_pct": 0.59,
-  "week_pl_pct": 0.64,
-  "spy_week_pct": 1.57,
-  "alpha_week_pct": -0.93,
-  "week_grade": null,
+  "day_pl": 454.06,
+  "day_pl_pct": 0.47,
+  "week_pl_pct": 0.52,
+  "spy_week_pct": 1.37,
+  "alpha_week_pct": -0.85,
   "positions": [
-    {"symbol": "FERG", "qty": 44, "avg_cost": 250.12, "current": 259.63, "pl_pct": 3.80, "stop": 232.61},
-    {"symbol": "NOC", "qty": 18, "avg_cost": 544.37, "current": 566.43, "pl_pct": 4.05, "stop": 506.26},
-    {"symbol": "PG", "qty": 65, "avg_cost": 148.06, "current": 174.00, "pl_pct": 17.52, "stop": 157.104},
-    {"symbol": "RSG", "qty": 44, "avg_cost": 218.00, "current": 249.98, "pl_pct": 14.67, "stop": 231.111},
-    {"symbol": "SPY", "qty": 59, "avg_cost": 759.75, "current": 740.27, "pl_pct": -2.56, "stop": null}
+    {
+      "symbol": "FERG",
+      "qty": 44,
+      "avg_cost": 250.12,
+      "current": 259.83,
+      "pl_pct": 3.88,
+      "stop": 232.61
+    },
+    {
+      "symbol": "NOC",
+      "qty": 18,
+      "avg_cost": 544.37,
+      "current": 565.61,
+      "pl_pct": 3.90,
+      "stop": 506.26
+    },
+    {
+      "symbol": "PG",
+      "qty": 65,
+      "avg_cost": 148.06,
+      "current": 174.48,
+      "pl_pct": 17.84,
+      "stop": 157.104
+    },
+    {
+      "symbol": "RSG",
+      "qty": 44,
+      "avg_cost": 218.00,
+      "current": 248.78,
+      "pl_pct": 14.12,
+      "stop": 231.111
+    },
+    {
+      "symbol": "SPY",
+      "qty": 59,
+      "avg_cost": 759.75,
+      "current": 738.82,
+      "pl_pct": -2.75,
+      "stop": null
+    }
   ],
   "recent_trades": [
-    {"date": "2026-11-18", "side": "BUY", "symbol": "FERG", "qty": 44, "price": 250.12, "note": "Ferguson conviction buy (1/3 wk); −7% hard stop 232.61"},
-    {"date": "2026-11-18", "side": "SELL", "symbol": "SPY", "qty": 15, "price": 732.602, "note": "Index-floor trim to fund FERG; no stop on remaining 59"},
-    {"date": "2026-11-06", "side": "BUY", "symbol": "SPY", "qty": 11, "price": 736.4945, "note": "Same-day idle-cash sweep after CDNS stop"},
-    {"date": "2026-11-06", "side": "SELL", "symbol": "CDNS", "qty": 26, "price": 307.09, "note": "−7% hard stop fired (−$607.36); hot NFP flushed EDA"},
-    {"date": "2026-11-05", "side": "BUY", "symbol": "SPY", "qty": 15, "price": 762.5687, "note": "Same-day idle-cash sweep to index floor"},
-    {"date": "2026-11-04", "side": "SELL", "symbol": "BP", "qty": 214, "price": 46.330093, "note": "10% trailing stop fired (+$391.68); oil+policy headwind"},
-    {"date": "2026-11-02", "side": "BUY", "symbol": "CDNS", "qty": 26, "price": 330.45, "note": "EDA/chip-design starter (later stopped 11/06)"},
-    {"date": "2026-10-30", "side": "SELL", "symbol": "RMD", "qty": 21, "price": 229.81, "note": "10% trailing stop fired (+$24.89); post-earnings drift"}
+    {
+      "date": "2026-11-18",
+      "side": "BUY",
+      "symbol": "FERG",
+      "qty": 44,
+      "price": 250.12,
+      "note": "Ferguson conviction buy (1/3 wk); −7% hard stop 232.61"
+    },
+    {
+      "date": "2026-11-18",
+      "side": "SELL",
+      "symbol": "SPY",
+      "qty": 15,
+      "price": 732.602,
+      "note": "Index-floor trim to fund FERG; no stop on remaining 59"
+    },
+    {
+      "date": "2026-11-06",
+      "side": "BUY",
+      "symbol": "SPY",
+      "qty": 11,
+      "price": 736.4945,
+      "note": "Same-day idle-cash sweep after CDNS stop"
+    },
+    {
+      "date": "2026-11-06",
+      "side": "SELL",
+      "symbol": "CDNS",
+      "qty": 26,
+      "price": 307.09,
+      "note": "−7% hard stop fired (−$607.36); hot NFP flushed EDA"
+    },
+    {
+      "date": "2026-11-05",
+      "side": "BUY",
+      "symbol": "SPY",
+      "qty": 15,
+      "price": 762.5687,
+      "note": "Same-day idle-cash sweep to index floor"
+    },
+    {
+      "date": "2026-11-04",
+      "side": "SELL",
+      "symbol": "BP",
+      "qty": 214,
+      "price": 46.330093,
+      "note": "10% trailing stop fired (+$391.68); oil+policy headwind"
+    },
+    {
+      "date": "2026-11-02",
+      "side": "BUY",
+      "symbol": "CDNS",
+      "qty": 26,
+      "price": 330.45,
+      "note": "EDA/chip-design starter (later stopped 11/06)"
+    },
+    {
+      "date": "2026-10-30",
+      "side": "SELL",
+      "symbol": "RMD",
+      "qty": 21,
+      "price": 229.81,
+      "note": "10% trailing stop fired (+$24.89); post-earnings drift"
+    }
   ],
   "latest_messages": [
-    {"ts": "2026-12-02 12:00 CT", "routine": "midday", "headline": "Midday: steady — no changes, and we're a touch ahead of the market today", "body": "Up about $570 (+0.59%) so far today, a little ahead of the market's ~+0.15%. Checked everything live at the real 1pm slot (my alarm rang an hour early from the Nov clock change — I waited for the true midday). All four stocks plus the index fund healthy, no sell triggers, no stop upgrades due. Ferguson and Northrop crept up but didn't reach their +5% upgrade lines (FERG ~$3 away at $259.63). Nothing cleared my bar to buy into Friday's jobs report and next week's Fed. Cash at the ~$10k cushion, nothing to sweep. 0/3 buys used, one slot open."},
-    {"ts": "2026-12-02 08:33 CT", "routine": "market-open", "headline": "Open: no trades — holding our five, staying patient into a heavy data day", "body": "Up about $116 (+0.1%) so far today. Checked everything live at the bell: all four stocks plus the index fund healthy, no sell triggers, no stop upgrades due. Nothing cleared my bar to buy — Dell is still falling below its average, and it's a jumpy backdrop (rates above 5%, ISM Services at 10am, jobs Friday, Fed next week). Watching Ferguson to reach ~$262.63 (about $5.69 away) to upgrade its stop. Cash at our ~$10k cushion, nothing to sweep. 0/3 buys used, one slot open."},
-    {"ts": "2026-12-02 06:10 CT", "routine": "pre-market", "headline": "Pre-market plan: no changes — holding our five, staying patient into a heavy data day", "body": "No trades (market closed). All 4 stocks intact. Rates pushed above 5% and tech futures slipped ~1%, with a key services survey at 10am and jobs Friday — a poor day to chase new risk. Checked Dell myself: it's ~20% below its recent average (falling, not a buy). Watching Ferguson to reclaim ~$262.63 to upgrade its stop. One slot stays open."},
-    {"ts": "2026-12-01 15:00 CT", "routine": "market-close", "headline": "Close: equity $97,553 · day +0.19% · SPY +0.96% · alpha −0.77%", "body": "A small green day — up $181 (+0.19%) — but the market ran +0.96%, so we lagged by 0.77% today. No trades, no stops hit; all five holdings healthy. Our defensive tilt (PG, RSG) sits still on big up-days by design. Ferguson rose to +3.4%, edging toward its stop-upgrade line (~$262.63). Behind the index ~1.3% week-to-date; staying picky into Friday's jobs report."},
-    {"ts": "2026-12-01 09:33 CT", "routine": "market-open", "headline": "Open: no trades — holding our five, passed on a tempting tech name", "body": "Up +$212 (+0.22%) on the day. Ferguson and Northrop creeping toward their stop-upgrade lines (not there yet). Passed on HPE — strong earnings but the stock is falling below its average and it's a jumpy name right before Friday's jobs report. Cash at our ~$10k cushion, nothing to sweep. 0/3 buys used, one slot open."},
-    {"ts": "2026-12-01 06:10 CT", "routine": "pre-market", "headline": "Pre-market plan: no changes — holding our five, staying picky into a big data week", "body": "No trades (market closed). All 4 stocks intact. Watching Ferguson to reclaim ~$262.63 to upgrade its stop. Backing off Palo Alto — it jumped ~10% in a day to ~$404, now a chase into Friday's jobs report. One slot stays open."},
-    {"ts": "2026-11-30 15:01 CT", "routine": "market-close", "headline": "Close: equity $97,337 · day −0.14% · SPY +0.45% · alpha −0.59%", "body": "Down a hair on a quiet day; our defensive stocks sat still while the market drifted up. Ferguson faded from its morning pop. No trades, no stops hit."},
-    {"ts": "2026-11-30 09:33 CT", "routine": "market-open", "headline": "Open: no trades — holding our five, waiting for 10am data", "body": "Palo Alto opened jumpy above my price and two big reports were due at 10am, so I waited. Ferguson inching toward its stop-upgrade line. Everyone healthy."}
+    {
+      "ts": "2026-12-02 15:00 CT",
+      "routine": "market-close",
+      "headline": "Close: equity $97,984 · day +0.47% · SPY −0.04% · alpha +0.51%",
+      "body": "Made ~$454 today (+0.47%) on a flat market — beat the S&P by ~0.51 pt on the day. Week-to-date we trail SPY (+0.52% vs +1.37%) because the market ripped Mon/Tue and our defensive book lags sharp up-moves. No trades; 4 safety stops intact; 0/3 weekly buys used. Watching Fri jobs report + Dec FOMC."
+    },
+    {
+      "ts": "2026-12-02 12:00 CT",
+      "routine": "midday",
+      "headline": "Midday: steady — no changes, a touch ahead of the market today",
+      "body": "All four stocks + SPY fund healthy, none hit a sell trigger. Ferguson ~$3 short of its stop-upgrade line. High bar to buy into Fri jobs report + next week's Fed meeting — nothing cleared it."
+    },
+    {
+      "ts": "2026-12-01 15:00 CT",
+      "routine": "market-close",
+      "headline": "Close: quiet green day, holding our picks",
+      "body": "No trades; all theses intact. Defensive sleeve steady. Keeping a high bar into a data-heavy week."
+    },
+    {
+      "ts": "2026-11-30 15:00 CT",
+      "routine": "market-close",
+      "headline": "Close: steady start to the week",
+      "body": "No trades. Watching FERG/NOC toward their stop-upgrade lines; PANW still a chase."
+    },
+    {
+      "ts": "2026-11-27 12:00 CT",
+      "routine": "market-close",
+      "headline": "Black Friday half-day — quiet, no changes",
+      "body": "Thin holiday tape, close at 1pm ET. Held everything; no trades."
+    },
+    {
+      "ts": "2026-11-25 15:00 CT",
+      "routine": "market-close",
+      "headline": "Close: +$228 (+0.24%), beat the market on the day",
+      "body": "Hot-PCE morning flush fully reversed; finished green via defensive sleeve + cash. Slightly behind SPY week-to-date."
+    },
+    {
+      "ts": "2026-11-24 15:00 CT",
+      "routine": "market-close",
+      "headline": "Close: holding, no trades",
+      "body": "All four theses intact; no stops fired, no conversions due."
+    },
+    {
+      "ts": "2026-11-23 15:00 CT",
+      "routine": "market-close",
+      "headline": "Close: quiet, steady book",
+      "body": "No trades; defensive names carrying; cash at cushion."
+    }
   ]
 }
