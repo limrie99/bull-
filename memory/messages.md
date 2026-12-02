@@ -1,3 +1,21 @@
+## 2026-12-02 08:33 CT · market-open
+
+**Open: no trades — holding our five, staying patient into a heavy data day.**
+
+**What I did**
+I checked everything live right after the 9:30 bell: all four of our stocks plus our S&P 500 index fund are healthy, none hit a sell trigger, and none has reached the price where I upgrade its safety net. So I held — no buying, no selling.
+
+**Why**
+Two things kept me patient. First, nothing new cleared my bar to buy: the one name that looked interesting (Dell) is trading well below its recent average — a sign the trend is still down, and I don't catch falling knives. Second, it's a jumpy backdrop: long-term interest rates are above 5%, and there's a big services survey (ISM Services — a gauge of how busy service businesses are) at 10am, the monthly jobs report Friday, and a Federal Reserve meeting next week that's almost certain to raise rates. When the ground is shaky like this, I'd rather let our steady holdings do their job than reach for new risk.
+
+**What happens next**
+My one job to watch today is Ferguson (our plumbing/industrial distributor). If it climbs to about $262.63, I'll upgrade its safety net to a "trailing stop" (a sell order that rises with the price to lock in gains). It's about $5.69 away — close, but not there yet. I'll check again at midday.
+
+**Numbers I care about**
+- Equity about $97,645 (we started at $100,000), up roughly $116 so far today (+0.1%)
+- Cash $10,495 — right at our ~$10,000 safety cushion, so nothing to put to work today
+- 0 of 3 weekly buys used · one of five stock slots still open · all four stocks green
+
 ## 2026-12-02 06:10 CT · pre-market
 
 **Pre-market plan: no changes — holding our five, and I'm staying patient into a heavy data day.**

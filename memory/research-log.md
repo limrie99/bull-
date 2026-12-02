@@ -1,3 +1,24 @@
+# 2026-12-02 ~09:33 ET — MARKET-OPEN (Wed, normal full session) · Opus 4.8 · NO TRADES
+
+**Clock gate.** `market_clock.py --slot market-open --wait` → **status DUE** (America/New_York 09:33 EST, 3.42 min after the 9:30 ET bell; winter cron `30 14`, real ring not an early summer alarm, exit 0). `/v2/clock` **is_open=true** (next_close 16:00 ET, next_open 12/03 09:30). Slot claim: pre-market already pushed today's claim chain; market-open re-confirmed DUE and proceeded. 4 required keys non-empty; EQUIBLES empty (skip). Inbox **no Pending**; Astra **no proposals** (file still "No proposals yet").
+
+**Live Alpaca @ open.** Equity **$97,645.18** (intraday, moving); last_equity (prior close 12/01) $97,529.62 → intraday **+$115.56 / +0.12%** (daily loss cap NOT in play). Cash $10,495.23 (10.75%); long_mv ~$87,136; status ACTIVE, trading_blocked false. Positions 5; **open-orders exactly 4** (FERG hard 232.61 `ea91d0f9`; NOC hard 506.26 `59a67c62`; RSG trail 231.111 `135c200e`; PG trail 157.104 `272e2864`); SPY 59 unencumbered. Marks: FERG $256.94 (+2.73%), NOC $559.76 (+2.83%), PG $172.36 (+16.41%), RSG $249.21 (+14.31%), SPY $738.76 (−2.76%).
+
+## Decisions this run (Trader voice — re-validated live vs the pre-market plan)
+- **No stop conversions triggered.** FERG +5% convert line = 250.12×1.05 = **$262.63**; live $256.94 → **~$5.69 away, NOT triggered** — hard stop 232.61 stays. NOC convert line = 544.37×1.05 = **$571.59**; live $559.76 → ~$11.83 away, NOT triggered — hard stop 506.26 stays. PG/RSG already on 10% trailing stops (both VERIFIED active live). **FERG conversion stays the standing watch for midday/close.**
+- **No sells.** Risk check: no position at −7% or worse un-stopped (FERG +2.73%, NOC +2.83%, PG +16.41%, RSG +14.31%; SPY −2.76% = index sleeve, no stop by design). No thesis break, no guidance cut, no downgrade, no litigation, no exec departure on any of the four. All four theses INTACT.
+- **No buy.** Per the pre-market plan there is NO clean gate-clearer, and the regime is risk-off into binaries: 10Y >5%, NQ weak, **ISM Services 10:00 ET + Bowman testimony today, NFP Fri 12/4, FOMC Dec 9–10 (~96–99% priced 25bp HIKE).** Candidates all fail a gate: **DELL** ~−20% below its 50-day (falling knife, #6 fails) → WATCH; **PANW** +8% above its 50-day (chase, high-multiple SaaS into the binaries = SNPS near-veto) → WATCH-ONLY; **HPE** ~−16% below its 50-day → WATCH. **Earnings blackout:** CRM + SNOW report tonight (12/2 AMC) — OFF-LIMITS. Research proposed nothing clean; Trader placed nothing. One conviction slot stays open. Weekly conviction buys **0/3** (week 11/30–12/04, day 3).
+- **SPY same-day sweep → `action: none`.** Re-pulled live cash $10,495.23 / SPY $738.67. `spy_floor.py` → cash is within one SPY share of the $10,000 cushion (excess ~$495 < 1 share) → nothing to sweep. `spy_target_dollars` ~$44,096 / 45.2% (held 59 sh ≈ $43,587, in line). No stock buy this run freed no cash, so no trim needed.
+
+## Handoff → midday (Wed 2026-12-02, ~13:00 ET / 12:00 CT)
+- **Clock gate first:** `market_clock.py --slot midday --wait`; confirm `/v2/clock` is_open=true.
+- **★ FERG +5% conversion (TOP TASK, carries):** if FERG reclaims **≥ ~$262.63**, convert the −7% hard stop (232.61 `ea91d0f9`) → 10% trailing (qty 44, GTC). NOC convert at ~$571.59 (~$11.83 away).
+- **Read the 10:00 ISM Services + Bowman reaction** before any discretionary move. **NO fresh single-name beta into the binaries** (ISM today, NFP Fri); higher bar into the ~99%-priced Dec hike.
+- **PANW** WATCH-ONLY — do NOT chase; only a genuine pullback to $367–380 that holds + re-scores ≥70 is actionable. **DELL/HPE** WATCH (both well below their 50-day) — need a decisive 50-day reclaim.
+- **SPY same-day sweep (standing):** cash ~$495 above cushion → expect `action: none` unless a stop/trim frees cash.
+- Re-verify live: account/positions/open-orders/clock; confirm **exactly 4** open orders; SPY (59) unencumbered.
+
+---
 # 2026-12-02 ~07:05 ET — PRE-MARKET (Wed, normal full session) · Opus 4.8 · NO TRADES
 
 **Clock gate.** `market_clock.py --slot pre-market --claim --owner pre-market` → **status DUE** (America/New_York 07:03 EST, 3.79 min after the 7:00 AM ET bell time; winter cron `0 12`, real ring not an early summer alarm). `--claim` → **CLAIMED** (owner pre-market, no competing claim). Claim pushed `HEAD:main` (7c3328a→1d99a44) BEFORE the research fan-out. Market **CLOSED** (`/v2/clock` is_open=false 07:03 ET, next_open 09:30 ET) → research only, no orders. 4 required keys non-empty; EQUIBLES empty (skip `equibles.md`). Inbox **no Pending**; Astra **no proposals**.
