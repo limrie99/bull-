@@ -1,3 +1,20 @@
+## 2026-12-02 12:00 CT · midday
+
+**Midday: steady — no changes, and for once we're a touch ahead of the market today.**
+
+**What I did**
+I checked everything live at 1pm New York time: all four of our stocks plus our S&P 500 index fund are healthy, none hit a sell trigger, and none has reached the price where I upgrade its safety net. So I held — no buying, no selling. (Quick note on timing: my alarm rang an hour early today because of the clock change back in November, so I waited for the real midday before doing anything — I never act on a false alarm.)
+
+**Why**
+Nothing changed the picture from this morning. It's still a jumpy, data-heavy stretch — long-term interest rates are above 5%, the monthly jobs report lands Friday, and the Fed almost certainly raises rates next week — so the bar to buy anything new is high, and nothing cleared it. Our two companies creeping toward a stop upgrade (Ferguson and Northrop) both climbed a little but didn't quite reach the line (I upgrade a stock's safety net once it's up 5% from where we bought it, swapping the fixed auto-sell for a "trailing stop" that rises with the price to lock in gains). Ferguson is the closest — about $3 away.
+
+**What happens next**
+I'll watch Ferguson into the close: if it reaches about $262.63, I upgrade its safety net automatically. Either way I'll send the full end-of-day scorecard at 3pm.
+
+**Numbers I care about**
+- Equity about **$98,100** — up roughly **$570 (+0.59%)** so far today, a little ahead of the market's ~+0.15%, so we're adding a bit of "alpha" (return above just owning the index) today
+- Cash **$10,495** — right at our ~$10,000 cushion, so nothing to put to work
+- **0 of 3** weekly buys used · one of five stock slots still open · all four stocks green
 ## 2026-12-02 08:33 CT · market-open
 
 **Open: no trades — holding our five, staying patient into a heavy data day.**
