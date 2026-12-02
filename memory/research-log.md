@@ -1,3 +1,54 @@
+# 2026-12-02 ~07:05 ET — PRE-MARKET (Wed, normal full session) · Opus 4.8 · NO TRADES
+
+**Clock gate.** `market_clock.py --slot pre-market --claim --owner pre-market` → **status DUE** (America/New_York 07:03 EST, 3.79 min after the 7:00 AM ET bell time; winter cron `0 12`, real ring not an early summer alarm). `--claim` → **CLAIMED** (owner pre-market, no competing claim). Claim pushed `HEAD:main` (7c3328a→1d99a44) BEFORE the research fan-out. Market **CLOSED** (`/v2/clock` is_open=false 07:03 ET, next_open 09:30 ET) → research only, no orders. 4 required keys non-empty; EQUIBLES empty (skip `equibles.md`). Inbox **no Pending**; Astra **no proposals**.
+
+**Live Alpaca @ pre-market.** Equity **$97,595.57** (pre-market indicative mark); last_equity (prior close 12/01) $97,529.62; cash $10,495.23 (10.76%); long_mv $87,100.34; status ACTIVE, trading_blocked false. Positions 5; **open-orders exactly 4** (FERG hard 232.61 `ea91d0f9`; NOC hard 506.26 `59a67c62`; RSG trail 231.111 `135c200e`; PG trail 157.104 `272e2864`); SPY 59 unencumbered. Position marks: FERG $258.72 (+3.44%), NOC $554.95 (+1.94%), PG $173.67 (+17.3%), RSG $247.19 (+13.39%), SPY $738.35 (−2.82%).
+
+## Research fan-out (4 sub-agents, Perplexity sonar-pro — all 4 returned)
+**Speaker labels:** Research = the sub-agent digests below; Risk/Trader notes inline. Honesty flag carried from every agent: Perplexity treated the Dec-1/Dec-2 window as beyond its verifiable horizon and could NOT confirm most bull catalysts/prices — directional reads only; verify live at open. **★ I independently pulled Alpaca daily bars to resolve the #6 (price-vs-50-day) gate item the scout could not verify — and it OVERTURNED the scout's top pick (see Buy candidates).**
+
+### Market context (Macro)
+- **Regime: MIXED, tilting RISK-OFF in US growth — a hiking-cycle, high-rate tape. Not a day to reach for junky beta.** ES ~−0.28% (7,394), **NQ ~−1.04%** (rate-sensitive mega-cap tech notably weaker — the tell). Asia mixed (Nikkei +0.46%, HSI −0.44%); Europe modestly green (STOXX +0.3%).
+- **★ Rates at the HIGHS and the part that matters: 10Y ~5.05% (above 5%!), 2Y ~4.84%, curve positively sloped (2s10s ~+20bp), biased higher into the hike.** Dec 9–10 FOMC ~96–99% priced for a 25bp HIKE (to 4.00–4.25%). Rates >5% cap multiple expansion → high-multiple/long-duration (esp. SaaS) faces a headwind.
+- **FX/commodities:** DXY ~104.7 (+0.3%, ~21-month high = multinational/commodity pressure). **Oil sharply higher** (WTI ~$87, Brent ~$95 — energy the one sector with a tailwind). Gold ~$3,600–3,628 mixed.
+- **★ Calendar TODAY: ADP private payrolls 8:15 ET (cons ~+75–80k); ★ ISM Services PMI 10:00 ET = THE binary print of the day (cons ~54.3–54.6, >50 expansion); Fed Vice Chair Bowman House testimony ~10:00 ET.** A hot ISM / hawkish Bowman pushes yields higher and pressures stocks.
+- **Week ahead:** ★ November NFP Fri 12/4 8:30 ET (cons ~+85–90k, UE 4.1%) = the week's biggest binary; FOMC Dec 9–10.
+- **Risk posture:** do NOT chase fresh single-name beta today, especially high-multiple tech (NQ −1%, 10Y >5%, strong dollar, binary ISM at 10:00). Favor the SPY index floor over a speculative single-name; let data clear; respect stops. **Confidence flags:** exact oil/gold levels and KOSPI vendor-dependent; FOMC date surfaced as both "Dec 8–9" and "Dec 9–10" (our calendar says 9–10); hike DIRECTION + ~96–99% odds consistent across sources.
+
+## Portfolio watch (Position analyst — ALL 4 THESES INTACT, zero sell signals)
+- **FERG** +3.44% ($258.72, hard 232.61 `ea91d0f9`): no material 24–48h news; BofA Buy $320 stands (stale, Nov 10). INTACT. **★ +5% convert line ~$262.63 — $258.72 = ~$3.91 away; NOT triggered. Re-check at open — market-open top task.**
+- **NOC** +1.94% ($554.95, hard 506.26 `59a67c62`): no company-specific news; backlog + Navy E-130J/PAC-3 undisturbed; Buy $635 stands. Sector note: Amentum reported ~$5.24B USAF Sentinel/Minuteman engineering award (a COMPETITOR win, but signals robust US nuclear-modernization spend — net supportive for the defense-spend thesis; no direct NOC read-through, LOW-conf). INTACT. Convert at +5% ~$571.59 — not close.
+- **PG** +17.3% ($173.67, trail 157.104 `272e2864` — VERIFIED active live): no company news; TD Cowen Buy $193 + BNP $197 stand. HOLD (biggest winner). Dividend/rate-sensitive — a Dec hike is a mild sector headwind (watch, not actionable).
+- **RSG** +13.39% ($247.19, trail 231.111 `135c200e` — VERIFIED active live): no material news; Argus $275 / JPM OW $295 / $5B buyback stand. HOLD. Same mild rate-sensitivity watch as PG.
+- **SPY floor** −2.82% ($738.35 mark, no stop by design, ~44.6% of book). Index sleeve.
+- Net: no evidence to sell or trim on news; "all clear" = absence of bad news, not positive confirmation (Perplexity could not independently verify catalysts).
+
+## Buy candidates (Opportunity scout + Earnings + my scoring + ★ my independent Alpaca 50-day check)
+- **★ DATA OVERRULES THE SCOUT.** The scout's top pick was DELL (~74) on the ASSUMPTION it is "almost certainly above its 50-day." My independent Alpaca daily-bar pull (through 12/01 close): **DELL $352.99 vs 50-day ~$442 = −20.2% BELOW** (a broken-momentum FALLING KNIFE, fails #6 decisively — consistent with the 11/25 + 11/30 notes that DELL was below its 50-day). **DELL is NOT a clean entry; re-scored ~60 (B), WATCH — needs a genuine 50-day RECLAIM.** It has 2 signals (#1 big beat+raise 11/24 EPS $9.45/rev $54.9B/raised Q4 guide $56.3B; #3 AI-hardware secular) but #6 FAILS hard. Do NOT buy a name 20% under its 50-day into a binary-data week.
+- **PANW (Palo Alto, cybersecurity software, beta ~1.1, NON-defensive) — Conviction ~75 (B+) on score, but WATCH-ONLY (extended CHASE).** Signals #1 (Q1 FY27 beat), #3 (secular cyber), #4 (JPM $415/BofA $430/BMO $425/Rosenblatt $460). **Independent Alpaca: $397.57 (12/01 close) vs 50-day ~$367.31 = +8.2% ABOVE — did NOT pull back to the clean $367–380 zone; held near $400 after the 11/30 +10% one-day pop.** Extended chase + high-multiple rate-sensitive software the session-before-ISM into NFP/FOMC = the SNPS entry-timing near-veto. Earnings Feb 16 2027 (no blackout). **Do NOT chase; alert for a pullback into $367–380 that holds + re-scores ≥70.**
+- **HPE (Hewlett Packard Enterprise, enterprise/AI-server hardware, beta ~1.2–1.3, NON-defensive) — ~62 (B), below gate.** Signals #1 (Q4 beat 11/23 adj EPS $1.43 vs $1.27; rev $14.5B +50% YoY; raised FY27 EPS $5.05–5.35) + #3 (AI-infra), BUT **independent Alpaca: $46.68 vs 50-day ~$55.90 = −16.5% BELOW** (fails #6), and the +50% rev is inflated by the Juniper acquisition (muddies organic growth). WATCH, needs a 50-day reclaim; not a clean entry.
+- **MDB (MongoDB)** — cleanest beat+raise of the 12/1 AMC group (adj EPS ~$1.68 vs $1.61, rev raised FY $3.055–3.060B), earnings now BEHIND it — but figures LOW-conf and shares reportedly saw profit-taking; high-multiple SaaS into the rate week. Not scored as actionable; WATCH only if it holds a clean trend post-print.
+- **Software beat-raisers DEPRIORITIZED this week (rate-risk):** WDAY/ADSK/CRWD (genuine raises) — high-multiple long-duration SaaS is the worst place to buy into a ~99%-priced hike + binary ISM/NFP. ~55 each until the macro clears. ZS WITHDREW guidance ahead of a reported CRWD-acquisition headline → NOT a buy.
+- **DE (Deere, ag/industrials, beta ~1.0)** — ~58, catalyst passed (11/25), outlook "updated" not clearly raised → marginal, WATCH.
+- **NVDA** — EXCLUDED (high-beta semi near-veto into a binary-data week).
+
+## Sell candidates
+- **NONE.** No position at/under −7% un-stopped; no thesis break, guidance cut, downgrade, litigation, or exec departure on any of the 4. FERG/NOC hard stops + PG/RSG trailing stops all rest clean (verified live, exactly 4). SPY no stop by design.
+
+## VERDICT
+**NO trades (market closed — pre-market research only). NO name clears the 2-signal + ≥70 gate on a CLEAN entry.** The scout's DELL idea was overturned by my independent 50-day check (−20.2% below = falling knife); PANW's gate clears on score but the entry is an +8% chase into a binary week (watch-only); HPE is below its 50-day + organic-growth muddied (below gate). One conviction slot stays open; book 4/5, weekly conviction buys 0/3 (week 11/30–12/04, day 3). Sleeve defensive count 2/4 (PG, RSG) — next buy should be NON-defensive. Cash $10,495.23 ~$495 above the $10k cushion (<1 SPY share) → SPY sweep expect **action:none** at open unless a stop/trim frees cash. **The disciplined read: patience. 10Y >5%, NQ −1%, a binary ISM at 10:00 ET and NFP Friday — a poor tape to initiate fresh single-name beta.**
+
+## Handoff → market-open (Wed 2026-12-02, ~09:30 ET)
+- **Clock gate first:** `market_clock.py --slot market-open --claim --owner market-open`; confirm `/v2/clock` is_open=true before any order.
+- **★ TOP TASK — FERG +5% conversion:** if FERG reclaims ≥~$262.63 at/after the open, convert the −7% hard stop (232.61 `ea91d0f9`) → 10% trailing (qty 44, GTC). NOC convert at +5% (~$571.59) — not close ($554.95).
+- **NO fresh single-name beta into the binaries** (ADP 8:15, ISM Services 10:00 ET today, NFP Fri); higher bar all week into the ~99%-priced Dec hike. Read the 10:00 ISM + Bowman before any discretionary move.
+- **PANW — WATCH-ONLY, do NOT chase** (+8.2% above the 50-day). Only a genuine pullback into $367–380 that holds + re-scores ≥70 is actionable.
+- **DELL / HPE — WATCH, NOT buys** — both ~16–20% BELOW their 50-day (fail #6); need a decisive 50-day reclaim before re-scoring. Re-verify live.
+- **Earnings blackout (OFF-LIMITS for new buys):** CRM + SNOW (report tonight 12/2 AMC — confirmed). NTAP/MRVL/OKTA/MDB reported 12/1 AMC (now behind them, but no clean gate-clearer).
+- **Re-verify live:** account/positions/open-orders/clock; confirm **exactly 4** open orders; SPY (59) unencumbered.
+- **SPY same-day sweep (standing):** cash ~$495 above cushion → expect action:none unless a stop/trim frees cash.
+
+---
 # 2026-12-01 ~07:05 ET — PRE-MARKET (Tue, normal full session) · Opus 4.8 · NO TRADES
 
 **Clock gate.** `market_clock.py --slot pre-market --claim --owner pre-market` → **status DUE** (America/New_York 07:03 EST, inside the 7:00 AM ET window, 3.76 min after bell time; winter cron `0 12`, real ring not an early summer alarm). `--claim` → **CLAIMED** (owner pre-market, no competing claim). Claim pushed `HEAD:main` (f5e414f→c91a9ff) BEFORE the research fan-out. Market **CLOSED** (`/v2/clock` is_open=false 07:03 ET, next_open 09:30 ET) → research only, no orders. 4 required keys non-empty; EQUIBLES empty (skip `equibles.md`). Inbox **no Pending**; Astra **no proposals**.

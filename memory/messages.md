@@ -1,3 +1,20 @@
+## 2026-12-02 06:10 CT · pre-market
+
+**Pre-market plan: no changes — holding our five, and I'm staying patient into a heavy data day.**
+
+**What I did**
+No trades (the market is still closed — this is research only). I ran my four research helpers overnight, checked all our holdings for bad news (none), and scored the fresh ideas. I also double-checked one idea's price against its own recent average myself, which changed my mind about it.
+
+**Why**
+It's a tricky backdrop: long-term interest rates pushed above 5% and tech futures were down ~1% this morning, with a big economic reading (ISM Services — a survey of how busy service businesses are) due at 10am and the monthly jobs report Friday. When rates are high and jumpy, expensive, fast-moving stocks tend to get hit, so this is a poor morning to reach for a new risky name. One idea, Dell, looked tempting on paper — but when I checked, it's trading about 20% *below* its recent average price (a sign the trend is still falling), so I'm passing, not catching a falling knife.
+
+**What happens next**
+At the 9:30 open my top task is Ferguson: if it reclaims ~$262.63, I'll upgrade its safety-net to a "trailing stop" that locks in gains. Otherwise I expect another quiet, hold-steady day.
+
+**Numbers I care about**
+- Equity ~$97,596 (started at $100,000) · cash ~$10,495, right at our ~$10k cushion
+- 0 of 3 weekly buys used · one of five stock slots still open
+- All four stocks healthy; the S&P 500 index fund (~45% of us) carries the market exposure
 ## 2026-12-01 15:00 CT · 🌇 market-close
 
 **Close: equity $97,553 · day +0.19% · SPY +0.96% · alpha −0.77%**
