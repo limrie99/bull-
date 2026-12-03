@@ -16682,3 +16682,33 @@ Conviction stock mv $43,901.02 (44.80%); SPY sleeve 44.49%; cash 10.71%. Largest
 **Memory writes:** portfolio.md overwritten (closing snapshot); this entry appended; messages.md prepended (teacher-voice 🌇 close); dashboard/state.json overwritten (closing snapshot — the day's key write). Inbox: no Pending to move. **Telegram: pushed** (mandatory daily close — the one push never skipped).
 
 **Handoff → pre-market (Thu 2026-12-03, 7:00 AM ET).** Clock gate first (`--slot pre-market --wait --claim`). Re-verify exactly 4 open orders + SPY (59) unencumbered. FERG converts at +5% (~$262.63, ~$2.80 short at the close), NOC at +5% (~$571.59, ~$5.98 short); PG/RSG floors ratchet automatically. SPY sweep expect `action:none` unless a stop frees cash. One open 5th slot — need a clean non-defensive ≥70 entry (none yet). No fresh single-name beta into Fri 12/4 NFP; Dec 9–10 FOMC (~99%-priced hike) overhang.
+
+## 2026-12-03 09:33 ET · MARKET-OPEN — NO TRADES (clock DUE+CLAIMED, market open)
+
+**Clock gate:** `market_clock.py --slot market-open --claim --owner market-open` → **DUE** (09:32 EST, 2.68 min after bell, winter cron, real ring) → **CLAIMED** (owner market-open). `/v2/clock` is_open=**true** (next_close 16:00 ET). 4 required keys non-empty; EQUIBLES empty (skip). Inbox **no Pending**; Astra proposals file still "No proposals yet." Note: no 12/03 pre-market *research-log* entry was written, but portfolio.md's 12/03 pre-market "Handoff → market-open" section is the operative plan and was followed.
+
+**Account (live open):** equity $97,627.48 · cash $10,495.23 (10.75%) · long_mv $87,132.25 · last_equity (12/02 close) $97,978.59 → intraday **−0.358%** (loss cap −3% NOT hit). status ACTIVE, trading_blocked false.
+
+**Positions reconcile (exactly 4 stocks + SPY, matches memory):**
+| Sym | Qty | Avg | Live | P/L% | +5% line | Note |
+|---|---|---|---|---|---|---|
+| FERG | 44 | 250.12 | 257.86 | +3.09 | 262.626 | below line, hold hard stop 232.61 |
+| NOC | 18 | 544.37 | 570.78 | +4.85 | 571.589 | **spiked to 571.90/+5.06% intra-run then settled to +4.85% — treated as a single-tick spike, NOT converted. On the cusp — midday converts if it reclaims ≥571.59 and holds.** |
+| PG | 65 | 148.06 | 173.89 | +17.44 | — | 10% trailing floor 157.104 active |
+| RSG | 44 | 218.00 | 248.32 | +13.91 | — | 10% trailing floor 231.111 active |
+| SPY | 59 | 759.75 | 733.26 | −3.49 | — | index-floor sleeve, NO stop by design |
+
+**Open orders:** exactly 4 (FERG hard 232.61 `ea91d0f9`; NOC hard 506.26 `59a67c62`; PG trail 157.104 `272e2864`; RSG trail 231.111 `135c200e`). SPY 59 unencumbered. No orders placed, cancelled, or modified this run.
+
+**Risk/Trader decisions:**
+- **Research:** WMB still the best bench idea (~71 B+, 3 signals). **Risk:** it's the session before November NFP (binary macro print) — the binary-macro-print entry advisory is a *near-veto* on initiating fresh single-name beta into a known binary print; the pre-market plan's own strong default was to wait past NFP. **Trader:** DECLINED to initiate — WMB stays on watch, revisit after NFP (Fri). No guardrail bent; simply not a clean time to add beta.
+- **No conversions:** FERG +3.09% (below line). NOC touched +5.06% on one print but settled to +4.85% — not a sustained +5%, so the hard stop stands (converting on a spike that immediately retraces would anchor a trailing floor on noise). Flagged for midday.
+- **No sells:** all 4 theses INTACT — no −7% breach, no thesis break, no guidance cut, no downgrade, no litigation, no exec departure.
+- **SPY sweep:** `spy_floor.py` (equity 97627.48, cash 10495.23, spy 733.47) → **action:none** — cash is within one SPY share of the $10,000 cushion (~$495 above). Nothing to sweep.
+- **Daily loss cap:** intraday −0.358%, far from −3%. Not in play (moot — no buys).
+
+**Benchmark (intraday indicative, reconcile at close):** day equity −0.358% vs SPY −0.75% → **day alpha ≈ +0.39 pp** (beating the market on a down-tape day). WTD (baseline Fri 11/27 close: equity 97,475.95 / SPY 728.86): equity +0.155% vs SPY +0.609% → **WTD alpha ≈ −0.45 pp** (behind — SPY out-rallied our calmer book Mon/Tue).
+
+**Weekly budget:** conviction buys 0 of 3 used (last trade 11/18 FERG). Sleeve 4 of 5 (one open slot). Defensive count 2 of 4 (PG, RSG) + the carried NOC-classification flag for Friday's review.
+
+**Handoff → midday (Thu 12/03, 1:00 PM ET):** Clock gate first; confirm is_open. Re-verify exactly 4 open orders + SPY(59) unencumbered. **★ NOC +5% conversion watch (TOP TASK):** NOC +4.85%, ~$0.80 under the $571.59 line — if it reclaims ≥~$571.59 and holds, convert the −7% hard stop (506.26 `59a67c62`) → 10% trailing (qty 18, GTC). FERG convert at ≥$262.63 (~$4.77 away). SPY sweep expect action:none unless a stop frees cash. **No fresh single-name beta into Fri NFP** (WMB waits). Carry the NOC defensive-classification flag into Friday's weekly review (do not force-sell NOC — grandfathered).

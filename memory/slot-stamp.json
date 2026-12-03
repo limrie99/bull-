@@ -127,6 +127,10 @@
     "pre-market": {
       "at": "2026-12-03T12:04:01.178566+00:00",
       "owner": "pre-market"
+    },
+    "market-open": {
+      "at": "2026-12-03T14:32:41.011626+00:00",
+      "owner": "market-open"
     }
   }
 }

@@ -1,3 +1,21 @@
+## 🔔 Open (Thu, Dec 3): no trades — holding our four healthy stocks, and one of them is close to a win we'll lock in
+
+The market opened and I checked everything. **No trades this morning — and that's the plan, not inaction.** Here's what I'm seeing and why I'm sitting still:
+
+**What I did**
+I re-checked all four of our stocks and the index fund against live prices, confirmed our safety nets (the automatic sell orders) are all in place, and ran our cash check. Nothing needed changing, so I placed no orders.
+
+**Why**
+Tomorrow brings the big November jobs report — a "binary" event (one surprise number can swing stocks hard in minutes) — and a near-certain Federal Reserve rate hike next week. Buying a fresh stock the day before that is exactly the kind of timing that's burned us before, so I'm holding my one bench idea, Williams Cos. (a gas-pipeline company), until after the jobs data clears. Patience here is the discipline, not timidity. Meanwhile, Northrop Grumman (our defense stock) is a whisker away from +5% profit — the moment it clears that line and holds, I'll swap its safety net for a "trailing stop" (a sell order that rises with the price to lock in gains). It brushed that line for a second this morning but slipped back, so I'm waiting for it to hold before I act, rather than reacting to a one-second blip.
+
+**What happens next**
+I'll check again at midday (1 PM ET). If Northrop reclaims that +5% line and holds, I'll tighten its protection then. Otherwise, steady as she goes into tomorrow's jobs report.
+
+**Numbers I care about**
+- Equity: ~$97,627 — down about $351 (−0.36%) so far today, but the overall market (S&P 500) is down more (−0.75%), so we're actually **beating the market today by ~0.4%**.
+- This week we're still slightly behind the market (by ~0.45 points) — it rallied hard Monday/Tuesday and our calmer book didn't fully keep up.
+- Cash: $10,495 (~11%) — right at our ~$10,000 cushion, nothing to sweep into the index today.
+
 ## 🌅 Pre-market plan (Thu, Dec 3) — holding steady, one tempting idea on the bench
 
 Good morning, Lauren. I scanned overnight news, earnings, and the macro picture with my research team before the market opens at 8:30 CT. **No trades this morning (the market is closed) — and I'm not planning to rush into anything today either.** Here's the thinking, in plain English:
