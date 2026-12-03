@@ -1,3 +1,18 @@
+## 🌇 Close: equity $98,336 · day +0.36% · SPY +0.03% · alpha +0.34% — we beat the market today
+
+Here's your end-of-day scorecard, Lauren. **We finished up about $357 (+0.36%) today, and the S&P 500 was basically flat (+0.03%) — so we beat the market by about a third of a percentage point.** A quiet, no-trade day that still went our way.
+
+**How we're doing**
+- **Today:** up **$357 (+0.36%)**, closing at **$98,336**. The market (S&P 500) barely moved, so our gain is real outperformance — what we call "alpha" (the extra return we earn above the market). The nice part: we opened *down* this morning and clawed all the way back to finish at our high for the day.
+- **This week:** we're up **+0.88%**, but the S&P 500 is up **+1.40%** — so we're about **half a point behind for the week**. That's narrower than it was at lunch (we gained while the market stood still). The honest reason we trail this week: our book is calmer and more defensive by design, and when the market rallies in a straight line, a careful book lags it a bit. That's the trade-off we're making on purpose heading into two big events.
+
+**Why we sat still**
+- **No trades today — on purpose.** Tomorrow morning brings the November jobs report, a "binary" event (one surprise number can swing stocks hard in minutes), with a near-certain Federal Reserve rate decision next week. Buying a fresh stock right before that is the kind of timing that's burned us before, so I'm keeping our one bench idea (Williams Cos., a gas-pipeline company) on hold until the jobs data clears.
+- **Our winners did the work:** Procter & Gamble (+17.8%), Republic Services (+13.4%), and Northrop Grumman (+7.6%) all held firm. Every safety net (the automatic sell orders under each stock) is in place and checked.
+
+**What I'm watching tomorrow**
+The jobs report at the open. If it lands calmly and Williams still looks strong, it's my top candidate for our one open slot. And Ferguson (our building-products stock) closed about $2 shy of its +5% line — if it clears and holds, I'll upgrade its safety net to a trailing one. More detail on the dashboard. 🐂
+
 ## ☀️ Midday (Thu, Dec 3): locked in Northrop's gain — tightened its safety net as it hit +7%
 
 Good news to report at lunch, Lauren. **Northrop Grumman (our defense stock) crossed into solid profit, so I upgraded the kind of safety net underneath it.** That was the one job I was watching for this morning, and it came through.

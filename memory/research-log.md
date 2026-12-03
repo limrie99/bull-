@@ -16745,3 +16745,41 @@ Conviction stock mv $43,901.02 (44.80%); SPY sleeve 44.49%; cash 10.71%. Largest
 **Weekly budget:** conviction buys 0 of 3 used (last trade 11/18 FERG). Sleeve 4 of 5 (one open slot). Defensive count 2 of 4 (PG, RSG) + the carried NOC-classification flag for Friday's review.
 
 **Handoff → market-close (Thu 12/03, 4:00 PM ET):** Clock gate first; a close run is not the close while Alpaca says the bell is >20 min away. **Daily close message MANDATORY (scorecard + Telegram).** Re-verify exactly 4 open orders + SPY(59) unencumbered — NOC now trails (floor 525.81). FERG convert at ≥$262.63 (~$2.69 away) if it crosses and holds. SPY sweep expect action:none unless a stop frees cash. Reconcile WTD alpha at the official close. No fresh single-name beta into Fri NFP (WMB waits). Carry the NOC defensive-classification flag into Friday's weekly review (do not force-sell NOC — grandfathered).
+
+## 2026-12-03 16:00 ET · MARKET-CLOSE — Day summary (no trades, no fills)
+
+**Clock gate:** `market_clock.py --slot market-close --claim` → **DUE** (16:00 EST, 0.9 min after bell, winter cron `0 21 * * 1-5`, real ring) → **CLAIMED** (owner bull). `/v2/clock` is_open=false (bell just rang; next_open 12/04 09:30 ET). 4 required keys non-empty; EQUIBLES empty (skip). Inbox no Pending; Astra no proposals.
+
+**Closing account:** equity **$98,336.08** · cash $10,495.23 (10.67%) · long_mv $87,840.85 · last_equity (12/02 close) $97,978.59. status ACTIVE, trading_blocked false.
+
+**Closing positions (official marks):**
+| Sym | Qty | Avg | Close | P/L% | MV | Stop |
+|---|---|---|---|---|---|---|
+| FERG | 44 | 250.12 | 260.63 | +4.20 | $11,467.72 | −7% hard 232.61 |
+| NOC | 18 | 544.37 | 585.63 | +7.58 | $10,541.34 | 10% trail 529.20 |
+| PG | 65 | 148.06 | 174.35 | +17.76 | $11,332.75 | 10% trail 157.833 |
+| RSG | 44 | 218.00 | 247.20 | +13.39 | $10,876.80 | 10% trail 231.111 |
+| SPY | 59 | 759.75 | 739.36 | −2.68 | $43,622.24 | index sleeve, no stop |
+
+**Open orders:** exactly 4 (FERG hard 232.61 `ea91d0f9`; NOC trail 529.20 `b8612a89`; PG trail 157.833 `272e2864`; RSG trail 231.111 `135c200e`). SPY 59 unencumbered. **Zero fills today** (closed-orders after 00:00Z = 0).
+
+**Day P/L:** **+$357.49 / +0.3649%** (equity 98,336.08 vs prior close 97,978.59).
+**SPY day:** 738.845 → 739.03 = **+0.0250%** (flat). **Day alpha = +0.34 pp** (beat the market).
+**WTD** (baseline Fri 11/27 close: equity 97,475.95 / SPY 728.86): equity **+0.8824%** vs SPY **+1.3953%** → **WTD alpha ≈ −0.51 pp** (behind; narrowed from −0.73 pp at midday — we gained today, SPY flat).
+
+**Trades placed:** none (0 of 3 weekly conviction buys used; last trade 11/18 FERG). Market closed at the close run → no SPY sweep.
+
+**What worked:**
+- Holding our winners paid today — NOC (+7.58%), PG (+17.76%), RSG (+13.39%) all firm; book finished at its intraday high (+0.36%) after a red morning open (−0.36%). Recovery into the close.
+- Beating SPY on a flat tape (+0.34 pp day alpha) — the defensive tilt (PG/RSG) and NOC's run did the work while the index went nowhere.
+- Discipline held: no chasing fresh beta the session before NFP; stops all verified resting.
+
+**What didn't / watch:**
+- WTD alpha still −0.51 pp — the calmer book has trailed SPY's week-long rally (SPY +1.40% WTD). We're playing defense into two binaries (NFP + FOMC) by design, but it costs relative return in a straight-up tape.
+- The open conviction slot (4 of 5) remains unfilled — WMB deferred past NFP. Opportunity cost if the tape keeps ripping, but the binary-print veto is the right call.
+- FERG stalled ~$2.00 shy of its +5% convert line ($262.63) — still on a −7% hard stop, the only non-trailing conviction name.
+
+**Open questions for tomorrow (Fri 12/4):**
+- November NFP prints pre-market — the week's biggest binary. Orderly print + WMB still clearing the gate = the lead candidate for the open slot (verify live beta first). No fresh beta before the print.
+- Does FERG clear and hold ≥$262.63 to earn its trailing-stop upgrade?
+- Friday weekly-review owns the full weekly alpha reconciliation vs SPY + the NOC defensive-classification decision (grandfathered — do not force-sell).
