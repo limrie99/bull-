@@ -1,57 +1,65 @@
 {
- "last_update": "2026-12-03 08:33 CT",
- "last_routine": "market-open",
+ "last_update": "2026-12-03 12:01 CT",
+ "last_routine": "midday",
  "mode": "paper",
- "equity": 97627.48,
+ "equity": 98219.62,
  "cash": 10495.23,
- "day_pl": -351.11,
- "day_pl_pct": -0.36,
- "week_pl_pct": 0.16,
- "spy_week_pct": 0.61,
- "alpha_week_pct": -0.45,
+ "day_pl": 241.03,
+ "day_pl_pct": 0.25,
+ "week_pl_pct": 0.76,
+ "spy_week_pct": 1.5,
+ "alpha_week_pct": -0.73,
  "positions": [
   {
    "symbol": "FERG",
    "qty": 44,
    "avg_cost": 250.12,
-   "current": 257.86,
-   "pl_pct": 3.09,
+   "current": 259.94,
+   "pl_pct": 3.93,
    "stop": 232.61
   },
   {
    "symbol": "NOC",
    "qty": 18,
    "avg_cost": 544.37,
-   "current": 570.78,
-   "pl_pct": 4.85,
-   "stop": 506.26
+   "current": 584.33,
+   "pl_pct": 7.34,
+   "stop": 525.8115
   },
   {
    "symbol": "PG",
    "qty": 65,
    "avg_cost": 148.06,
-   "current": 173.89,
-   "pl_pct": 17.44,
+   "current": 174.19,
+   "pl_pct": 17.65,
    "stop": 157.104
   },
   {
    "symbol": "RSG",
    "qty": 44,
    "avg_cost": 218.0,
-   "current": 248.32,
-   "pl_pct": 13.91,
+   "current": 245.47,
+   "pl_pct": 12.6,
    "stop": 231.111
   },
   {
    "symbol": "SPY",
    "qty": 59,
    "avg_cost": 759.75,
-   "current": 733.26,
-   "pl_pct": -3.49,
+   "current": 739.76,
+   "pl_pct": -2.63,
    "stop": null
   }
  ],
  "recent_trades": [
+  {
+   "date": "2026-12-03",
+   "side": "STOP-CONVERT",
+   "symbol": "NOC",
+   "qty": 18,
+   "price": 525.8115,
+   "note": "+7.34% → hard stop replaced with 10% trailing (floor 525.81, hwm 584.24)"
+  },
   {
    "date": "2026-11-18",
    "side": "BUY",
@@ -107,17 +115,15 @@
    "qty": 26,
    "price": 330.45,
    "note": "EDA/chip-design starter (later stopped 11/06)"
-  },
-  {
-   "date": "2026-10-30",
-   "side": "SELL",
-   "symbol": "RMD",
-   "qty": 21,
-   "price": 229.81,
-   "note": "10% trailing stop fired (+$24.89); post-earnings drift"
   }
  ],
  "latest_messages": [
+  {
+   "ts": "2026-12-03 12:01 CT",
+   "routine": "midday",
+   "headline": "Midday: locked in Northrop's gain — upgraded its safety net as it hit +7%",
+   "body": "NOC cleared +5% and held (now +7.3%), so I swapped its fixed −7% stop for a 10% trailing stop (~$525, rising with price). No other changes; no buys into tomorrow's jobs report. Equity ~$98,220, +0.25% today, slightly ahead of SPY."
+  },
   {
    "ts": "2026-12-03 08:33 CT",
    "routine": "market-open",

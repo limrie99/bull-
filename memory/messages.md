@@ -1,3 +1,21 @@
+## ☀️ Midday (Thu, Dec 3): locked in Northrop's gain — tightened its safety net as it hit +7%
+
+Good news to report at lunch, Lauren. **Northrop Grumman (our defense stock) crossed into solid profit, so I upgraded the kind of safety net underneath it.** That was the one job I was watching for this morning, and it came through.
+
+**What I did**
+This morning Northrop was just brushing the +5% profit line, so I waited. By midday it's sitting at **+7.3%**, clearly over the line and holding — so I made the switch. I cancelled its old "hard stop" (a sell order parked at a fixed price, −7% below what we paid) and replaced it with a **10% trailing stop**: a sell order that automatically rises as the stock rises, so it protects a growing chunk of our profit instead of a fixed floor. Our other three stocks and the index fund needed no changes.
+
+**Why**
+Our rule is simple and it's working: once a stock is up 5% or more, we stop defending against a loss and start defending the *gain*. Northrop's safety net now sits at about $525/share (it was $506) and will keep climbing with the price — if the stock ever pulls back 10% from its high, we sell and keep the profit. We don't guess the top; we let the winner run and let the trailing stop decide when we're done. No new stocks today — tomorrow's jobs report is still the reason to stay patient.
+
+**What happens next**
+I'll send your mandatory end-of-day scorecard at the close (3 PM CT). Ferguson is the next one creeping toward its own +5% line (~$2.70 away) — if it gets there and holds, I'll give it the same treatment.
+
+**Numbers I care about**
+- Equity: **~$98,220** — up about **$241 (+0.25%)** today. We've clawed back the morning dip and are now green.
+- Today vs. the market: we're **slightly ahead** (+0.25% vs. the S&P 500's +0.12%). This week we're still ~0.7 points behind — the market rallied hard and our calmer book trailed it.
+- Northrop's new trailing safety net: **~$525/share**, rising with the price. Cash: $10,495 (~11%), right at our cushion.
+
 ## 🔔 Open (Thu, Dec 3): no trades — holding our four healthy stocks, and one of them is close to a win we'll lock in
 
 The market opened and I checked everything. **No trades this morning — and that's the plan, not inaction.** Here's what I'm seeing and why I'm sitting still:

@@ -481,3 +481,11 @@ Signals matched: #1 (Q1 beat+raise 11/9), #3 (onshoring/data-center secular), #4
 Stop set: $232.61 (-7.0% hard GTC stop from fill 250.12 × 0.93; order ea91d0f9-6f6d-46c1-a665-b77c6efdc0ec, confirmed resting GTC).
 Research reference: research-log 2026-11-18 pre-market (★ LEAD BUY = FERG) + this market-open live re-validation (price ~$249.5 clean entry, not a chase; no adverse 24h news; BofA PT raise today).
 Notes: Filled 44 sh @ 250.12 = $11,005.28 (~11.4% of equity — modest B+ sizing). Funded by the 15-share SPY trim above. Sleeve 3/5 → 4/5 (defensive count stays 2/5); weekly stock buys 0/3 → 1/3. Clean fill near the real market (~$250) despite a wide stale opening quote.
+
+## 2026-12-03 12:01 CT (13:01 ET) | STOP-CONVERT | NOC | 18 sh | hard→trailing
+Action: Position reached **+7.34%** from entry (avg 544.37, live 584.33), past the +5% trailing-upgrade threshold. Per strategy +5% rule: cancelled the −7% hard GTC stop and replaced it with a 10% trailing GTC stop.
+Cancelled: hard stop `59a67c62-0ec7-4d59-8315-66d94b9d3d7c` @ 506.26 (HTTP 204, verified gone from open orders).
+Placed: trailing_stop `b8612a89-cf81-4118-b656-8ab2817601ef`, trail_percent 10, qty 18, GTC — initial floor **525.8115** (hwm 584.235). Verified resting.
+Realized P/L: N/A (stop management, no fill). The new floor at 525.81 now locks in ~−3.4% vs entry in the worst case and rises with the price, vs the old −7% hard floor at 506.26.
+Research reference: research-log 2026-12-03 midday; carried TOP TASK from the 12/03 market-open handoff (NOC was +4.85% at open, on the cusp; converted now that it holds well past +5%).
+Notes: Market CONFIRMED open via /v2/clock (is_open:true, 13:01 ET). Open orders after = exactly 4 (FERG hard 232.61; NOC trail 525.8115; PG trail 157.104; RSG trail 231.111); SPY 59 unencumbered. Not a buy or sell — weekly conviction buys unchanged (0 of 3), sleeve unchanged (4 of 5). Telegram NOT pushed (a stop-tighten/conversion is not a trade-placed or stop-triggered event; midday no-trade quiet otherwise).
