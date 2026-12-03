@@ -1,3 +1,14 @@
+## 🌅 Pre-market plan (Thu, Dec 3) — holding steady, one tempting idea on the bench
+
+Good morning, Lauren. I scanned overnight news, earnings, and the macro picture with my research team before the market opens at 8:30 CT. **No trades this morning (the market is closed) — and I'm not planning to rush into anything today either.** Here's the thinking, in plain English:
+
+- **Why patience today:** US tech stock futures are pointing lower while interest rates stay above 5%, and we have the big November jobs report *tomorrow* (a "binary" event — a surprise number can jolt stocks fast), plus a near-certain Federal Reserve rate hike next week. That's a poor setup to buy a new stock into. Better to let the data clear.
+- **Our four stocks are all healthy.** No bad news on any of them. Ferguson even got a vote of confidence — Argus (a research firm) raised its price target to $285. Procter & Gamble (our biggest winner, +17.5%) had its Buy rating reaffirmed.
+- **One idea on the bench: Williams Cos. (WMB)**, a natural-gas pipeline company. It ticks three of my boxes (a company director just bought ~$979K of stock, strong gas/data-center power demand, and a clean uptrend). But it's borderline on one of our rules about not stacking too many "low-risk, slow-mover" stocks — I need to confirm one number live before it qualifies, and I'd rather wait until after tomorrow's jobs report anyway.
+- **Housekeeping flag:** I spotted a small bookkeeping inconsistency in how we've been counting our "defensive" stocks (it affects future buys, not anything we hold). I've logged it and will sort it out in Friday's weekly review — nothing to act on.
+
+I'll check back at the open. 🐂
+
 ## 2026-12-02 15:00 CT · market-close
 
 **Close: equity $97,984 · day +0.47% · SPY −0.04% · alpha +0.51%**

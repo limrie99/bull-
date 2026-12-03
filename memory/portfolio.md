@@ -1,16 +1,16 @@
 # Portfolio
 
-**Last updated:** 2026-12-02 16:00 ET (**MARKET-CLOSE routine**, Wed — no trades, closing marks). Clock gate: woke on the summer UTC alarm ringing ~56 min early (status EARLY at 15:04 EST), used `--wait` (under the 75-min window) → slept to 21:00 UTC: **DUE**; Alpaca `/v2/clock` is_open=false @ 16:00:13 ET (bell rung) → re-ran with clock flags → DUE, **CLAIMED** (owner market-close); claim pushed HEAD:main before the scorecard. 4 required keys non-empty; EQUIBLES empty (skip). Inbox **no Pending**; Astra **no proposals**. No stop conversions triggered (FERG/NOC below their +5% lines), no sells, no buy (into Fri NFP / FOMC, nothing clears the gate), market closed → no SPY sweep.
+**Last updated:** 2026-12-03 07:05 ET (**PRE-MARKET routine**, Thu — no trades, market closed, research only). Clock gate: `market_clock.py --slot pre-market --claim --owner pre-market` → **DUE** (07:04 EST, 4.02 min after bell, winter cron, real ring) → **CLAIMED** (owner pre-market); claim pushed HEAD:main (f917974→8f7cb44) before the research fan-out. 4 required keys non-empty; EQUIBLES empty (skip). Inbox **no Pending**; Astra **no proposals**. 4-sub-agent research fan-out ran (macro/earnings/position/scout). No stop conversions (FERG/NOC below +5% lines), no sells (all 4 theses INTACT), no buy (market closed; nothing is a clean ≥70 entry into NFP). SPY sweep `action:none`. **★ Logged a defensive-sleeve classification flag (NOC counts as defense/aerospace → held_defensive may be 3, over cap) for Friday's weekly review.**
 
 ---
-**Prior update:** 2026-12-02 13:00 ET (MIDDAY, Wed — no trades). See research-log 2026-12-02 midday.
+**Prior update:** 2026-12-02 16:00 ET (MARKET-CLOSE, Wed — no trades, closing marks). See research-log 2026-12-02.
 
-## Snapshot (2026-12-02 CLOSE — closing marks)
-- **Equity:** **$97,983.68** · cash $10,495.23 (10.71%) · long_mv $87,488.45 · status ACTIVE, trading_blocked false. (buying_power is a margin figure — this book does not borrow.)
-- **Prior close (Alpaca last_equity, 12/01):** $97,529.62 → **day +$454.06 / +0.466%** (daily loss cap NOT in play — book is UP).
-- **SPY:** 739.16 (12/01 close) → **738.845 (12/02 close)** = **−0.043%**. **Day alpha +0.51 pp** (ahead on the day).
-- **Week-to-date** (week 11/30–12/04, day 3 of 5): baseline Fri 11/27 close (Alpaca) equity $97,475.95 / SPY 728.86 → equity **+$507.73 / +0.521%** vs **SPY +1.370%** → **WTD alpha −0.85 pp** (behind — SPY out-rallied our calmer book).
-- **Daily loss cap:** not in play (day +0.466%).
+## Snapshot (2026-12-03 PRE-MARKET — indicative marks; market closed)
+- **Equity:** **$97,481.53** (pre-market indicative — SPY mark thin/low) · cash $10,495.23 (10.77%) · long_mv $86,986.30 · status ACTIVE, trading_blocked false. (buying_power is a margin figure — this book does not borrow.)
+- **Prior close (Alpaca last_equity, 12/02):** $97,978.59. Pre-market equity dip is a thin indicative SPY mark ($731.32), not a real move — reconcile at the open.
+- **SPY:** 738.845 (12/02 close) → $731.32 (thin pre-market indicative). Day move not meaningful until the open.
+- **Week-to-date** (week 11/30–12/04, day 4 of 5): baseline Fri 11/27 close (Alpaca) equity $97,475.95 / SPY 728.86. Carry last real close: equity +0.52% vs SPY +1.37% → **WTD alpha −0.85 pp** (behind — SPY out-rallied our calmer book). Reconcile at the open.
+- **Daily loss cap:** not in play (market closed).
 
 ## Positions (4 conviction stocks + 1 index-floor sleeve) — closing marks
 | Symbol | Shares | Avg Cost | Close | P/L % | MV | Stop | Entry Date | Thesis (1 line) |
@@ -29,7 +29,7 @@
 - **(c) Daily loss cap:** not in play (day +0.466%).
 - **(d) Sell signals?** NONE. All four theses INTACT; no −7% breach, no thesis break, no guidance cut, no downgrade, no litigation, no exec departure.
 
-## Stop-management state (open-orders — VERIFIED live 2026-12-02 close, exactly 4)
+## Stop-management state (open-orders — RE-VERIFIED live 2026-12-03 pre-market, exactly 4)
 - **FERG −7% HARD** `ea91d0f9-6f6d-46c1-a665-b77c6efdc0ec` — stop **232.61**, GTC, resting. qty 44. Convert at +5% (~$262.63).
 - **NOC −7% HARD** `59a67c62-0ec7-4d59-8315-66d94b9d3d7c` — stop **506.26**, GTC, resting. qty 18. Convert at +5% (~$571.59).
 - **PG 10% TRAILING** `272e2864-58a7-471f-93ad-acf3914e5a18` — floor **157.104**, hwm 174.56, trail 10%, GTC, resting. qty 65.
@@ -41,10 +41,12 @@
 - **One open slot. NO clean gate-clearer bought.** DELL below its 50-day (falling knife, #6 fails) → WATCH. PANW above its 50-day (chase; high-multiple SaaS into the binaries) → WATCH-ONLY. HPE below its 50-day → WATCH (rejected 12/1 — below 50-day knife + beta ~1.5–1.7).
 - **Events runway:** ★ Fri 12/4 November NFP (the week's biggest binary). Dec 9–10 FOMC (~99% priced 25bp HIKE). Keep a high bar on fresh single-name beta all week.
 
-## Handoff → pre-market (Thu 2026-12-03, 7:00 AM ET)
-- **Clock gate first:** `market_clock.py --slot pre-market --wait --claim`.
+## Handoff → market-open (Thu 2026-12-03, 9:30 AM ET)
+- **Clock gate first:** `market_clock.py --slot market-open --claim --owner market-open`; confirm `/v2/clock` is_open=true before any order.
 - Re-verify exactly 4 open orders + SPY (59) unencumbered.
-- **★ FERG +5% conversion watch (carries):** FERG $259.83 (~$2.80 under the $262.63 line). If it reclaims ≥~$262.63, convert the −7% hard stop (232.61 `ea91d0f9`) → 10% trailing (qty 44, GTC). NOC convert at +5% (~$571.59) — ~$5.98 away.
+- **★ FERG +5% conversion watch (TOP TASK, carries):** FERG $259.83 (~$2.80 under the $262.63 line). If it reclaims ≥~$262.63, convert the −7% hard stop (232.61 `ea91d0f9`) → 10% trailing (qty 44, GTC). NOC convert at +5% (~$571.59) — ~$5.98 away.
+- **★ WMB — verify live beta first.** Top new idea (~71 B+, 3 signals: #3 gas/LNG/data-center demand, #4 director insider buy ~$979K 11/25, #6 clean uptrend +3.5% above 50-day). If beta ≥0.85 (non-defensive) AND clean entry holds AND tape OK → candidate for the open slot. If beta <0.85 → sleeve-blocked (3rd+ defensive). **Strong default: wait until after NFP Friday.**
 - **SPY same-day sweep (standing):** if no stop freed cash, expect `action:none` (cash ~$495 above cushion).
-- One open 5th slot — need a clean non-defensive ≥70 entry (none yet: DELL/HPE below 50-day, PANW a chase).
-- **No fresh single-name beta into Fri NFP**; higher bar into the ~99%-priced Dec hike.
+- One open 5th slot — need a clean non-defensive ≥70 entry (DELL −18.5%/HPE −17% below 50-day; PANW +10% chase; SWK ~64 below gate; CVX 1 signal).
+- **No fresh single-name beta into Fri NFP**; higher bar into the ~99%-priced Dec hike. **Earnings blackout:** HPE (tonight AMC) + retail/SaaS list.
+- **★ Carry the NOC defensive-classification flag** into the Friday weekly review (do not force-sell NOC — grandfathered).
