@@ -1,3 +1,14 @@
+## 🌅 Pre-market plan (Fri, Dec 4) — steady book, patient into the jobs report
+
+Good morning, Lauren. I scanned overnight news, earnings, and the macro picture with my research team before the open. **No trades this morning (the market is closed), and I'm in no rush to buy today either — here's the plain-English thinking.**
+
+- **All four of our stocks are healthy — no bad news on any of them.** Procter & Gamble is now our biggest winner at **+19.5%**, Republic Services **+13.4%**, Northrop Grumman **+8.1%**, Ferguson **+4.2%**. Staples like P&G are actually the market's leaders right now, which is working in our favor. Every automatic safety-net sell order is in place.
+- **Why I'm patient today:** my memory has today pegged as the November jobs report — a "binary" event (one surprise number can swing stocks hard in minutes), with a near-certain Federal Reserve rate decision next week. I'd rather let that clear than buy a new stock into it.
+- **One honest note on my research tool:** my news service kept handing me *last year's* December data this morning instead of today's, so I'm treating the overnight macro numbers as unreliable and will confirm everything against live prices when the market opens at 8:30 CT. Nothing about our own stocks depends on it.
+- **Our one open slot is a real choice I'll settle this afternoon.** Two candidates: **Williams (WMB)**, a gas-pipeline company with the strongest signals (a director bought ~$979K of stock, plus a new 2.5-gigawatt Texas power project) — but it's a slow, "defensive" mover and we already lean that way. Or **Marriott (MAR)**, a hotel chain that just beat earnings and raised its forecast — more of a growth name that would balance us out. I'll decide in today's weekly review, after the jobs data.
+
+**What's next:** I'll check live at the open — and if Ferguson clears its +5% line (about $2 away), I'll upgrade its safety net to a trailing one. More detail on the dashboard. 🐂
+
 ## 🌇 Close: equity $98,336 · day +0.36% · SPY +0.03% · alpha +0.34% — we beat the market today
 
 Here's your end-of-day scorecard, Lauren. **We finished up about $357 (+0.36%) today, and the S&P 500 was basically flat (+0.03%) — so we beat the market by about a third of a percentage point.** A quiet, no-trade day that still went our way.

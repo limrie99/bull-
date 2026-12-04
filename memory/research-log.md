@@ -1,3 +1,42 @@
+# 2026-12-04 ~07:05 ET — PRE-MARKET (Fri · NFP day per memory) · Opus 4.8 · NO TRADES
+
+**Clock gate.** `market_clock.py --slot pre-market --claim` → **status DUE** (America/New_York 07:03 EST, 3.06 min after the 7:00 AM ET bell time; winter cron `0 12`, real ring — not an early summer alarm). `--claim` → **CLAIMED** (owner bull, no competing claim). Market **CLOSED** (Alpaca `/v2/clock` is_open=false, next_open 12/04 09:30 ET) → research only, no orders. 4 required keys non-empty; EQUIBLES empty (skip `equibles.md`). Inbox **no Pending**; Astra **no proposals** (file still "No proposals yet").
+
+**Live Alpaca @ pre-market.** Equity **$98,326.55** (pre-market indicative mark); last_equity (12/03 close) $98,377.46; cash $10,495.23 (10.68%). Positions 5; SPY 59 unencumbered. Indicative marks: FERG $260.63 (+4.20%), NOC $588.50 (+8.11%), PG $177.00 (+19.55%), RSG $247.20 (+13.39%), SPY $735.40 (−3.20%, thin pre-market mark). WTD (carried from 12/03 close): equity +0.88% vs SPY +1.40% → **WTD alpha −0.51 pp** (behind on the week; Friday weekly-review owns the full reconciliation).
+
+**Research fan-out: 4 sub-agents (macro, earnings, position, opportunity scout), parallel, Perplexity sonar-pro.**
+
+## Market context
+- **★ DATA-QUALITY CAVEAT (important).** The macro sub-agent could not get Perplexity to return **2026-12-04** data — every query came back tagged **December 2025** (overnight levels, headlines, Fed pricing). So all macro numbers below are a **stale-year proxy, NOT confirmed for today**. Two memory premises were *contradicted* by the 2025 proxy: (a) the 2025 Nov NFP was *delayed* (no Fri 8:30 print that year), and (b) 2025 FedWatch showed a ~87% *CUT*, not a hike. This does **not** change our standing memory (which says Fri 12/4 = Nov NFP, Dec 9–10 FOMC ~99% priced for a 25bp HIKE) — but it means we must **confirm live at the open**, not trade off pre-market macro figures. The data-year glitch is a research-tool limitation, not a portfolio problem; open/midday routines price everything off live Alpaca regardless.
+- **Proxy tape (UNCONFIRMED, 2025):** ES ~+0.1–0.2%, NQ ~+0.1–0.3% (mixed-to-slightly-higher); Europe firmer, Asia split. 10Y ~4.09%, 2Y ~3.52%, DXY ~99, WTI ~$59.7, gold ~$4,225. Softer core PCE / firm futures = mildly risk-on in that proxy — but do not rely on it.
+- **Earnings (Fri 12/4):** thin Friday calendar — **no confirmed $10B+ US large-cap reporting pre-open in our names/sectors.** TOL (homebuilder, ~$13B) possibly post-close — not relevant. **HPE date conflict:** sub-agent's sources date HPE's FQ4 to **Nov 23**, not 12/3 — the "HPE reports 12/3 AMC" blackout note in the watchlist may be stale; HPE's print (non-GAAP EPS $1.43 beat, strong FY27 guide) faded −6.7% after-hours off a +17% intraday pop. SentinelOne (S) beat, +12.7% — positive read-through for cyber (PANW).
+- **Sector theme (proxy):** rotation OUT of AI-mega-cap toward **defensive/value + staples** (supports PG); **cybersecurity** the standout tech pocket (PANW/S); **crude weak** (WTI soft, record US output) → headwind for CVX, **neutral** for WMB (WMB is fee-based midstream/LNG feedgas, not a crude-price story).
+
+## Portfolio watch (4 conviction stocks + SPY sleeve — all INTACT)
+- **FERG** +4.20% — no company-specific news/analyst action 12/3–12/4; consensus steady (avg PT ~$291). INTACT. Convert hard→trailing at ≥$262.63 if it clears and holds at the open (~$2 away at 12/3 close).
+- **NOC** +8.11% (already 10% trailing, floor ~$529) — no NOC-specific news; supportive intl defense backdrop (German €6.7B space package, allied spend). INTACT. **★ Carry the defensive-classification flag to today's weekly review** (NOC counts defensive per `sleeve.py`; grandfathered, no force-sell).
+- **PG** +19.55% (10% trailing, floor ~$157.8) — no adverse news; staples = relative-strength leadership group this quarter. INTACT.
+- **RSG** +13.39% (10% trailing, floor ~$231.1) — nothing RSG-specific; Zacks #3 Hold, no change. INTACT.
+- **SPY** −3.20% (index-floor sleeve, no stop by design, ~44% of book).
+- **No thesis-breakers across the four.** No −7% breach, no downgrade, no guidance cut, no litigation/exec departure. Caveat: Perplexity leans on aggregators, not a full real-time newswire — an unindexed note can't be fully ruled out.
+
+## Buy candidates (signals matched + conviction) — ONE open conviction slot; weekly buys 0/3
+- **WMB** (Williams, nat-gas midstream) — **~71 (B+), 3 signals.** #3 secular (new catalyst: **"Project Argo" 2.5-GW TX power project w/ an IG hyperscaler** — data-center/power demand), #4 (director Robb Turner Form 4, ~15,000 sh / ~$979K @ ~$65.27, filed 11/25) + three 12/3 PT bumps (Stifel $85→$87, MS $103→$104, CIBC $82→$86), #6 clean uptrend ($73.85 vs 50-day $69.91, +5.6%). **BUT beta ~0.66 → DEFENSIVE** → with NOC counted defensive the sleeve is already at/over the 2-cap (held_defensive=3). Highest raw conviction but deepens the defensive tilt. **Status: WATCH-TO-BUY, conditional; default wait past the jobs print; resolve the sleeve defensive-cap question first (weekly review).**
+- **MAR** (Marriott, consumer discretionary) — **~70, 2 signals.** #1 Q3 EPS ~$3.02 (~5.6% beat) + RAISED FY guidance; #6 uptrend ($424.05 vs 50-day $396.30, +7%). Beta ~1.14 (cyclical) — **the cleanest NON-defensive setup** (our stated preference to move off the tilt), and **no earnings until ~Feb 2027** (no near-term binary). Scout's top pick for the open slot. Right at the ≥70 gate — must re-confirm live price + beat/guidance details before scoring over the line.
+- **AVGO** (Broadcom) — strong AI secular (#3), beta ~1.5, but **earnings Dec 9 AMC (confirmed, 3 trading days out)** and premarket dipped below its 50-day. **Uninvestable this week** — revisit after the print.
+- **RTX** — raised 2026 sales guide ($97.0–97.5B), Wolfe top defense pick (#1, likely #6). But **defense = same tilt as NOC**; beta unconfirmed. Lower priority.
+- **Bench:** SWK $109.36 (above 50-day but Mizuho downgrade = yellow flag); **CVX $212.35 BELOW 50-day (fails #6) + crude headwind — not a buy;** PANW +14.2% to $461.91, ~+25% over 50-day — extended, no confirmed fresh catalyst, **don't chase.**
+
+## Sell candidates
+- **None.** All four theses INTACT; no −7% breach, no thesis break. SPY sleeve held by design.
+
+## Plan into the open / weekly review (Fri 2026-12-04)
+- **No trades at pre-market (market closed).** At the **open**, confirm live: (1) the jobs print (if it lands at 8:30 — verify, given the data-year caveat) and whether the tape is orderly; (2) FERG ≥$262.63 convert-and-hold; (3) SPY same-day idle-cash sweep → expect `action:none` (cash ~$495 over cushion). **No fresh single-name beta before the print clears.**
+- **Open slot decision is a genuine fork for post-print:** WMB (best raw conviction, but defensive — needs the sleeve-cap call) vs MAR (best non-defensive, diversifies the tilt, no near-term earnings). **Defensible to stay patient and let the number print before committing the slot — nothing forces a buy.**
+- **★ Today's weekly review owns:** (a) the NOC defensive-classification reconciliation (do not force-sell — grandfathered), (b) the WMB-vs-MAR sleeve-tilt decision, (c) full WTD alpha reconciliation vs SPY (−0.51 pp going in).
+
+---
+
 # 2026-12-03 ~07:05 ET — PRE-MARKET (Thu, normal full session) · Opus 4.8 · NO TRADES
 
 **Clock gate.** `market_clock.py --slot pre-market --claim --owner pre-market` → **status DUE** (America/New_York 07:04 EST, 4.02 min after the 7:00 AM ET bell time; winter cron `0 12`, real ring not an early summer alarm). `--claim` → **CLAIMED** (owner pre-market, no competing claim). Claim pushed `HEAD:main` (f917974→8f7cb44) BEFORE the research fan-out. Market **CLOSED** (pre-market) → research only, no orders. 4 required keys non-empty; EQUIBLES empty (skip `equibles.md`). Inbox **no Pending**; Astra **no proposals** (file still "No proposals yet").
