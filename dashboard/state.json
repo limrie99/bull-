@@ -1,170 +1,46 @@
 {
-  "last_update": "2026-12-04 12:03 CT",
-  "last_routine": "midday",
+  "last_update": "2026-12-04 16:02 ET",
+  "last_routine": "market-close",
   "mode": "paper",
-  "equity": 97900.98,
+  "equity": 97861.00,
   "cash": 10495.23,
-  "day_pl": -476.48,
-  "day_pl_pct": -0.48,
-  "week_pl_pct": 0.44,
-  "spy_week_pct": -0.06,
-  "alpha_week_pct": 0.5,
+  "day_pl": -516.46,
+  "day_pl_pct": -0.53,
+  "week_pl_pct": 0.40,
+  "spy_week_pct": -0.10,
+  "alpha_week_pct": 0.49,
   "positions": [
-    {
-      "symbol": "FERG",
-      "qty": 44,
-      "avg_cost": 250.12,
-      "current": 259.02,
-      "pl_pct": 3.56,
-      "stop": 232.61
-    },
-    {
-      "symbol": "NOC",
-      "qty": 18,
-      "avg_cost": 544.37,
-      "current": 584.88,
-      "pl_pct": 7.44,
-      "stop": 536.418
-    },
-    {
-      "symbol": "PG",
-      "qty": 65,
-      "avg_cost": 148.06,
-      "current": 176.39,
-      "pl_pct": 19.13,
-      "stop": 160.416
-    },
-    {
-      "symbol": "RSG",
-      "qty": 44,
-      "avg_cost": 218.0,
-      "current": 250.73,
-      "pl_pct": 15.01,
-      "stop": 231.111
-    },
-    {
-      "symbol": "SPY",
-      "qty": 59,
-      "avg_cost": 759.75,
-      "current": 728.41,
-      "pl_pct": -4.12,
-      "stop": null
-    }
+    { "symbol": "FERG", "qty": 44, "avg_cost": 250.12, "current": 258.83, "pl_pct": 3.48, "stop": 232.61 },
+    { "symbol": "NOC", "qty": 18, "avg_cost": 544.37, "current": 586.80, "pl_pct": 7.79, "stop": 536.418 },
+    { "symbol": "PG", "qty": 65, "avg_cost": 148.06, "current": 175.88, "pl_pct": 18.79, "stop": 160.416 },
+    { "symbol": "RSG", "qty": 44, "avg_cost": 218.00, "current": 251.30, "pl_pct": 15.28, "stop": 231.111 },
+    { "symbol": "SPY", "qty": 59, "avg_cost": 759.75, "current": 727.55, "pl_pct": -4.24, "stop": null }
   ],
   "recent_trades": [
-    {
-      "date": "2026-12-03",
-      "side": "STOP-CONVERT",
-      "symbol": "NOC",
-      "qty": 18,
-      "price": 525.8115,
-      "note": "+7.34% → hard stop replaced with 10% trailing (floor 525.81, hwm 584.24)"
-    },
-    {
-      "date": "2026-11-18",
-      "side": "BUY",
-      "symbol": "FERG",
-      "qty": 44,
-      "price": 250.12,
-      "note": "Ferguson conviction buy (1/3 wk); −7% hard stop 232.61"
-    },
-    {
-      "date": "2026-11-18",
-      "side": "SELL",
-      "symbol": "SPY",
-      "qty": 15,
-      "price": 732.602,
-      "note": "Index-floor trim to fund FERG; no stop on remaining 59"
-    },
-    {
-      "date": "2026-11-06",
-      "side": "BUY",
-      "symbol": "SPY",
-      "qty": 11,
-      "price": 736.4945,
-      "note": "Same-day idle-cash sweep after CDNS stop"
-    },
-    {
-      "date": "2026-11-06",
-      "side": "SELL",
-      "symbol": "CDNS",
-      "qty": 26,
-      "price": 307.09,
-      "note": "−7% hard stop fired (−$607.36); hot NFP flushed EDA"
-    },
-    {
-      "date": "2026-11-05",
-      "side": "BUY",
-      "symbol": "SPY",
-      "qty": 15,
-      "price": 762.5687,
-      "note": "Same-day idle-cash sweep to index floor"
-    },
-    {
-      "date": "2026-11-04",
-      "side": "SELL",
-      "symbol": "BP",
-      "qty": 214,
-      "price": 46.330093,
-      "note": "10% trailing stop fired (+$391.68); oil+policy headwind"
-    },
-    {
-      "date": "2026-11-02",
-      "side": "BUY",
-      "symbol": "CDNS",
-      "qty": 26,
-      "price": 330.45,
-      "note": "EDA/chip-design starter (later stopped 11/06)"
-    }
+    { "date": "2026-11-18 09:34", "side": "BUY", "symbol": "FERG", "qty": 44, "price": 250.12 },
+    { "date": "2026-11-06 14:40", "side": "BUY", "symbol": "SPY", "qty": 21, "price": 758.90 },
+    { "date": "2026-10-23 09:40", "side": "BUY", "symbol": "NOC", "qty": 18, "price": 544.37 },
+    { "date": "2026-10-08 09:35", "side": "BUY", "symbol": "PG", "qty": 65, "price": 148.06 },
+    { "date": "2026-09-18 09:33", "side": "BUY", "symbol": "RSG", "qty": 44, "price": 218.00 }
   ],
   "latest_messages": [
     {
-      "ts": "2026-12-04 12:03 CT",
+      "ts": "2026-12-04 16:02 ET",
+      "routine": "market-close",
+      "headline": "Close: equity $97,861 · day −0.53% · SPY −1.47% · alpha +0.95%",
+      "body": "Down $516 (−0.53%) but SPY fell −1.47%, so we beat the market again today and stay ahead on the week (+0.40% vs −0.10%). No trades — our defensive mix (PG, RSG, NOC) cushioned the drop; staying patient ahead of next week's Fed meeting. Weekly review at 5 PM."
+    },
+    {
+      "ts": "2026-12-04 13:03 ET",
       "routine": "midday",
       "headline": "Midday: steady, no changes — still ahead of the market",
-      "body": "No trades, deliberately. All four theses intact; every stop verified. The S&P 500 has drifted to −1.46% on the day while we're only −0.48% → still beating the market by about a full point. No midday buy: keeping the bar high after the November jobs report and ahead of next week's Fed decision; the open-slot choice (Williams vs Marriott) is settled in this afternoon's weekly review. Equity $97,901, cash ~$10.5k (nothing to sweep), 0/3 weekly buys used."
+      "body": "Quiet midday. Pulled live account, re-checked all four stocks and their stop orders, placed no trades. Day −0.48% vs SPY −1.46% — beating the market this afternoon."
     },
     {
-      "ts": "2026-12-04 08:33 CT",
+      "ts": "2026-12-04 09:33 ET",
       "routine": "market-open",
-      "headline": "Open: no trades — a green morning, and we're beating the market right now",
-      "body": "All four stocks green (PG +20.0%, RSG +15.1%, NOC +8.9%, FERG +3.8%), no bad news. We're up +0.20% while the S&P 500 is down ~0.44% this morning → about +0.64 pt of alpha. No buy: holding patient after the November jobs report, and the open-slot choice (Williams vs Marriott) is settled in this afternoon's weekly review. Watching Ferguson, ~$3 below its +5% stop-upgrade line. Cash ~$10.5k, nothing to sweep."
-    },
-    {
-      "ts": "2026-12-04 06:05 CT",
-      "routine": "pre-market",
-      "headline": "Pre-market plan: steady book, patient into the November jobs report",
-      "body": "All four stocks healthy (PG now +19.5%, our biggest winner; staples are leading the market). No trades — market's closed and I'm not rushing into the jobs report. One open slot is a real choice I'll settle this afternoon: Williams (WMB, strongest signals but defensive) vs Marriott (MAR, a growth name that balances our tilt). Note: my news tool returned stale year-ago data this morning, so I'll confirm everything on live prices at the open."
-    },
-    {
-      "ts": "2026-12-03 15:00 CT",
-      "routine": "market-close",
-      "headline": "Close: equity $98,336 · day +0.36% · SPY +0.03% · alpha +0.34% — we beat the market today",
-      "body": "Quiet, no-trade day that still went our way: up $357 (+0.36%) to $98,336 while the S&P 500 was flat (+0.03%) — about +0.34 pp of alpha. We opened down and recovered to close at the day's high. This week we're +0.88% vs SPY +1.40% (~0.5 pt behind) — the calmer, defensive book trails a straight-up rally by design. No trades: holding our winners (PG +17.8%, RSG +13.4%, NOC +7.6%) and staying patient ahead of tomorrow's November jobs report."
-    },
-    {
-      "ts": "2026-12-03 12:01 CT",
-      "routine": "midday",
-      "headline": "Midday: locked in Northrop's gain — upgraded its safety net as it hit +7%",
-      "body": "NOC cleared +5% and held (now +7.3%), so I swapped its fixed −7% stop for a 10% trailing stop (~$525, rising with price). No other changes; no buys into tomorrow's jobs report. Equity ~$98,220, +0.25% today, slightly ahead of SPY."
-    },
-    {
-      "ts": "2026-12-03 08:33 CT",
-      "routine": "market-open",
-      "headline": "Open: no trades · beating the market today (−0.36% vs SPY −0.75%) · NOC near a +5% lock-in",
-      "body": "Held all four stocks; no buy into tomorrow's jobs report (WMB waits). Northrop brushed +5% then slipped back — I'll tighten its stop once it holds. Cash ~$10.5k, nothing to sweep."
-    },
-    {
-      "ts": "2026-12-03 06:05 CT",
-      "routine": "pre-market",
-      "headline": "Pre-market plan: holding steady, patient into tomorrow's jobs report",
-      "body": "Four stocks all healthy (Ferguson PT raised to $285). One bench idea — Williams (WMB) — but waiting past Friday's NFP. Logged a defensive-count flag for Friday's review."
-    },
-    {
-      "ts": "2026-12-02 15:00 CT",
-      "routine": "market-close",
-      "headline": "Close: equity $97,984 · day +0.47% · SPY −0.04% · alpha +0.51%",
-      "body": "Beat the market by ~0.5 pt on a flat day as our defensive names (PG +18%, RSG +14%) shone. Still ~0.85 pt behind for the week after Mon/Tue's rally."
+      "headline": "Open: green while the market is red — day +0.20% vs SPY −0.44%",
+      "body": "Opened the day up +0.20% while SPY was down −0.44%. No trades — holding steady into the NFP jobs number; open-slot decision deferred to today's weekly review."
     }
   ]
 }

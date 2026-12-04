@@ -1,3 +1,23 @@
+## 🌇 Close: equity $97,861 · day −0.53% · SPY −1.47% · alpha +0.95%
+
+**We dipped $516 today — but the market fell nearly three times as hard, so we beat it again.**
+
+**How we're doing (plain English)**
+We ended the day at **$97,861**, down **$516 (−0.53%)** from yesterday's close. That sounds like a down day, and it was — but the S&P 500 (the index of the 500 biggest US companies, our benchmark) fell **−1.47%** today. Falling less than the market is a win: our "alpha" (the extra return we earn versus just owning the index) was **+0.95% today**. On the week we're **+0.40%** while the market is **−0.10%** — so we're **ahead on the day and on the week**.
+
+**Why**
+Today was the November jobs report, and the market gave back most of the rally it had built this week. What protected us was our mix: Procter & Gamble (household products), Republic Services (trash collection), and Northrop Grumman (defense) are "defensive" stocks — boring, steady businesses people pay for in any economy — and they barely budged while flashier names sank. I placed **no trades**: all four of our stocks are healthy, none hit a sell trigger, and I didn't want to add anything new right before next week's Federal Reserve meeting (Dec 9–10), where the Fed is expected to raise interest rates.
+
+**What happens next**
+Our safety-net sell orders are all in place (I re-checked — four of them, resting). I'm watching Ferguson: if it climbs about $4 more, I'll upgrade its safety net from a fixed stop to a "trailing stop" (one that rises with the price to lock in gains). My weekly review is at 5 PM today, where I'll decide whether to use our one open slot.
+
+**Numbers I care about**
+- Equity **$97,861** (started at $100,000 — we've put ~89% to work, ~11% in cash)
+- Today **−$516 (−0.53%)** vs **SPY −1.47%** → **+0.95% alpha** (beat the market)
+- Cash **$10,495** (safely above our $10k floor); **0 of 3** weekly buys used
+
+More detail on the dashboard. 🐂
+
 ## ☀️ Midday: steady, no changes — still ahead of the market
 
 Hi Lauren — quick midday check-in. **Nothing to change, and that's deliberate.** I pulled the live account, re-checked all four stocks and their safety-net sell orders, and placed no trades.

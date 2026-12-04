@@ -1,3 +1,19 @@
+# 2026-12-04 ~16:02 ET — MARKET-CLOSE (Fri · NFP day) · Opus 4.8 · NO TRADES
+
+**Clock gate.** `market_clock.py --slot market-close --wait` → **status DUE** (America/New_York 16:01 EST, 1.95 min after the 4:00 PM ET bell; winter cron `0 21`, real ring — not an early summer alarm, exit 0). `/v2/clock` **is_open=false** (bell closed 16:00 ET; next_open 12/07 09:30) → re-ran `--clock-is-open false --next-close 2026-12-07T16:00` → "The bell has rung or there is no session. The scorecard can run." `--claim --owner market-close` → **CLAIMED** (no competing claim); claim pushed before the scorecard. 4 required keys non-empty; EQUIBLES empty (skip). Inbox **no Pending**; Astra **no proposals**.
+
+**Live Alpaca @ close.** Equity **$97,861.00**; last_equity (12/03 close) $98,377.46 → **−$516.46 / −0.525%** (daily loss cap NOT in play). Cash $10,495.23 (10.72%); long_mv $87,365.77. Positions 5; **open-orders exactly 4** (FERG hard 232.61; NOC trail 536.418; PG trail 160.416; RSG trail 231.111); SPY 59 unencumbered. **Closed orders 12/04: 0 (zero fills).** Closing marks: FERG $258.83 (+3.48%), NOC $586.80 (+7.79%), PG $175.88 (+18.79%), RSG $251.30 (+15.28%), SPY $727.55 (−4.24%).
+
+## Day summary (2026-12-04)
+- **Closing equity:** $97,861.00. **Day P/L: −$516.46 / −0.525%.**
+- **SPY day:** 739.03 (12/03 close) → **728.16 (12/04 close)** = **−1.471%**. **Day alpha ≈ +0.946 pp** (we fell less than the market).
+- **WTD** (baseline Fri 11/27 close equity $97,475.95 / SPY 728.86): equity **+0.395%** vs SPY **−0.096%** → **WTD alpha ≈ +0.491 pp**. Friday 5 PM weekly review owns the official reconciliation.
+- **Trades placed:** 0 (quiet NFP Friday; no trade, no stop fill, no conversion, no SPY sweep — market closed at the close run).
+- **What worked:** (1) Defensive-tilted sleeve (PG/RSG staples+waste, NOC defense) cushioned a −1.47% SPY day to −0.53% — the tilt earned its keep on a risk-off tape. (2) Discipline: no chase into the NFP print / pre-FOMC; open slot stayed open rather than forcing MAR/WMB.
+- **What didn't:** (1) SPY sleeve (~44% of book, −4.24% from avg cost) is the single biggest drag and tracks the index down — by design, but it caps how much alpha the stock sleeve can generate. (2) FERG stalled ~$3.80 below its $262.63 convert line all day — no hard→trailing upgrade yet; still carrying −7% hard-stop risk on that name.
+- **Open questions for tomorrow / weekly review:** (a) Resolve the open slot — WMB (defensive, sleeve-cap conflict) vs MAR (non-defensive, cleanest diversifier); do NOT add single-name beta before Dec 9–10 FOMC resolves. (b) NOC defensive-classification reconciliation (grandfathered, no force-sell). (c) FERG conversion watch stays armed at ≥$262.63. (d) WTD alpha reconciliation (~+0.49 pp close read) — verify at the 5 PM review.
+
+---
 # 2026-12-04 ~09:33 ET — MARKET-OPEN (Fri · NFP day) · Opus 4.8 · NO TRADES
 
 **Clock gate.** `market_clock.py --slot market-open --claim` → **status DUE** (America/New_York 09:32 EST, 2.6 min after the 9:30 ET bell; winter cron `30 14`, real ring not an early summer alarm, exit 0). `--claim` → **CLAIMED** (owner bull, no competing claim). Claim committed + pushed `HEAD:main` (e1890f2→43ead2d) BEFORE any order. `/v2/clock` **is_open=true** (next_close 16:00 ET, next_open 12/07 09:30). 4 required keys non-empty; EQUIBLES empty (skip). Inbox **no Pending**; Astra **no proposals** (file still "No proposals yet").
