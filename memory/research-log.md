@@ -16847,3 +16847,28 @@ Conviction stock mv $43,901.02 (44.80%); SPY sleeve 44.49%; cash 10.71%. Largest
 - November NFP prints pre-market — the week's biggest binary. Orderly print + WMB still clearing the gate = the lead candidate for the open slot (verify live beta first). No fresh beta before the print.
 - Does FERG clear and hold ≥$262.63 to earn its trailing-stop upgrade?
 - Friday weekly-review owns the full weekly alpha reconciliation vs SPY + the NOC defensive-classification decision (grandfathered — do not force-sell).
+
+---
+
+## 2026-12-04 13:03 ET · MIDDAY (Fri, NFP day) — no trades, no conversions, steady
+
+**Clock gate:** `market_clock.py --slot midday --claim` → DUE (13:03 EST, +3 min into the 1 PM window, winter cron) → CLAIMED (owner bull). `/v2/clock` is_open=true, next_close 16:00 ET. 4 required keys present; EQUIBLES empty (skip). Inbox no Pending; Astra no proposals.
+
+**Account (live):** equity $97,900.98 · last_equity (12/03) $98,377.46 → day **−0.484% (−$476.48)**. cash $10,495.23 (10.72%) · long_mv $87,405.75. Slipped from +0.20% green at the open to −0.48% as SPY extended its pullback.
+
+**Positions (live intraday):**
+- FERG 44 @ 250.12 → 259.02 (+3.56%, intraday −0.62%) MV $11,396.88 — hard stop 232.61. ~$3.61 below $262.63 convert line.
+- NOC 18 @ 544.37 → 584.88 (+7.44%, intraday −0.13%) MV $10,527.85 — trailing floor 536.418 (ratcheted up).
+- PG 65 @ 148.06 → 176.39 (+19.13%, intraday +0.71%) MV $11,465.35 — trailing floor 160.416 (ratcheted up).
+- RSG 44 @ 218.00 → 250.73 (+15.01%, intraday +1.43%) MV $11,032.00 — trailing floor 231.111.
+- SPY 59 @ 759.75 → 728.41 (−4.12%, intraday −1.46%) MV $42,976.19 — index sleeve, no stop by design.
+
+**Benchmark:** SPY day −1.46% vs equity −0.48% → **day alpha ≈ +0.98 pp** (falling less than the market — the defensive sleeve + index-floor holding up). WTD (baseline 11/27 close: equity $97,475.95 / SPY 728.86): equity +0.44% vs SPY −0.06% → **WTD alpha ≈ +0.50 pp** (improved from +0.18 at open). Official reconciliation owned by the 5 PM weekly review.
+
+**Risk checks:** (a) none at −7% un-stopped; (b) FERG below +5% line → no hard→trailing conversion, NOC/PG/RSG already trail; (c) daily loss cap not in play (−0.48%, short of −3%); (d) no sell signals — all 4 theses INTACT.
+
+**SPY sweep:** `spy_floor.py --equity 97900.98 --cash 10495.23 --spy-price 728.41 --spy-shares 59 --stock-market-value 44422.08` → action:none, reason "within one SPY share of the cushion." spy_target $43,478.90 (44.41%). No order.
+
+**New buys:** none. Per pre-market plan, WMB-vs-MAR open-slot fork deferred to 5 PM weekly review; no fresh single-name beta post-NFP with Dec 9–10 FOMC (~99% priced 25bp hike) ahead. No high-conviction breaking catalyst to justify a midday deviation.
+
+**Orders verified:** exactly 4 open (FERG hard 232.61 `ea91d0f9`; NOC trail 536.418 `b8612a89`; PG trail 160.416 `272e2864`; RSG trail 231.111 `135c200e`). SPY 59 unencumbered. Zero fills. No Telegram (quiet midday — per CLAUDE.md skip rule).
