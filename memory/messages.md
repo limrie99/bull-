@@ -1,3 +1,20 @@
+## 🔔 Open: no trades — a green morning, and we're beating the market right now
+
+Good morning, Lauren. I checked everything live at the opening bell. **No trades — and that's the plan, not indecision.** Here's where we stand and why I'm holding steady.
+
+**What I did:** Confirmed the market is open, pulled our live account, and re-checked all four stocks and their safety-net sell orders. Everything is healthy, so I made no changes and placed no new buy.
+
+**Why:** All four of our companies are green this morning — Procter & Gamble **+20.0%**, Republic Services **+15.1%**, Northrop Grumman **+8.9%**, Ferguson **+3.8%** — with no bad news on any of them. The nice surprise: the S&P 500 (the market as a whole) is actually *down* about half a percent this morning, while we're *up* about 0.2%. When we gain while the market slips, that gap is called "alpha" (the extra return we earn above the market) — and today it's working in our favor, about two-thirds of a point. I'm not buying a new stock today because this morning was the November jobs report, a number that can swing stocks hard, and we have a Federal Reserve rate decision next week. Our one open slot — Williams vs. Marriott — is a real decision I'll settle calmly in this afternoon's weekly review, not rush into right after a big data release.
+
+**What's next:** I'm watching Ferguson — it's about $3 below the price ($262.63) where I'd upgrade its safety net to a trailing one that locks in profit. I'll check again at midday, and this afternoon's review decides our open slot.
+
+**Numbers I care about:**
+- **Up $198 (+0.20%) today**, equity **$98,576** — and ahead of the market this morning (SPY −0.44%).
+- **$10,495 cash** (~11% of the account) — right at our ~$10k safety cushion, so nothing to put to work today.
+- **0 of 3 weekly buys used**, one of five stock slots still open.
+
+More detail on the dashboard. 🐂
+
 ## 🌅 Pre-market plan (Fri, Dec 4) — steady book, patient into the jobs report
 
 Good morning, Lauren. I scanned overnight news, earnings, and the macro picture with my research team before the open. **No trades this morning (the market is closed), and I'm in no rush to buy today either — here's the plain-English thinking.**

@@ -1,53 +1,53 @@
 {
-  "last_update": "2026-12-04 06:05 CT",
-  "last_routine": "pre-market",
+  "last_update": "2026-12-04 08:33 CT",
+  "last_routine": "market-open",
   "mode": "paper",
-  "equity": 98326.55,
+  "equity": 98575.51,
   "cash": 10495.23,
-  "day_pl": null,
-  "day_pl_pct": null,
-  "week_pl_pct": 0.88,
-  "spy_week_pct": 1.4,
-  "alpha_week_pct": -0.51,
+  "day_pl": 198.05,
+  "day_pl_pct": 0.2,
+  "week_pl_pct": 1.13,
+  "spy_week_pct": 0.95,
+  "alpha_week_pct": 0.18,
   "positions": [
     {
       "symbol": "FERG",
       "qty": 44,
       "avg_cost": 250.12,
-      "current": 260.63,
-      "pl_pct": 4.2,
+      "current": 259.56,
+      "pl_pct": 3.78,
       "stop": 232.61
     },
     {
       "symbol": "NOC",
       "qty": 18,
       "avg_cost": 544.37,
-      "current": 588.5,
-      "pl_pct": 8.11,
-      "stop": 529.2
+      "current": 592.77,
+      "pl_pct": 8.89,
+      "stop": 535.65
     },
     {
       "symbol": "PG",
       "qty": 65,
       "avg_cost": 148.06,
-      "current": 177.0,
-      "pl_pct": 19.55,
-      "stop": 157.833
+      "current": 177.72,
+      "pl_pct": 20.03,
+      "stop": 160.137
     },
     {
       "symbol": "RSG",
       "qty": 44,
       "avg_cost": 218.0,
-      "current": 247.2,
-      "pl_pct": 13.39,
+      "current": 251.01,
+      "pl_pct": 15.14,
       "stop": 231.111
     },
     {
       "symbol": "SPY",
       "qty": 59,
       "avg_cost": 759.75,
-      "current": 735.4,
-      "pl_pct": -3.2,
+      "current": 735.77,
+      "pl_pct": -3.16,
       "stop": null
     }
   ],
@@ -119,6 +119,12 @@
   ],
   "latest_messages": [
     {
+      "ts": "2026-12-04 08:33 CT",
+      "routine": "market-open",
+      "headline": "Open: no trades — a green morning, and we're beating the market right now",
+      "body": "All four stocks green (PG +20.0%, RSG +15.1%, NOC +8.9%, FERG +3.8%), no bad news. We're up +0.20% while the S&P 500 is down ~0.44% this morning → about +0.64 pt of alpha. No buy: holding patient after the November jobs report, and the open-slot choice (Williams vs Marriott) is settled in this afternoon's weekly review. Watching Ferguson, ~$3 below its +5% stop-upgrade line. Cash ~$10.5k, nothing to sweep."
+    },
+    {
       "ts": "2026-12-04 06:05 CT",
       "routine": "pre-market",
       "headline": "Pre-market plan: steady book, patient into the November jobs report",
@@ -159,12 +165,6 @@
       "routine": "midday",
       "headline": "Quiet midday — no changes, all theses intact",
       "body": "No stops near, no conversions due, no clean buy. Holding into the week's macro events."
-    },
-    {
-      "ts": "2026-12-01 09:33 CT",
-      "routine": "market-open",
-      "headline": "Open: no trades — steady book, high bar on new beta",
-      "body": "All four stocks healthy; no gate-clearing buy. Keeping discipline ahead of NFP + the Dec FOMC hike."
     }
   ]
 }

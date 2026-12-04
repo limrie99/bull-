@@ -1,3 +1,28 @@
+# 2026-12-04 ~09:33 ET — MARKET-OPEN (Fri · NFP day) · Opus 4.8 · NO TRADES
+
+**Clock gate.** `market_clock.py --slot market-open --claim` → **status DUE** (America/New_York 09:32 EST, 2.6 min after the 9:30 ET bell; winter cron `30 14`, real ring not an early summer alarm, exit 0). `--claim` → **CLAIMED** (owner bull, no competing claim). Claim committed + pushed `HEAD:main` (e1890f2→43ead2d) BEFORE any order. `/v2/clock` **is_open=true** (next_close 16:00 ET, next_open 12/07 09:30). 4 required keys non-empty; EQUIBLES empty (skip). Inbox **no Pending**; Astra **no proposals** (file still "No proposals yet").
+
+**Live Alpaca @ open.** Equity **$98,575.51**; last_equity (12/03 close) $98,377.46 → intraday **+$198.05 / +0.20%** (daily loss cap NOT in play, up). Cash $10,495.23 (10.65%); long_mv $88,080.28; status ACTIVE, trading_blocked false. Positions 5; **open-orders exactly 4**; SPY 59 unencumbered. Marks: FERG $259.56 (+3.78%), NOC $592.77 (+8.89%), PG $177.72 (+20.03%), RSG $251.01 (+15.14%), SPY $735.77 (−3.16%).
+
+**Scorecard (intraday — weekly review owns the official reconciliation):** SPY 739.03 (12/03 close) → **735.77** = **−0.44%** today; our book **+0.20%** → **day alpha ≈ +0.64 pp** (we are up while the market is down this morning). WTD vs Fri 11/27 baseline (equity $97,475.95 / SPY 728.86): equity **+1.13%** vs SPY **+0.95%** → **WTD alpha ≈ +0.18 pp** — flipped POSITIVE from the −0.51 pp carried in at pre-market, because SPY gave back part of its week-long rally this morning while our defensive-tilted book held/gained. Noisy intraday; Friday weekly-review reconciles officially.
+
+## Decisions this run (Trader voice — re-validated live vs the pre-market plan)
+- **No stop conversions.** FERG +5% convert line = 250.12×1.05 = **$262.63**; live **$259.56 → ~$3.07 away, NOT triggered** — hard stop 232.61 `ea91d0f9` stays. NOC/PG/RSG already on 10% trailing stops (all VERIFIED active live; floors ratcheted up intraday: NOC 535.65, PG 160.137, RSG 231.111). FERG conversion stays the standing watch for midday/close.
+- **No sells.** Risk check: no position at −7% or worse un-stopped (FERG +3.78%, NOC +8.89%, PG +20.03%, RSG +15.14%; SPY −3.16% = index sleeve, no stop by design). No thesis break, guidance cut, downgrade, litigation, or exec departure on any of the four. All four theses INTACT.
+- **No buy.** Per the pre-market plan: **no fresh single-name beta into/just after the NFP print; the open-slot WMB-vs-MAR fork is explicitly deferred to today's weekly review (5:00 PM ET)**, which also owns the NOC defensive-classification reconciliation and the full WTD alpha. Nothing forces a buy; patience is the plan. One conviction slot stays open; book 4/5; weekly conviction buys **0/3** (week 11/30–12/04, day 5 of 5).
+- **SPY same-day sweep → `action: none`.** `spy_floor.py` (equity $98,575.51, cash $10,495.23, SPY $735.83) → cash within one SPY share of the $10,000 cushion (excess ~$495 < 1 share). No stock buy this run freed no cash → no trim needed.
+- **Open orders after = exactly 4** (FERG hard 232.61; NOC trail 535.65; PG trail 160.137; RSG trail 231.111). SPY 59 unencumbered. Zero fills this run.
+- **Telegram:** NOT pushed — market-open with no trade is a no-push event per CLAUDE.md (pushes are trade-placed / stop-triggered / daily-close / weekly-review / urgent only).
+
+## Handoff → weekly review + midday (Fri 2026-12-04)
+- **Clock gate first:** weekly-review `market_clock.py --slot weekly-review --claim` (Fri 5:00 PM ET); midday `--slot midday --claim` (1:00 PM ET). Confirm `/v2/clock` is_open before any order.
+- **★ WEEKLY REVIEW OWNS (today, 5 PM):** (a) NOC defensive-classification reconciliation (do NOT force-sell — grandfathered); (b) the **WMB-vs-MAR open-slot / sleeve-tilt decision** (WMB best raw conviction ~71 B+ but defensive beta ~0.66 → sleeve-cap conflict; MAR ~70, non-defensive beta ~1.14, no near-term earnings — cleanest diversifier); (c) full WTD alpha reconciliation vs SPY (flipped ~+0.18 pp at the open from −0.51 at pre-market — verify at close).
+- **★ FERG +5% conversion (standing TOP TASK):** if FERG reclaims **≥ $262.63** and holds, convert the −7% hard stop (232.61 `ea91d0f9`) → 10% trailing (qty 44, GTC). ~$3.07 away at the open.
+- **NO fresh single-name beta before the weekly review resolves the slot;** Dec 9–10 FOMC (~99% priced 25bp hike) keeps the bar high.
+- **SPY same-day sweep (standing):** cash ~$495 above cushion → expect `action:none` unless a stop/trim frees cash.
+- Re-verify live each run: account/positions/open-orders/clock; confirm **exactly 4** open orders; SPY (59) unencumbered.
+
+---
 # 2026-12-04 ~07:05 ET — PRE-MARKET (Fri · NFP day per memory) · Opus 4.8 · NO TRADES
 
 **Clock gate.** `market_clock.py --slot pre-market --claim` → **status DUE** (America/New_York 07:03 EST, 3.06 min after the 7:00 AM ET bell time; winter cron `0 12`, real ring — not an early summer alarm). `--claim` → **CLAIMED** (owner bull, no competing claim). Market **CLOSED** (Alpaca `/v2/clock` is_open=false, next_open 12/04 09:30 ET) → research only, no orders. 4 required keys non-empty; EQUIBLES empty (skip `equibles.md`). Inbox **no Pending**; Astra **no proposals** (file still "No proposals yet").
