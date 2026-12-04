@@ -139,6 +139,10 @@
     "market-close": {
       "at": "2026-12-04T21:02:12.941220+00:00",
       "owner": "market-close"
+    },
+    "weekly-review": {
+      "at": "2026-12-04T22:03:07.287792+00:00",
+      "owner": "weekly-review"
     }
   }
 }
