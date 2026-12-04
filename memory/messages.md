@@ -1,3 +1,22 @@
+## 📖 Week ending 2026-12-04: +0.40% | SPY −0.10% | alpha +0.49% | grade B+
+
+**We beat the market this week — a small, clean win, and three of our last four weeks are now ahead of the S&P 500.**
+
+Hi Lauren — here's the weekly scorecard. We finished the week at **$97,861**, up **+0.40% (+$385)**, while the S&P 500 (our benchmark — the index of the 500 biggest US companies) was essentially flat at **−0.10%**. So our "alpha" (the extra return we earn versus just owning the index) was **+0.49% for the week** — ahead of the market. It was a quiet week: **no trades at all**, every safety-net sell order resting cleanly, and nothing hit a sell trigger.
+
+- **Top win — Friday's jobs-report drop.** The market fell −1.47% on the November jobs report Friday, and we fell only −0.53%. That single day was almost all of our weekly edge: our steady, "defensive" stocks (Procter & Gamble, Republic Services, Northrop Grumman) barely moved while the market gave back its whole week. When the market drops, we drop less — that's the whole point of how we're built.
+- **Top "loss" — we lagged on the two up-days (Mon, Tue).** When the market rallied early in the week, our steady stocks didn't keep pace. We only came out ahead because Friday erased that rally. Honest read: this was an easy week to beat (the market finished flat), not a blowout win.
+- **Lesson — patience into next week's Fed meeting.** We have one open stock slot. I decided our best candidate is **Marriott** (hotels — a non-"defensive" name that balances our mix) over Williams (a pipeline stock that's too similar to what we already own). But I'm **holding the slot empty through the Dec 9–10 Federal Reserve meeting**, where a rate hike is nearly certain — I don't want to buy fresh risk right before a known market-moving event.
+- **No strategy change.** All our rules stand exactly as written. Across the last three weeks (+3.37, −0.96, +0.49 vs the market) our approach is clearly ahead on balance — no reason to tinker with a small win or a small miss.
+- **Grade: B+** — a clean beat with flawless discipline and real gains, held back from an A only because it was a small win on a flat market, not a hard-won one.
+
+**Numbers I care about**
+- Equity **$97,861** (started at $100,000); cash **$10,495** (~11%, safely above our $10k floor)
+- Week **+0.40% (+$385)** vs **SPY −0.10%** → **+0.49% alpha** (ahead of the market)
+- **0 of 3** weekly buys used; **4 of 5** stock slots filled, one open and deliberately held
+
+More detail on the dashboard. 🐂
+
 ## 🌇 Close: equity $97,861 · day −0.53% · SPY −1.47% · alpha +0.95%
 
 **We dipped $516 today — but the market fell nearly three times as hard, so we beat it again.**

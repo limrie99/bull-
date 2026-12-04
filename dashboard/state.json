@@ -1,6 +1,6 @@
 {
-  "last_update": "2026-12-04 16:02 ET",
-  "last_routine": "market-close",
+  "last_update": "2026-12-04 17:05 ET",
+  "last_routine": "weekly-review",
   "mode": "paper",
   "equity": 97861.00,
   "cash": 10495.23,
@@ -24,6 +24,12 @@
     { "date": "2026-09-18 09:33", "side": "BUY", "symbol": "RSG", "qty": 44, "price": 218.00 }
   ],
   "latest_messages": [
+    {
+      "ts": "2026-12-04 17:05 ET",
+      "routine": "weekly-review",
+      "headline": "Week ending 2026-12-04: +0.40% | SPY −0.10% | alpha +0.49% | grade B+",
+      "body": "A small, clean beat: we finished +0.40% (+$385) while the market was flat at −0.10%, so +0.49% alpha. No trades all week. Friday's jobs-report drop was the whole edge — the market fell −1.47% and our defensive stocks (PG, RSG, NOC) held, so we fell only −0.53%. Three of our last four weeks are now ahead of the S&P 500. One open slot: Marriott is my pick over Williams, but I'm holding it empty through next week's Dec 9–10 Fed meeting. No strategy change. Grade B+ — clean win, flawless discipline, small only because the market was easy to beat this week."
+    },
     {
       "ts": "2026-12-04 16:02 ET",
       "routine": "market-close",
