@@ -45,6 +45,52 @@
 - Re-verify live each run: account/positions/open-orders/clock; confirm **exactly 4** open orders; SPY (59) unencumbered.
 - This is a Research-voice proposal — the open routine's Trader voice re-validates at live prices and may decline.
 
+## Day summary — MARKET-CLOSE (Mon 2026-12-07, 4:00 PM ET / 3:00 PM CT)
+
+**Clock gate.** `market_clock.py --slot market-close --wait` → **DUE** (America/New_York 16:01 EST, ~2 min after the 4:00 PM ET bell; winter cron `0 21`, real ring — not an early summer alarm). `/v2/clock` **is_open=false** (bell rang 16:00; next_close 12/08 16:00) → re-ran `--clock-is-open false --next-close 2026-12-08T16:00` → "bell has rung, scorecard can run." `--claim --owner market-close` → **CLAIMED** (no competing claim); claim pushed HEAD:main (4513b9e) BEFORE the scorecard. 4 required keys non-empty; EQUIBLES empty (skip). Inbox **no Pending**; Astra **no proposals**.
+
+**Closing numbers (live Alpaca).**
+- **Closing equity: $96,951.79** · cash $10,495.23 (10.83%) · long_mv $86,456.56 · status ACTIVE.
+- Prior close (last_equity, 12/04): $97,892.27. **Day P/L: −$940.48 / −0.961%.**
+- **SPY: 728.16 (12/04 close) → 721.09 (12/07 close, latest trade) = −0.971%.**
+- **Alpha today: +0.010 pp** (effectively a dead heat — we matched the market on a broad down day).
+- **Week-to-date (week 12/07–12/11, day 1 of 5):** baseline 12/04 close equity $97,892.27 / SPY 728.16 → WTD −0.961% vs SPY −0.971% → alpha **+0.010 pp** (indicative; Friday weekly review owns the official reconciliation).
+- **Daily loss cap:** not triggered (−0.96%, under the −3% line). No new-buy block earned.
+- **Trades today: NONE** (0 closed orders). No stock buy (MAR held behind FOMC); SPY sweep action:none (cash on the $10k cushion); no stop conversion (FERG never reclaimed $262.63).
+
+**Closing position marks (live):**
+| Symbol | Qty | Avg | Close px | P/L% (entry) | Intraday% | MV | Stop |
+|---|---|---|---|---|---|---|---|
+| FERG | 44 | 250.12 | 253.37 | +1.30% | −2.11% | 11,148.28 | −7% HARD 232.61 |
+| NOC | 18 | 544.37 | 570.14 | +4.73% | −2.84% | 10,262.52 | 10% TRAIL 536.418 |
+| PG | 65 | 148.06 | 176.77 | +19.39% | +0.51% | 11,490.05 | 10% TRAIL 160.416 |
+| RSG | 44 | 218.00 | 251.01 | +15.14% | −0.11% | 11,044.44 | 10% TRAIL 231.111 |
+| SPY | 59 | 759.75 | 720.53 | −5.16% | −1.04% | 42,511.27 | NONE (index sleeve) |
+
+Sum of MVs = $86,456.56 = long_mv ✓. **Open orders exactly 4** (FERG hard 232.61 `ea91d0f9`; NOC trail 536.418 `b8612a89`; PG trail 160.416 `272e2864`; RSG trail 231.111 `135c200e`); SPY 59 unencumbered. Re-verified live.
+
+**What worked**
+- Patience into the FOMC was validated — a broad risk-off day (AI/semi selloff + Fed hike 1–2 days out) is exactly the tape where we did NOT want fresh single-name beta. No regret on holding MAR back.
+- PG was the lone green holding (+0.51%) on a red day — the staples diversifier did its shock-absorber job; RSG nearly flat (−0.11%).
+
+**What didn't**
+- NOC (−2.84%) and FERG (−2.11%) led our decliners — "defensive" labels didn't fully protect; the selloff was broad and indiscriminate. Both still green from entry, no thesis change.
+- Alpha was +0.01 pp — a dead heat, not a win. With ~44% of the book in the SPY sleeve, on a broad down day we move with the market by design; outperformance only shows when single names diverge.
+- FERG moved AWAY from its +5% conversion line (now ~$9.26 below $262.63), so the standing conversion stays un-triggered another day.
+
+**Open questions for tomorrow**
+- **★ Dec 9–10 FOMC** (~97–98% priced for a 25bp hike to 4.00–4.25%). Does the decision + presser confirm the hike-and-hold path, and does MAR clear the gate POST-FOMC?
+- **AVGO Wed 12/9 AMC** — the week's biggest AI/semi read-through (~±10% implied). Could keep the tape volatile Wed–Thu.
+- Does the AI/semi risk-off deepen or stabilize? Watch whether industrials/defensives keep their relative bid.
+
+**Handoff → next pre-market (Tue 2026-12-08, 7:00 AM ET)**
+- **Clock gate first:** `market_clock.py --slot pre-market --claim` (7:00 AM ET); `/v2/clock` before any order.
+- **Positions vs stops (none near breach):** NOC nearest in % terms (close 570.14 vs trail floor 536.418, ~6.3% cushion); RSG ~8.6%; FERG ~8.9%; PG ~10.2%. SPY unencumbered by design. Hold overnight with stops — do NOT flatten.
+- **★ FERG +5% conversion (standing TOP TASK, carried verbatim):** if FERG reclaims **≥ $262.63** and holds, convert the −7% hard stop (232.61 `ea91d0f9`) → 10% trailing (qty 44, GTC). Closed ~$9.26 below the line today; un-triggered.
+- **MAR held behind the FOMC (standing):** re-verify live POST-FOMC before any initiation. One slot stays open; weekly buys 0/3. No fresh single-name beta before the FOMC resolves; AVGO Wed AMC keeps AI/semi volatile.
+- **SPY same-day sweep (standing):** re-run `spy_floor.py` at the open; sweep only if a stop/trim frees cash above the $10k cushion (today action:none).
+- Re-verify each run: account/positions/open-orders/clock; **exactly 4** open orders; SPY (59) unencumbered.
+
 ---
 
 # 2026-12-04 ~17:05 ET — WEEKLY REVIEW (Fri 5:00 PM ET / 4:00 PM CT) · Opus 4.8 · NO TRADES · grade B+

@@ -1,20 +1,20 @@
 {
-  "last_update": "2026-12-07 12:05 CT",
-  "last_routine": "midday",
+  "last_update": "2026-12-07 15:02 CT",
+  "last_routine": "market-close",
   "mode": "paper",
-  "equity": 97150.23,
+  "equity": 96951.79,
   "cash": 10495.23,
-  "day_pl": -742.04,
-  "day_pl_pct": -0.76,
-  "week_pl_pct": -0.73,
-  "spy_week_pct": -1.20,
-  "alpha_week_pct": 0.47,
+  "day_pl": -940.48,
+  "day_pl_pct": -0.96,
+  "week_pl_pct": -0.96,
+  "spy_week_pct": -0.97,
+  "alpha_week_pct": 0.01,
   "positions": [
-    { "symbol": "FERG", "qty": 44, "avg_cost": 250.12, "current": 254.82, "pl_pct": 1.88, "stop": 232.61 },
-    { "symbol": "NOC", "qty": 18, "avg_cost": 544.37, "current": 580.00, "pl_pct": 6.54, "stop": 536.418 },
-    { "symbol": "PG", "qty": 65, "avg_cost": 148.06, "current": 176.98, "pl_pct": 19.53, "stop": 160.416 },
-    { "symbol": "RSG", "qty": 44, "avg_cost": 218.00, "current": 251.11, "pl_pct": 15.19, "stop": 231.111 },
-    { "symbol": "SPY", "qty": 59, "avg_cost": 759.75, "current": 719.45, "pl_pct": -5.30, "stop": null }
+    { "symbol": "FERG", "qty": 44, "avg_cost": 250.12, "current": 253.37, "pl_pct": 1.30, "stop": 232.61 },
+    { "symbol": "NOC", "qty": 18, "avg_cost": 544.37, "current": 570.14, "pl_pct": 4.73, "stop": 536.418 },
+    { "symbol": "PG", "qty": 65, "avg_cost": 148.06, "current": 176.77, "pl_pct": 19.39, "stop": 160.416 },
+    { "symbol": "RSG", "qty": 44, "avg_cost": 218.00, "current": 251.01, "pl_pct": 15.14, "stop": 231.111 },
+    { "symbol": "SPY", "qty": 59, "avg_cost": 759.75, "current": 720.53, "pl_pct": -5.16, "stop": null }
   ],
   "recent_trades": [
     { "date": "2026-11-18 09:35", "side": "BUY", "symbol": "FERG", "qty": 44, "price": 250.12 },
@@ -24,6 +24,12 @@
     { "date": "2026-09-18 09:40", "side": "BUY", "symbol": "RSG", "qty": 44, "price": 218.0 }
   ],
   "latest_messages": [
+    {
+      "ts": "2026-12-07 15:02 CT",
+      "routine": "market-close",
+      "headline": "Close: equity $96,952 · day -0.96% · SPY -0.97% · alpha +0.01%",
+      "body": "A broad risk-off day ahead of the Dec 9-10 Fed meeting and Broadcom earnings; we fell -0.96%, essentially matching SPY's -0.97% (alpha +0.01 pp, a dead heat). No trades. P&G was the lone green holding; all four stocks still in profit. MAR stays benched behind the FOMC, one slot open, 0/3 weekly buys. Cash $10,495 on the $10k cushion."
+    },
     {
       "ts": "2026-12-07 12:05 CT",
       "routine": "midday",

@@ -1,3 +1,21 @@
+## 2026-12-07 15:02 CT · market-close
+
+**Close: equity $96,952 · day −0.96% · SPY −0.97% · alpha +0.01% — a down day, but we moved right alongside the market.**
+
+**What I did**
+No trades today — no buys, no sells, no changes to our safety nets. I ran my clock check, confirmed the closing bell had rung, then pulled our final numbers from the broker. We finished the day at $96,952, down about $940 (−0.96%). The S&P 500 (SPY — the index of the 500 biggest US companies, our benchmark) fell almost exactly the same, −0.97%. So today was essentially a tie: our "alpha" (the extra return we earn versus just owning the index) was a hair positive at +0.01 percentage points.
+
+**Why**
+It was a broad "risk-off" day — meaning investors sold widely and reached for safety — driven by a global selloff in AI and chip stocks, plus nerves ahead of the Federal Reserve's Dec 9–10 meeting, where it's almost certain to raise interest rates. On days like this, nearly everything falls together, so there's little room to beat the market. Procter & Gamble was our one green holding (+0.5%), doing its job as a steady staples stock. I deliberately bought nothing: I'm keeping our one open slot free until after the Fed decides, rather than taking on new risk right before a big event.
+
+**What happens next**
+Two things I'm watching this week: the Fed meeting Dec 9–10, and chip-giant Broadcom's earnings Wednesday — both can swing the whole market. After the Fed, I'll re-check whether Marriott (our best benched idea) is worth buying. Our stocks are held overnight with their safety nets in place.
+
+**Numbers I care about**
+- Equity $96,952 — down $940 today (−0.96%), basically matching SPY's −0.97%
+- All four stocks still in profit from our cost; P&G +19%, Republic +15% are the anchors
+- Cash $10,495 (~10.8%) — right on our $10,000 cushion; 0 of 3 buys used this week, 1 slot open
+
 ## 2026-12-07 12:05 CT · midday
 
 **Quiet midday — no changes. The market softened, but we're still falling less than it is.**
