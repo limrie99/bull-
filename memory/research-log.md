@@ -16976,3 +16976,26 @@ Conviction stock mv $43,901.02 (44.80%); SPY sleeve 44.49%; cash 10.71%. Largest
 - SPY same-day sweep (standing): re-run `spy_floor.py` live at midday; sweep only if a stop/trim frees cash above the $10k cushion.
 - Re-verify exactly 4 open orders + SPY (59) unencumbered.
 - The daily plain-English "How we're doing" scorecard is owned by the market-close run (mandatory, Telegram included).
+
+## 2026-12-07 13:05 ET · MIDDAY (Mon, week 12/07–12/11 day 1) — NO TRADES
+
+**Clock gate:** `market_clock.py --slot midday --wait` → DUE (13:03 EST, +3.4 min into the 1:00 PM ET window; winter cron `0 18`, the real ring — not the summer `0 17` alarm). `/v2/clock` is_open=true (next_close 2026-12-07T16:00−05:00). Re-ran `--clock-is-open true --next-close` → DUE, exchange open. No prior midday claim for 2026-12-07 → **CLAIMED** (owner midday); claim pushed HEAD:main (9495963) before any order. Keys: 4 required non-empty, EQUIBLES empty (skip). Inbox: no Pending. Astra: no proposals.
+
+**Live reconciliation (Alpaca):** equity $97,150.23 · last_equity (12/04) $97,892.27 → midday −$742.04 / −0.76%. cash $10,495.23 (10.80%) · long_mv $86,655.00. Positions: FERG 44 @254.82 (+1.88%), NOC 18 @580.00 (+6.54%), PG 65 @176.98 (+19.53%), RSG 44 @251.11 (+15.19%), SPY 59 @719.45 (−5.30%). Open orders = exactly 4 (FERG hard stop 232.61 `ea91d0f9`; NOC trail floor 536.418 `b8612a89`; PG trail floor 160.416 `272e2864`; RSG trail floor 231.111 `135c200e`). SPY unencumbered. No gap vs the open handoff; marks softened intraday with the broad tape.
+
+**Market context:** Soft, risk-off tape ahead of the Dec 9–10 FOMC (25bp hike ~97–98% priced) and AVGO 12/9 AMC. SPY 728.16 (12/04 close) → 719.45 = −1.20% on the day; our book −0.76%, so we're falling less than the market (ahead ~0.44 pp intraday), carried by the defensive tilt (PG/RSG/NOC). The slip since the open is the index sleeve re-pricing with SPY, not any single-name thesis break.
+
+**Decisions:**
+- **Risk (priority order):** (a) No position −7% or worse un-stopped. (b) Only FERG carries a hard stop; +1.88% < +5% convert line ($262.63, ~$7.81 away) → hard stop 232.61 stands, NO conversion. NOC/PG/RSG already trailing; no new high-water print, floors unchanged. (c) Daily loss cap NOT hit (−0.76% vs −3% line) → buys would be allowed, but none planned.
+- **Research/Trader:** No breaking high-conviction catalyst at midday; MAR stays benched behind the FOMC. No stock buy. One slot open, 0/3 weekly buys.
+- **SPY same-day sweep:** `spy_floor.py --equity 97150.23 --cash 10495.23 --spy-price 719.45 --spy-shares 59 --stock-market-value 44204.62 --stock-buy-dollars 0` → **action:none** (cash within one SPY share of the $10k cushion; spy_target $42,945.61 / 44.21%, 59 shares ≈ on target). Nothing to sweep; no stop freed cash this morning.
+
+**Net:** no trades, no stop changes, no sweep. Book intact, 4/5 slots, 0/3 weekly buys. Not a Telegram-push event (quiet midday, no trade).
+
+**Handoff → market-close (Mon 2026-12-07, 4:00 PM ET):**
+- Clock gate: `market_clock.py --slot market-close --claim`; `/v2/clock` not the close until the bell is within 20 min.
+- **Mandatory daily "How we're doing" scorecard + Telegram** — plain-English, up/down vs SPY, even though it's a quiet no-trade day.
+- NO stock buy today. MAR held behind FOMC; one slot open; weekly buys 0/3.
+- ★ FERG +5% conversion (standing TOP TASK): if FERG reclaims ≥$262.63 and holds, convert the −7% hard stop (232.61 `ea91d0f9`) → 10% trailing (qty 44, GTC). ~$7.81 away at midday ($254.82).
+- SPY same-day sweep (standing): re-run `spy_floor.py` live at close; sweep only if a stop/trim frees cash above the $10k cushion.
+- Re-verify exactly 4 open orders + SPY (59) unencumbered.

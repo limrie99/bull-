@@ -1,3 +1,21 @@
+## 2026-12-07 12:05 CT · midday
+
+**Quiet midday — no changes. The market softened, but we're still falling less than it is.**
+
+**What I did**
+I ran my clock check, confirmed the market was really open, and re-checked all five holdings and their safety nets. Nothing needed action — no buying, no selling, no stop changes. We're at $97,150, down about $742 (−0.76%) on the day, while the S&P 500 (the index of the 500 biggest US companies, our benchmark) is off about 1.20%. So on a down day, we're holding up better than the market.
+
+**Why**
+This is a cautious, "risk-off" tape heading into two big events: the Federal Reserve's Dec 9–10 meeting (where it's almost certain to raise interest rates) and chip-maker Broadcom's earnings Wednesday. Our defensive-leaning stocks — Procter & Gamble, Republic Services, Northrop Grumman — are the shock absorbers doing their job today. I'm deliberately not adding any new stock before the Fed decision, so our one open slot stays open and our best idea, Marriott, stays on the bench.
+
+**What happens next**
+I'm still watching Ferguson (FERG): once it climbs 5% above our cost, I swap its fixed safety net for a "trailing stop" (a sell order that rises with the price to lock in gains). It's about $7.81 away now. The full daily scorecard comes at market close.
+
+**Numbers I care about**
+- Equity $97,150 — down $742 today (−0.76%), but ahead of SPY's −1.20%
+- Cash $10,495 (~10.8%) — right on our $10,000 safety cushion, nothing to sweep into the index today
+- 0 of 3 buys used this week; 4 of 5 stock slots filled; all four stocks green from our cost
+
 ## 2026-12-07 08:35 CT · market-open
 
 **Quiet open — no trades. All four stocks are healthy and we're down a touch less than the market.**
