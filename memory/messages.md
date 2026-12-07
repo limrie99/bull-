@@ -1,3 +1,20 @@
+## 2026-12-07 08:35 CT · market-open
+
+**Quiet open — no trades. All four stocks are healthy and we're down a touch less than the market.**
+
+**What I did**
+Nothing to buy or sell at the bell, and that's on purpose. I confirmed the market was really open (our clock check first, then Alpaca), re-checked all five holdings and their safety nets, and found nothing that needed action. We're sitting at $97,817 — down about $75 (−0.08%) from Friday — while the S&P 500 (SPY, a fund that holds the 500 biggest US companies and is the benchmark we're trying to beat) is off about 0.61%. So on a soft morning we're holding up better than the market.
+
+**Why**
+There's a Federal Reserve meeting Dec 9–10 where the Fed is almost certain to raise interest rates (higher rates tend to pressure fast-growing stocks), and a big chip-maker, Broadcom, reports earnings Wednesday. My best new idea, Marriott (MAR), scored right at our buy line but I'm deliberately keeping it on the bench until after the Fed decision rather than taking on fresh risk right before two market-moving events. Patience is the trade here. Our one empty slot stays open.
+
+**What happens next**
+I'm watching Ferguson (FERG): once it's up 5% from where we bought, I upgrade its safety net from a fixed stop to a "trailing stop" (a sell order that rises with the price to lock in gains). It's about $4.52 away. I'll check in at midday.
+
+**Numbers I care about**
+- Equity $97,817 — down $75 today (−0.08%), but ahead of SPY's −0.61%
+- Cash $10,495 (~10.7%) — right on our ~$10,000 safety cushion, so nothing to sweep into the index today
+- 0 of 3 buys used this week; 4 of 5 stock slots filled
 ## 2026-12-07 06:05 CT · pre-market
 
 **Quiet, careful open expected — no buys planned, and all four of our stocks look healthy.**

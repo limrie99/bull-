@@ -1,29 +1,35 @@
 {
-  "last_update": "2026-12-07 06:05 CT",
-  "last_routine": "pre-market",
+  "last_update": "2026-12-07 08:35 CT",
+  "last_routine": "market-open",
   "mode": "paper",
-  "equity": 97950.93,
+  "equity": 97816.74,
   "cash": 10495.23,
-  "day_pl": 58.66,
-  "day_pl_pct": 0.06,
-  "week_pl_pct": 0.09,
-  "spy_week_pct": 0.01,
-  "alpha_week_pct": 0.08,
+  "day_pl": -75.53,
+  "day_pl_pct": -0.08,
+  "week_pl_pct": -0.05,
+  "spy_week_pct": -0.61,
+  "alpha_week_pct": 0.56,
   "positions": [
-    {"symbol": "FERG", "qty": 44, "avg_cost": 250.12, "current": 258.83, "pl_pct": 3.48, "stop": 232.61},
-    {"symbol": "NOC", "qty": 18, "avg_cost": 544.37, "current": 586.00, "pl_pct": 7.65, "stop": 536.418},
-    {"symbol": "PG", "qty": 65, "avg_cost": 148.06, "current": 177.24, "pl_pct": 19.71, "stop": 160.416},
-    {"symbol": "RSG", "qty": 44, "avg_cost": 218.00, "current": 251.30, "pl_pct": 15.28, "stop": 231.111},
-    {"symbol": "SPY", "qty": 59, "avg_cost": 759.75, "current": 727.82, "pl_pct": -4.20, "stop": null}
+    { "symbol": "FERG", "qty": 44, "avg_cost": 250.12, "current": 258.11, "pl_pct": 3.19, "stop": 232.61 },
+    { "symbol": "NOC", "qty": 18, "avg_cost": 544.37, "current": 587.86, "pl_pct": 7.99, "stop": 536.418 },
+    { "symbol": "PG", "qty": 65, "avg_cost": 148.06, "current": 177.18, "pl_pct": 19.67, "stop": 160.416 },
+    { "symbol": "RSG", "qty": 44, "avg_cost": 218.00, "current": 253.81, "pl_pct": 16.43, "stop": 231.111 },
+    { "symbol": "SPY", "qty": 59, "avg_cost": 759.75, "current": 723.70, "pl_pct": -4.75, "stop": null }
   ],
   "recent_trades": [
-    {"date": "2026-11-18 09:35", "side": "BUY", "symbol": "FERG", "qty": 44, "price": 250.12},
-    {"date": "2026-11-06 09:40", "side": "BUY", "symbol": "SPY", "qty": 5, "price": 735.46},
-    {"date": "2026-10-23 09:45", "side": "BUY", "symbol": "NOC", "qty": 18, "price": 544.37},
-    {"date": "2026-10-08 09:50", "side": "BUY", "symbol": "PG", "qty": 65, "price": 148.06},
-    {"date": "2026-09-18 09:40", "side": "BUY", "symbol": "RSG", "qty": 44, "price": 218.00}
+    { "date": "2026-11-18 09:35", "side": "BUY", "symbol": "FERG", "qty": 44, "price": 250.12 },
+    { "date": "2026-11-06 09:40", "side": "BUY", "symbol": "SPY", "qty": 5, "price": 735.46 },
+    { "date": "2026-10-23 09:45", "side": "BUY", "symbol": "NOC", "qty": 18, "price": 544.37 },
+    { "date": "2026-10-08 09:50", "side": "BUY", "symbol": "PG", "qty": 65, "price": 148.06 },
+    { "date": "2026-09-18 09:40", "side": "BUY", "symbol": "RSG", "qty": 44, "price": 218.0 }
   ],
   "latest_messages": [
+    {
+      "ts": "2026-12-07 08:35 CT",
+      "routine": "market-open",
+      "headline": "Quiet open — no trades; equity $97,817, down less than the market",
+      "body": "No buys or sells at the bell. MAR held behind the Dec 9-10 Fed meeting and Broadcom earnings; our open slot stays open. Down $75 (-0.08%) vs SPY -0.61%. Watching FERG for its +5% stop upgrade (~$4.52 away). Cash on the $10k cushion, nothing to sweep."
+    },
     {
       "ts": "2026-12-07 06:05 CT",
       "routine": "pre-market",
