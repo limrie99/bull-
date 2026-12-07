@@ -1,3 +1,52 @@
+# 2026-12-07 ~07:05 ET — PRE-MARKET (Mon; NEW week 12/07–12/11) · Opus 4.8 · NO TRADES
+
+**Clock gate.** `market_clock.py --slot pre-market --wait` → **DUE** (America/New_York 07:03 EST, 3 min into the 7:00 AM ET window; winter cron `0 12`, real ring — not an early summer alarm). `/v2/clock` **is_open=false** (next_open 12/07 09:30) → re-ran `--clock-is-open false --next-open 2026-12-07T09:30` → not blocked (pre-market expects closed). `--claim --owner pre-market` → **CLAIMED** (no competing claim); claim pushed HEAD:main (5884ca4→a521786) BEFORE the research fan-out. 4 required keys non-empty; EQUIBLES empty (skip `equibles.md`). Inbox **no Pending**; Astra **no proposals** (file still "No proposals yet").
+
+**Live Alpaca @ pre-market.** Equity **$97,950.93** (pre-market indicative mark); last_equity (12/04 close) $97,892.27 → **+$58.66 / +0.06%**. Cash $10,495.23 (10.72%); positions 5; **open-orders exactly 4** (FERG hard 232.61; NOC trail 536.418; PG trail 160.416; RSG trail 231.111); SPY 59 unencumbered. Marks: FERG $258.83 (+3.48%), NOC $586.00 (+7.65%), PG $177.24 (+19.71%), RSG $251.30 (+15.28%), SPY $727.82 (−4.20%).
+
+**Research fan-out: 4 sub-agents (macro, earnings, position, opportunity scout), parallel, Perplexity sonar-pro — all 4 returned. ★ Data-quality: CLEAN this run** — macro agent confirmed figures are genuinely 2026 (Fed HIKING to 4.00–4.25%, 10Y ~5.02% = high-rate regime; a 2025 leak would show a cutting Fed + sub-4.5% 10Y, which we do NOT see). No stale-year caveat.
+
+## Market context
+- **★ Regime: STRONG RISK-OFF — global AI/semiconductor selloff.** Overnight: KOSPI −5.0% (AI/semi rout), Nikkei −2.7%, Hang Seng −1.2%; ES ~−0.44%, NQ ~−0.85% (tech-led downside). 10Y ~5.02% (eased slightly post-soft-payrolls but still >5%), WTI ~$83 soft, gold ~$3,783 firm (haven bid). Dominant driver = Nvidia weakness / AI-valuation concerns dragging Asia + US futures.
+- **Rotation OUT of technology / communication-services (semis, AI) INTO industrials + defensives** (classic risk-off). Europe relatively resilient via that rotation.
+- **★ Calendar: Dec 9–10 FOMC ~97–98% priced for a 25bp HIKE to 4.00–4.25%** (one source said Dec 8–9 / ~95.6% — either way 1–2 days out; verify live). **AVGO reports Wed 12/9 AMC** = the week's biggest single-name print (~±10% implied), a read-through for the whole AI/semi complex. ADBE Wed 12/9 AMC, COST Thu 12/10 AMC, SNPS Tue 12/8 AMC — none are ours.
+- **Risk posture: DEFENSE-FIRST, high bar for fresh conviction beta.** AI-led global selloff + red futures + a Fed hike 1–2 days out = do NOT chase; the SPY floor is fine, any new stock buy must clear a high bar.
+
+## Portfolio watch (4 conviction stocks + SPY sleeve — ALL INTACT, zero sell signals)
+- **FERG** +3.48% ($258.83, hard 232.61 `ea91d0f9`): Argus Buy PT $285 (12/2), Wells Fargo Buy $295 (12/4) — supportive, no negative news. INTACT. **★ +5% convert line $262.63 — ~$3.80 away; NOT triggered. Hard stop stands; conversion is the market-open top task.**
+- **NOC** +7.65% ($586.00, trail 536.418 `b8612a89` — active): **thesis actively STRENGTHENING — 3 new contract awards:** 12/01 ~$1.13B Navy E-130J mod (3 demonstration test aircraft, extends the E-130J thesis point), 12/06 potential 9-yr $508.5M Missile Defense Agency BMD contract, 12/06 first AQS-24B mine-hunting sonar lot delivered to Navy. INTACT. ★ Defensive-classification flag stands (grandfathered, no force-sell).
+- **PG** +19.71% ($177.24, trail 160.416 `272e2864` — active): 12/02 Morgan Stanley conference reaffirmed FY27 outlook + share gains in 29 of top-50 category/country combos (up from 24); 12/04 70th consecutive annual dividend hike (+3% to $1.0885); near a 19-month high. INTACT, biggest winner. (TD Cowen Buy already in thesis — do NOT double-count the 12/07 re-report as a fresh signal.)
+- **RSG** +15.28% ($251.30, trail 231.111 `135c200e` — active): quiet, no RSG-specific event; consensus Moderate Buy ~$257–262. INTACT (quiet = good).
+- **SPY** −4.20% ($727.82, no stop by design, ~44% of book). Index sleeve.
+- **No thesis-breakers.** No −7% breach, downgrade, guidance cut, litigation, or exec departure on any of the four. PG/RSG/NOC all past +5% and correctly on 10% trailing stops; FERG (+3.48%, under +5%) correctly still on its −7% hard stop. **Open orders exactly 4 — verified live.**
+
+## Buy candidates (Conviction = 0.30·Fund + 0.30·Thesis + 0.20·Sent + 0.12·Risk + 0.08·Tech) — ONE open slot; weekly buys 0/3 (new week)
+
+| Ticker | Conviction | Fund/Thesis/Sent/Risk/Tech | Beta/sector | Defensive? | Signals | vs 50-day (★ scout) | Catalyst / status |
+|---|---|---|---|---|---|---|---|
+| **MAR** | **~70 (B/B+, AT the line)** | 80/63/62/68/75 | ~1.12 / consumer-disc lodging | No | **3** (#1 Q3 beat+raise 11/2, #3 travel secular, #6 uptrend) | +6.4% ($423.03 vs $397.73) | Clean non-def diversifier; BUT no fresh catalyst in 30d, consensus Neutral, small insider sell 12/3, next earnings ~Feb 2027. **HELD behind the FOMC per weekly-review decision.** |
+| **WMB** | ~71 (B+) | — | ~0.57–0.66 / energy midstream | **YES — BLOCKED** | 3 (#3 gas/LNG/data-center, #4 insider, #6) | +4.5% ($73.10 vs $69.96) | Highest raw conviction but DEFENSIVE → sleeve-cap blocked (held_def ≥2 w/ NOC). Ex-div 12/11. WATCH-blocked. |
+| **UPS** | ~69 (B) | 76/65/65/70/63 | ~0.92 / industrials-logistics | No (but beta <1.0 misses preference) | 2–3 (#1 beat+raise 10/27, #2 holiday peak, #6) | +14% ($119.10 vs $104.47) — extended/chase | Below gate; beta misses the ≥1.0 preference; near 52wk high. WATCH. |
+| **ITT** | ~66 (B) | 77/60/63/60/68 | ~1.25 / industrials | No | 2–3 (#1 raised guide 11/4, #6, ~#3 reshoring) | +11.9% ($231.10 vs $206.54) — extended | ⚠️ LIQUIDITY FLAG (avg vol likely <1M = may FAIL the universe >1M rule). Below gate. WATCH. |
+| **PANW** | ~75 score | — | ~1.1 / cyber SaaS | No | #1/#3/#4 | extended (near $400+) | WATCH-ONLY (chase); high-multiple SaaS into FOMC = SNPS near-veto. Alert on pullback to $367–380 that holds. |
+| **ALLY** | <40 | 55/–/60/42/35 | 1.14 / financials | No | 1 (#4 Citizens init 12/7) | −3% ($36.87 vs $37.99), near 52wk low | REJECT — below 50-day, near 52wk low, auto-lender into a hike = direct headwind. |
+
+**Gate check:** **MAR is the ONLY name clearing the 2-signal gate with Conviction at/near 70** — and it sits right AT the line (~69–70), with no fresh 30-day catalyst and consumer-cyclical risk into a Fed hike. **WMB** clears score+signals but is **defensive-blocked** by the ≤2-of-5 cap. **UPS/ITT** below the ≥70 gate (and ITT has a liquidity disqualifier). **No clean, high-conviction, non-blocked buy for the open.**
+
+## Sell candidates
+- **None.** All four theses INTACT; no −7% breach, no thesis break. SPY sleeve held by design.
+
+## Handoff → market-open (Mon 2026-12-07)
+- **Clock gate first:** `market_clock.py --slot market-open --claim` (9:30 AM ET); confirm `/v2/clock` is_open=true before any order.
+- **NO stock buy planned at the open.** The one borderline gate-name (MAR ~70) is **HELD behind the Dec 9–10 FOMC** per Friday's weekly-review decision — strong risk-off AI-selloff tape + consumer-cyclical beta into a rate hike + no fresh catalyst = do NOT initiate. Re-verify MAR live POST-FOMC. One slot stays open; weekly buys 0/3.
+- **★ FERG +5% conversion (standing TOP TASK):** if FERG reclaims **≥ $262.63** and holds, convert the −7% hard stop (232.61 `ea91d0f9`) → 10% trailing (qty 44, GTC). ~$3.80 away.
+- **NO fresh single-name beta before the FOMC resolves;** AVGO print Wed AMC keeps the AI/semi complex volatile.
+- **SPY same-day sweep (standing):** `spy_floor.py` (equity $97,950.93, cash $10,495.23, SPY $728.21) → **action: none** (cash within one SPY share of the $10k cushion). Re-check live at the open; sweep only if a stop/trim frees cash.
+- Re-verify live each run: account/positions/open-orders/clock; confirm **exactly 4** open orders; SPY (59) unencumbered.
+- This is a Research-voice proposal — the open routine's Trader voice re-validates at live prices and may decline.
+
+---
+
 # 2026-12-04 ~17:05 ET — WEEKLY REVIEW (Fri 5:00 PM ET / 4:00 PM CT) · Opus 4.8 · NO TRADES · grade B+
 
 **Clock gate.** `market_clock.py --slot weekly-review --wait` → **status DUE** (America/New_York 17:03 EST, 3.07 min into the Fri 5:00 PM ET window; winter cron `0 22`, real ring — exit 0). `--claim --owner weekly-review` → **CLAIMED** (no competing claim); claim committed + pushed `HEAD:main` before writing the review. `/v2/clock` is_open=false (bell closed 16:00; next_open 12/07 09:30) — a 5 PM review runs after the bell, close scorecard already owned by the 4 PM run. 4 required keys non-empty; EQUIBLES empty (skip). Inbox **no Pending** (nothing to move). Astra **no proposals** (4th+ consecutive quiet week).

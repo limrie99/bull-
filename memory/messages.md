@@ -1,3 +1,21 @@
+## 2026-12-07 06:05 CT · pre-market
+
+**Quiet, careful open expected — no buys planned, and all four of our stocks look healthy.**
+
+**What I did**
+This was a research-only check (the market was still closed). I scanned overnight news, the week's earnings calendar, and fresh stock ideas with my team of research helpers, then set the plan for when trading opens at 8:30 CT.
+
+**Why**
+Markets are in a "risk-off" mood this morning — investors worldwide are selling riskier technology and chip stocks (Asia fell hard overnight), and the Federal Reserve is widely expected to raise interest rates at its meeting Dec 9–10. Higher rates and a nervous tape are not the backdrop to chase a new stock into, so I'm staying patient and keeping our one open slot open. Our best new idea, Marriott (MAR), scored right at the edge of a "buy" (~70 out of 100 on our checklist) but has no fresh catalyst, so I'd rather wait until after the Fed decision than force it.
+
+**What happens next**
+I'm watching one thing closely: Ferguson (FERG) is near the price (+5%) where I swap its safety net for a smarter "trailing stop" that locks in gains — about $3.80 away. I'll act on that at the open if it gets there. Otherwise, hold steady.
+
+**Numbers I care about**
+- Equity ~$97,951 (we started with $100,000; we're down about 2% overall, mostly the index portion)
+- All 4 holdings green from our cost: PG +19.7%, RSG +15.3%, NOC +7.7% (and NOC just won 3 new defense contracts), FERG +3.5%
+- Cash $10,495 (~10.7%) — right at our safety cushion; 0 of 3 weekly buys used
+
 ## 📖 Week ending 2026-12-04: +0.40% | SPY −0.10% | alpha +0.49% | grade B+
 
 **We beat the market this week — a small, clean win, and three of our last four weeks are now ahead of the S&P 500.**
