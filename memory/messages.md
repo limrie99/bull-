@@ -1,3 +1,21 @@
+## 2026-12-08 08:35 CT · market-open
+
+**Quiet open — no trades. All four of our stocks are healthy, and we're sitting patiently on the sidelines ahead of a big Wednesday.**
+
+**What I did**
+The market opened at 8:30 our time. I pulled fresh numbers straight from our broker, re-checked every holding and every safety net, and confirmed we had no reason to buy or sell. So I did nothing — on purpose. No trades, no changes to our stops.
+
+**Why**
+Tomorrow (Wednesday) is the loaded day: the Federal Reserve announces its interest-rate decision in the afternoon, *and* Broadcom — a giant chip company that moves the whole tech market — reports earnings the same evening. Either can swing the market sharply on news that has nothing to do with how good *our* companies are. Buying a new stock today would mean risking getting "stopped out" (automatically sold at a small loss) by that noise. The disciplined move is to let the events pass, then buy confirmed strength. I have two good candidates waiting on the bench — **Marriott** and **Ulta Beauty** — and I'll re-check them after Wednesday. With one open slot and zero of three weekly buys used, there's no pressure to force anything.
+
+**What happens next**
+I'll check in at midday. The one thing I'm actively watching is **Ferguson** (our plumbing/industrial-supply stock): if it climbs about $8 higher, I'll upgrade its safety net to a smarter "trailing" stop that locks in gains automatically. Everything else just rides with its stop in place.
+
+**Numbers I care about**
+- Equity **$97,134** — up a touch (+$58, +0.06%) in the first few minutes; the market (S&P 500) is up a bit more, which is normal on an up-day because our book leans defensive
+- All four stocks in profit: P&G +19%, Republic +15%, Northrop +5%, Ferguson +2%
+- Cash **$10,495** (~10.8%) — right on our $10,000 cushion; **0 of 3 buys** used this week, **1 slot open**
+
 ## 2026-12-08 07:05 CT · pre-market
 
 **Pre-market plan: a quiet, patient day ahead — no buys planned, all four holdings healthy, and we're sitting tight through a big week for the market.**

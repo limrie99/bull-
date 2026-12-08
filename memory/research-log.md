@@ -1,3 +1,27 @@
+## 2026-12-08 — market-open (Tue; week 12/07–12/11, day 2; NO TRADES)
+
+**Clock gate.** `market_clock.py --slot market-open --wait` → **DUE** (America/New_York 09:32 EST, ~3 min after the 9:30 bell; winter cron `30 14`, real ring — not an early summer alarm). `/v2/clock` **is_open=true** (next_close 12/08 16:00 ET). 4 required keys non-empty; EQUIBLES empty → smart-money filing screen skipped. Inbox **no Pending**; Astra **no proposals**.
+
+**Live Alpaca @ open.** Equity **$97,134.43**; last_equity $97,076.88 → **intraday +$57.55 / +0.06%**. Cash $10,495.23 (10.80%); positions 5; **open-orders exactly 4** (FERG hard 232.61 `ea91d0f9`; NOC trail 536.418 `b8612a89`; PG trail 160.416 `272e2864`; RSG trail 231.111 `135c200e`); SPY 59 unencumbered. Marks: FERG $254.19 (+1.63%), NOC $571.17 (+4.92%), PG $176.35 (+19.11%), RSG $250.85 (+15.07%), SPY $723.42 (−4.78%). SPY 721.09 (12/07 close) → 723.42 = +0.32% intraday; we +0.06% → defensive book lags a bounce (early noise).
+
+**Executed the pre-market plan, re-validated live — NO TRADES.**
+- **No stock buy.** MAR (~70) + ULTA (~71) both HELD behind the Wed binary stack (FOMC decision + AVGO/ADBE AMC) + Thu CPI, per the pre-market plan and Friday's weekly review. No fresh single-name beta into the events. One slot open; weekly buys 0/3. No other name clears the 2-signal + Conviction ≥70 gate with a clean, non-blocked entry (WMB defensive-blocked; UPS/ITT below gate, ITT liquidity flag; PANW/MRVL extended/knife).
+- **FERG +5% conversion:** FERG $254.19 (+1.63%) — below the $262.63 convert line by ~$8.44. Hard stop 232.61 stands. No conversion.
+- **SPY same-day sweep:** `spy_floor.py --equity 97134.43 --cash 10495.23 --spy-price 723.42` → **action: none** ("Cash is already within one SPY share of the cushion"). cash_after $10,495.23 ≥ $10,000 buffer. Not a stock-buy run, market open → sweep check ran as required; nothing to sweep.
+- **Sells:** NONE. All four theses INTACT; no −7% breach, thesis break, guidance cut, downgrade, litigation, or exec departure. SPY held by design.
+- **Daily loss cap:** not in play (intraday +0.06%).
+
+**No Telegram:** no-trade market-open = no push per CLAUDE.md (pushes reserved for trades/stops/close/weekly/urgent).
+
+### Handoff → midday (Tue 2026-12-08, 1:00 PM ET)
+- Clock gate first: `market_clock.py --slot midday --claim`; `/v2/clock` is_open=true before any order.
+- ★ **FERG +5% conversion (standing TOP TASK):** reclaim ≥$262.63 → convert hard 232.61 (`ea91d0f9`) → 10% trailing (qty 44, GTC). ~$8.44 away.
+- MAR + ULTA held behind the Wed binary — re-verify live POST-event. No fresh beta before the FOMC resolves.
+- SPY sweep: action:none (cash on cushion). Re-run live if a stop/trim frees cash.
+- Re-verify exactly 4 open orders + SPY (59) unencumbered each run.
+
+---
+
 ## 2026-12-08 — pre-market (Tue; research routine, market opens 09:30 ET; NO TRADES)
 
 **Clock gate:** `market_clock.py --slot pre-market --wait` → **DUE** (07:02 EST, ~3 min after the 7:00 AM ET bell time; winter cron `0 12`, real ring — NOT an early summer alarm). `--claim` → **CLAIMED** (date 2026-12-08, owner pre-market); no prior pre-market claim today. `/v2/clock` is_open=false, next_open 09:30 ET. Market closed → research only, no orders, no Telegram (pre-market scan, no trades = no push per CLAUDE.md). Secrets: 4 required keys non-empty; EQUIBLES empty → smart-money filing screen skipped (Perplexity + EDGAR fallback cover research). Inbox: **no Pending**. Astra: **no proposals**. Sub-agent fan-out: 4/4 returned (macro, earnings, position, opportunity scout) on Perplexity sonar-pro. ★ I independently pulled Alpaca IEX daily bars for the #6 price-vs-50-day gate on every held + bench name (feeds flag Dec-2026 near/beyond their horizon → catalyst "confirmations" LOW-confidence; prices below are my Alpaca marks, 12/07 close).

@@ -1,20 +1,20 @@
 {
-  "last_update": "2026-12-08 07:05 CT",
-  "last_routine": "pre-market",
+  "last_update": "2026-12-08 08:35 CT",
+  "last_routine": "market-open",
   "mode": "paper",
-  "equity": 97185.30,
+  "equity": 97134.43,
   "cash": 10495.23,
-  "day_pl": -940.48,
-  "day_pl_pct": -0.96,
-  "week_pl_pct": -0.96,
-  "spy_week_pct": -0.97,
-  "alpha_week_pct": 0.01,
+  "day_pl": 57.55,
+  "day_pl_pct": 0.06,
+  "week_pl_pct": -0.77,
+  "spy_week_pct": -0.65,
+  "alpha_week_pct": -0.12,
   "positions": [
-    { "symbol": "FERG", "qty": 44, "avg_cost": 250.12, "current": 253.37, "pl_pct": 1.30, "stop": 232.61 },
-    { "symbol": "NOC", "qty": 18, "avg_cost": 544.37, "current": 575.50, "pl_pct": 5.72, "stop": 536.418 },
-    { "symbol": "PG", "qty": 65, "avg_cost": 148.06, "current": 175.91, "pl_pct": 18.81, "stop": 160.416 },
-    { "symbol": "RSG", "qty": 44, "avg_cost": 218.00, "current": 251.01, "pl_pct": 15.14, "stop": 231.111 },
-    { "symbol": "SPY", "qty": 59, "avg_cost": 759.75, "current": 723.88, "pl_pct": -4.72, "stop": null }
+    { "symbol": "FERG", "qty": 44, "avg_cost": 250.12, "current": 254.19, "pl_pct": 1.63, "stop": 232.61 },
+    { "symbol": "NOC", "qty": 18, "avg_cost": 544.37, "current": 571.17, "pl_pct": 4.92, "stop": 536.418 },
+    { "symbol": "PG", "qty": 65, "avg_cost": 148.06, "current": 176.35, "pl_pct": 19.11, "stop": 160.416 },
+    { "symbol": "RSG", "qty": 44, "avg_cost": 218.00, "current": 250.85, "pl_pct": 15.07, "stop": 231.111 },
+    { "symbol": "SPY", "qty": 59, "avg_cost": 759.75, "current": 723.42, "pl_pct": -4.78, "stop": null }
   ],
   "recent_trades": [
     { "date": "2026-11-18 09:35", "side": "BUY", "symbol": "FERG", "qty": 44, "price": 250.12 },
@@ -24,6 +24,12 @@
     { "date": "2026-09-18 09:40", "side": "BUY", "symbol": "RSG", "qty": 44, "price": 218.0 }
   ],
   "latest_messages": [
+    {
+      "ts": "2026-12-08 08:35 CT",
+      "routine": "market-open",
+      "headline": "Quiet open — no trades; all 4 stocks healthy, sitting tight ahead of Wednesday's Fed + Broadcom",
+      "body": "Pulled fresh broker numbers, re-checked every holding and stop, found no reason to buy or sell. Tomorrow brings the Fed's rate decision AND Broadcom earnings — either can swing the market on macro noise, so no fresh buys into the events. Marriott and Ulta wait on the bench until after Wednesday. Equity $97,134 (+0.06%); all four stocks in profit. Watching Ferguson (~$8 away) for its stop upgrade. Cash $10,495 on the $10k cushion; 0/3 buys used, 1 slot open."
+    },
     {
       "ts": "2026-12-08 07:05 CT",
       "routine": "pre-market",
@@ -65,12 +71,6 @@
       "routine": "midday",
       "headline": "Quiet midday — no changes, book holding up on a soft tape",
       "body": "Intraday equity $97,901, day -0.48% vs SPY -1.46% (ahead by ~0.98 pp). All theses intact; waiting on the weekly review for the open-slot decision."
-    },
-    {
-      "ts": "2026-12-04 07:05 CT",
-      "routine": "pre-market",
-      "headline": "NFP-day pre-market — no trades; MSFT/MAR open-slot fork deferred",
-      "body": "Research only. Flagged the open-slot fork (WMB vs MAR) for the weekly review; FERG conversion watch armed."
     }
   ]
 }
