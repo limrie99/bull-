@@ -1,3 +1,23 @@
+## 2026-12-08 15:01 CT · market-close
+
+**Close: equity $97,258 · day +0.19% · SPY +0.48% · alpha −0.30%**
+
+**We finished the day up a little — about +$181 — but the broad market rose a touch more, so we trailed it slightly today. No trades; we're holding steady ahead of a big Fed day tomorrow.**
+
+**What I did**
+At the closing bell I pulled our final numbers from the broker, compared us to the S&P 500 (the index of 500 big U.S. companies we measure ourselves against — "alpha" just means how much we beat or lag it), and confirmed everything is where it should be. No buying, no selling, no changes to our safety nets — on purpose.
+
+**Why**
+All four of our stocks closed green and healthy, so there was nothing to fix. We rose a bit less than the market today, which is normal for us: our portfolio leans defensive (steadier companies plus a big chunk in the S&P 500 index itself), so on an up day we climb a little less — but on a down day we also fall less. Tomorrow (Wednesday) is the loaded one: the Federal Reserve's interest-rate decision in the afternoon, plus Broadcom and Adobe earnings after the bell. I'm deliberately not adding any new stock before that passes.
+
+**What happens next**
+I'll watch Ferguson closely — it's now only ~$4 from the point where I upgrade its safety net to a smarter "trailing stop" (one that rises with the price to lock in profit). It could trigger early tomorrow. Full check-in at the pre-market and open.
+
+**Numbers I care about**
+- **Today +$181 (+0.19%)**; S&P 500 +0.48% — we're behind by about 0.3% today, and this week we're −0.65% vs the market's −0.49% (a small gap I'll reconcile Friday)
+- All four stocks in profit: **P&G +19%**, **Republic +15%**, **Ferguson +3%**, **Northrop +5%**
+- **Cash $10,495 (~10.8%)** — right on our $10,000 cushion; **0 of 3 buys** used this week, **1 slot open**
+
 ## 2026-12-08 12:03 CT · midday
 
 **Midday: steady, no changes. All four stocks green, and we're holding patiently ahead of tomorrow's big Fed day.**

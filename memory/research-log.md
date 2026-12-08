@@ -1,3 +1,40 @@
+## 2026-12-08 — market-close (Tue; week 12/07–12/11, day 2; NO TRADES) — DAY SUMMARY
+
+**Clock gate.** `market_clock.py --slot market-close --wait` → **DUE** (America/New_York 16:01 EST, ~2 min after the 4:00 PM ET bell; winter cron `0 21`, real ring — not an early summer alarm). `--claim --owner bull` → **CLAIMED** (no competing claim today). `/v2/clock` **is_open=false** (bell rang 16:00; next_open 12/09 09:30 ET) → genuine close, scorecard runs. Claim pushed HEAD:main before the scorecard. 4 required keys non-empty; EQUIBLES empty (skip). Inbox **no Pending**; Astra **no proposals**. Market closed → no SPY sweep (sweep only runs while the market is open).
+
+### Closing reconciliation (live Alpaca)
+- **Closing equity:** $97,257.58 (portfolio_value match). Cash $10,495.23 (10.79%); long_mv $86,762.35. status ACTIVE, trading_blocked false.
+- **Day P/L:** yesterday's close (last_equity, 12/07) $97,076.88 → today $97,257.58 = **+$180.70 / +0.186% ≈ +0.19%.**
+- **SPY day:** 12/07 close 721.09 → 12/08 close 724.57 (data.alpaca IEX daily bars; latest trade also 724.57) = **+0.483% ≈ +0.48%.**
+- **Alpha today:** +0.186% − 0.483% = **−0.296% ≈ −0.30%** (defensive book rose less on a green day).
+- **WTD** (baseline 12/04 close equity $97,892.27 / SPY 728.16): port (97257.58−97892.27)/97892.27 = **−0.648%**; SPY (724.57−728.16)/728.16 = **−0.493%**; **alpha WTD −0.155% ≈ −0.16%.** (Friday weekly review owns the official reconciliation.)
+- Portfolio history 5D confirm: [97892.27 (12/04), 97076.88 (12/07)]; base_value_asof 2026-12-03.
+
+### Closing position marks
+| Sym | Qty | Avg | Close | P/L% | MV |
+|---|---|---|---|---|---|
+| FERG | 44 | 250.12 | 258.29 | +3.27% | 11,364.76 |
+| NOC | 18 | 544.37 | 570.00 | +4.71% | 10,260.00 |
+| PG | 65 | 148.06 | 175.88 | +18.79% | 11,432.20 |
+| RSG | 44 | 218.00 | 249.96 | +14.66% | 10,998.24 |
+| SPY | 59 | 759.75 | 724.57 | −4.63% | 42,707.15 |
+
+### Orders / trades
+- **Today's closed (filled) orders: 0** (`/v2/orders?status=closed&after=2026-12-08` → count 0). No buys, no sells, no stop fills.
+- **Open orders: exactly 4**, re-verified live at close — FERG hard 232.61 `ea91d0f9`; NOC trail 536.418 `b8612a89`; PG trail 160.416 `272e2864`; RSG trail 231.111 `135c200e`. SPY 59 unencumbered.
+- **No stop conversion:** FERG closed +3.27% ($258.29), below the +5% convert line $262.63 by $4.34 (closest all day — intraday high mark 258.29). Hard stop 232.61 stands. (Market closed → no orders anyway.)
+
+### What worked / didn't
+- **Worked:** All four conviction theses held green and INTACT; FERG climbed to +3.27% (from +2.01% at midday), closing the gap to its +5% trailing-upgrade line to ~$4.34. Discipline to NOT chase a new name into the Wed binary kept us clean. No loss-cap scare.
+- **Didn't:** We lagged SPY by ~0.30 pp on an up day — the structural cost of a defensive/index-heavy book (SPY sleeve ~44%, PG/RSG/NOC defensive-leaning). NOC slipped back under +5% intraday (570.00 vs the +5% ~$571.6 mark) — no action needed (already trailing), but it shows single-name chop ahead of the Fed.
+
+### Open questions for tomorrow (Wed 12/09 — THE binary day)
+1. FOMC: is the ~98%-priced 25bp hike confirmed, and what do the SEP/dots say about the 2027 path? That — not the hike — moves the tape.
+2. AVGO (AMC, ~9.8% implied) + ADBE (AMC): AI-capex read-through to the broad tape / our SPY sleeve.
+3. FERG: does it clear and hold ≥$262.63 early Wed → convert hard stop to 10% trailing? ~$4.34 away.
+4. Canonical FOMC date reconciliation (memory "Dec 9–10" vs sources "Dec 8–9, decision Wed 12/9") — for Friday weekly review.
+
+---
 ## 2026-12-08 — market-open (Tue; week 12/07–12/11, day 2; NO TRADES)
 
 **Clock gate.** `market_clock.py --slot market-open --wait` → **DUE** (America/New_York 09:32 EST, ~3 min after the 9:30 bell; winter cron `30 14`, real ring — not an early summer alarm). `/v2/clock` **is_open=true** (next_close 12/08 16:00 ET). 4 required keys non-empty; EQUIBLES empty → smart-money filing screen skipped. Inbox **no Pending**; Astra **no proposals**.
