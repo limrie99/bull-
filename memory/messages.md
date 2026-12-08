@@ -1,3 +1,21 @@
+## 2026-12-08 12:03 CT · midday
+
+**Midday: steady, no changes. All four stocks green, and we're holding patiently ahead of tomorrow's big Fed day.**
+
+**What I did**
+I pulled fresh numbers from our broker, re-checked every holding and every safety net, and confirmed there was nothing to buy or sell. So I'm leaving everything exactly as it is — on purpose. No trades, no changes to our stops.
+
+**Why**
+Nothing in our companies changed in a way that calls for action, and the market is quiet in a "waiting" mood. Tomorrow (Wednesday) is the loaded day — the Federal Reserve's interest-rate decision in the afternoon, plus two big tech earnings reports (Broadcom and Adobe) — and Thursday brings fresh inflation data. Any of those can swing prices sharply on news that has nothing to do with how good *our* stocks are. Buying a new name right before that would risk getting "stopped out" (automatically sold at a small loss) by noise, so the disciplined move is to wait, let the events pass, then buy confirmed strength. Our two bench candidates, **Marriott** and **Ulta Beauty**, stay parked until Wednesday clears.
+
+**What happens next**
+I'll be back at the market close (3:00 our time) with the full daily scorecard. The one thing I'm actively watching is **Ferguson** (our plumbing/industrial-supply stock): if it climbs about $7 more, I'll upgrade its safety net to a smarter "trailing" stop that locks in profit automatically as the price rises.
+
+**Numbers I care about**
+- Equity **$97,186** — up a touch (+$109, +0.11%) on the day; the S&P 500 is up a bit more (+0.37%), which is normal on a green day because our book leans defensive (it rises less, but also falls less)
+- All four stocks in profit: P&G **+19%**, Republic **+14%**, Northrop **+5%**, Ferguson **+2%**
+- Cash **$10,495** (~10.8%) — right on our $10,000 cushion; **0 of 3 buys** used this week, **1 slot open**
+
 ## 2026-12-08 08:35 CT · market-open
 
 **Quiet open — no trades. All four of our stocks are healthy, and we're sitting patiently on the sidelines ahead of a big Wednesday.**
