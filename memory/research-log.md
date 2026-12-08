@@ -1,3 +1,52 @@
+## 2026-12-08 — pre-market (Tue; research routine, market opens 09:30 ET; NO TRADES)
+
+**Clock gate:** `market_clock.py --slot pre-market --wait` → **DUE** (07:02 EST, ~3 min after the 7:00 AM ET bell time; winter cron `0 12`, real ring — NOT an early summer alarm). `--claim` → **CLAIMED** (date 2026-12-08, owner pre-market); no prior pre-market claim today. `/v2/clock` is_open=false, next_open 09:30 ET. Market closed → research only, no orders, no Telegram (pre-market scan, no trades = no push per CLAUDE.md). Secrets: 4 required keys non-empty; EQUIBLES empty → smart-money filing screen skipped (Perplexity + EDGAR fallback cover research). Inbox: **no Pending**. Astra: **no proposals**. Sub-agent fan-out: 4/4 returned (macro, earnings, position, opportunity scout) on Perplexity sonar-pro. ★ I independently pulled Alpaca IEX daily bars for the #6 price-vs-50-day gate on every held + bench name (feeds flag Dec-2026 near/beyond their horizon → catalyst "confirmations" LOW-confidence; prices below are my Alpaca marks, 12/07 close).
+
+### Market context — MIXED / cautious-risk-on overnight bounce INTO a Wednesday binary stack
+- **Regime:** a modest overnight pop that reads as a positioning lull, NOT an all-clear, the session before a ~98%-priced 25bp hike + AVGO earnings. **ES ~+0.4–0.5%, NQ ~+0.8%** (follows a soft prior session; recent tape weak on AI/tech). Asia firmer (Nikkei ~+0.6%, Hang Seng ~+0.9%); Europe ~flat-to-+0.4%.
+- **Rates/FX/commodities:** 10Y **~4.99–5.01% (camped on 5%)**, 2Y ~4.79% (2s10s ~+20bp, still positive), DXY ~104.7 steady-softer, WTI ~$81.4 / Brent ~$89.7 (lower), gold ~$3,780–3,806 (firm). 10Y at ~5% = ongoing headwind for high-multiple growth.
+- **★ Event stack (the whole week's spine): Wednesday 12/9 = FOMC decision + SEP/dot-plot 2:00 ET + presser, AND AVGO (Broadcom) earnings AMC (options implied move ~9.8%) + ADBE AMC** — a concentrated, market-moving, thesis-irrelevant-gap-risk session. **Thursday 12/10 = November CPI 8:30 ET** — the real post-Fed path-setter. Today 12/8 has NO tier-1 US mover (Intl Trade, Productivity, 10Y auction only).
+- **★ DATE-FLAG (noted, not acted on):** our memory/strategy + CLOCKS docs say "Dec 9–10 FOMC"; **two independent sub-agents' Perplexity Fed-calendar sources say the meeting is Dec 8–9 with the decision/presser Wednesday Dec 9.** LOW-confidence forward-dated feed vs. our standing memory. **Either framing puts the binary on WEDNESDAY**, and it stacks with AVGO/ADBE AMC — so today's posture (no fresh single-name beta into the event) is unchanged regardless. Flagged for the Friday weekly review to reconcile the canonical date.
+- **Takeaway:** the 25bp is ~fully priced; the risk is in the dots/guidance and Thursday's CPI, not the hike itself. Don't chase the overnight pop. Keep dry powder, hold stops, let the event clear, buy confirmed strength after.
+
+### Portfolio watch — all 4 theses INTACT, zero sell signals (position sub-agent: all severity 3)
+- **FERG** +6.0% vs 50d (last 253.42, 50d 239.17; from entry +1.3%). Nothing material; one PT bump $315→$320 (favorable). **Below the +5% convert line $262.63 by ~$9.21.** Hard stop 232.61. INTACT.
+- **NOC** +8.2% vs 50d (575.14 / 531.73; from entry +4.73%→+5.72% on pre-mkt mark). **Skews POSITIVE** — fresh contract flow (~$508.5M MDA, $111.4M Navy Virginia-class, ~$3B interceptor framework); GBSD/Sentinel decision pending by FY-end = unresolved upside. 10% trailing floor 536.418. INTACT/strengthening.
+- **PG** +9.0% vs 50d (176.80 / 162.23; from entry +19.39%, biggest winner). FY27 guide unchanged; RBC Buy ~$195, TD Cowen constructive. 10% trailing floor 160.416. INTACT.
+- **RSG** +5.8% vs 50d (250.96 / 237.14; from entry +15.14%). Rothschild $250 PT 12/07 (in-line, not a revision). 10% trailing floor 231.111. INTACT.
+- **SPY** index floor −4.2% vs 50d (721.09 / 752.92) — the broad tape is below its 50-day = the risk-off backdrop; no stop by design. 59 sh unencumbered.
+- **Sell check:** NO downgrades, guidance cuts, litigation, exec departures, or thesis breaks in the window. No −7% breach. **Zero sell signals.**
+
+### Buy candidates — ranked bench (re-scored; NO buy today: market closed + into the Wed binary; one open slot; weekly buys 0/3)
+| Rank | Symbol (sector) | Conviction | Signals | Beta / defensive? | vs 50d (★ my Alpaca) | Status |
+|---|---|---|---|---|---|---|
+| 1 | **MAR** (Marriott, consumer disc) | ~70 (B+) | 2 (#3 secular travel, #6 uptrend) | 1.11 / NO | +6.6% (425.78/399.24) clean | **NEAR-TRIGGER / lead gate-clearer — HELD behind the FOMC.** Re-verify live POST-event. |
+| 2 | **ULTA** (Ulta Beauty, consumer disc) | ~71 (B+) | 2 (#1 EPS beat + raised guide, #6 uptrend) | ~1.0–1.1 / NO | +6.2% (654.76/616.58) clean | **NEW — WATCH-TO-BUY, strongest fresh entrant.** Clean non-extended entry (rare right now). ⚠ verify guidance quality (next-Q outlook characterized softer) + re-score post-FOMC. Out of blackout (already reported). |
+| 3 | **ITT** (ITT, industrials flow-control) | ~66–68 (B) | ~2 (#1 raised guide 11/4, #6, ~#3 reshoring) | 1.25 / NO | +10.9% (229.65/207.02) extended | WATCH — attractive non-defensive but ⚠ LIQUIDITY FLAG persists; extended; needs a cleaner 2nd hard signal. |
+| 4 | **PANW** (Palo Alto, cyber SaaS) | ~75 score | #1/#3/#4 | ~1.1 / NO | **+22.2%** (455.20/372.43) | WATCH-ONLY (CHASE) — ran further to ~$455; high-multiple SaaS into FOMC = SNPS near-veto. Alert only on a deep pullback that holds. |
+| 5 | **SWK** (Stanley B&D, tools) | ~64 (B) | ~1.5 (#6; #1 beat, rev/guide soft) | ~1.3 / NO | +7.4% (109.91/102.37) | WATCH — below gate; rate-hike/housing headwind. |
+| 6 | **MRVL** (Marvell, semis/AI) | ~60 | #1 (narrow) + #3 AI | ~1.3 / NO | **−26.8%** (146.71/200.35) ★ scout said "extended above 50d" — my Alpaca OVERTURNS it: deep BELOW 50d (#6 FAILS) | WATCH/AVOID — falling knife + semi in AVGO-blackout/binary mode. |
+| 7 | **WMB** (Williams, nat-gas midstream) | ~71 | 2–3 (#3, #4 insider buy, #6) | ~0.8 / **YES** | +3.7% (72.60/70.03) clean | **BLOCKED-defensive** (sleeve at/over the ≤2 cap with NOC counted). |
+| 8 | **UPS** (parcel/transport) | ~67 | — | ~0.66–0.92 / low-beta→DEFENSIVE-ish | +10.7% (116.09/104.91) extended | BLOCKED — misses beta ≥1.0 pref; extended; −2.5% on 12/07. |
+| — | **DELL** −21.7% / **HPE** −19.5% below 50d (#6 FAILS, falling knives); **F** (Ford) +0.6% vs 50d, single signal (#4 MS→OW $15), thin; **ALL** (Allstate) ~63 single signal + low-beta insurance = defensive-ish → all WATCH/BLOCKED. |
+
+**★ SLEEVE FLAG (unchanged):** NOC (defense/aerospace) counts defensive per `sleeve.py` → held_defensive effectively 3 (PG, RSG, NOC); grandfathered (no force-sell), but **no NEW defensive name may be bought — the next buy MUST be non-defensive (beta ≥1.0).** WMB/UPS/ALL stay benched regardless of score.
+
+**Earnings blackout (OFF-LIMITS for new buys, reporting within ~3 trading days):** today 12/8 — AZO, ASO, OLLI, CNM, SNPS, LULU, CASY, AVAV, GME (+ others); Wed 12/9 — AVGO, ADBE. The **semiconductor complex (SNPS tonight + AVGO Wed) is in blackout + binary-event mode through Wed close** — elevated size/timing risk for any semi buy (reinforces MRVL avoid).
+
+### Sell candidates
+- **NONE.** All four theses INTACT; no −7% breach, thesis break, guidance cut, downgrade, litigation, or exec departure.
+
+### Handoff → market-open (Tue 2026-12-08, 9:30 AM ET)
+- **Clock gate first:** `market_clock.py --slot market-open --claim` + `/v2/clock` is_open=true before any order.
+- **NO fresh single-name beta** into the Wed FOMC decision + AVGO/ADBE AMC + Thu CPI. One slot stays open; weekly buys 0/3. MAR + ULTA both HELD behind Wednesday — re-verify live POST-event (ULTA: verify guidance quality too).
+- **★ FERG +5% conversion (standing TOP TASK):** if FERG reclaims ≥$262.63 and holds, convert the −7% hard stop (232.61, `ea91d0f9`) → 10% trailing (qty 44, GTC). ~$9.21 away at 12/07 close ($253.42).
+- **Positions held overnight with stops — do NOT flatten.** Re-verify exactly 4 open orders (FERG hard 232.61; NOC/PG/RSG trailing) + SPY (59) unencumbered each run.
+- **SPY same-day sweep:** cash $10,495.23 is <1 SPY share above the $10k cushion → expect `spy_floor.py` action:none unless a stop/trim frees cash.
+- STANDING: structural A/B default A; Astra no proposals; Perplexity OPERATIONAL (4/4). ★ DATE-FLAG the FOMC span (Dec 9–10 vs Perplexity's Dec 8–9) for the Friday weekly review.
+
+---
+
 # 2026-12-07 ~07:05 ET — PRE-MARKET (Mon; NEW week 12/07–12/11) · Opus 4.8 · NO TRADES
 
 **Clock gate.** `market_clock.py --slot pre-market --wait` → **DUE** (America/New_York 07:03 EST, 3 min into the 7:00 AM ET window; winter cron `0 12`, real ring — not an early summer alarm). `/v2/clock` **is_open=false** (next_open 12/07 09:30) → re-ran `--clock-is-open false --next-open 2026-12-07T09:30` → not blocked (pre-market expects closed). `--claim --owner pre-market` → **CLAIMED** (no competing claim); claim pushed HEAD:main (5884ca4→a521786) BEFORE the research fan-out. 4 required keys non-empty; EQUIBLES empty (skip `equibles.md`). Inbox **no Pending**; Astra **no proposals** (file still "No proposals yet").

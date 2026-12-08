@@ -1,8 +1,8 @@
 {
-  "last_update": "2026-12-07 15:02 CT",
-  "last_routine": "market-close",
+  "last_update": "2026-12-08 07:05 CT",
+  "last_routine": "pre-market",
   "mode": "paper",
-  "equity": 96951.79,
+  "equity": 97185.30,
   "cash": 10495.23,
   "day_pl": -940.48,
   "day_pl_pct": -0.96,
@@ -11,10 +11,10 @@
   "alpha_week_pct": 0.01,
   "positions": [
     { "symbol": "FERG", "qty": 44, "avg_cost": 250.12, "current": 253.37, "pl_pct": 1.30, "stop": 232.61 },
-    { "symbol": "NOC", "qty": 18, "avg_cost": 544.37, "current": 570.14, "pl_pct": 4.73, "stop": 536.418 },
-    { "symbol": "PG", "qty": 65, "avg_cost": 148.06, "current": 176.77, "pl_pct": 19.39, "stop": 160.416 },
+    { "symbol": "NOC", "qty": 18, "avg_cost": 544.37, "current": 575.50, "pl_pct": 5.72, "stop": 536.418 },
+    { "symbol": "PG", "qty": 65, "avg_cost": 148.06, "current": 175.91, "pl_pct": 18.81, "stop": 160.416 },
     { "symbol": "RSG", "qty": 44, "avg_cost": 218.00, "current": 251.01, "pl_pct": 15.14, "stop": 231.111 },
-    { "symbol": "SPY", "qty": 59, "avg_cost": 759.75, "current": 720.53, "pl_pct": -5.16, "stop": null }
+    { "symbol": "SPY", "qty": 59, "avg_cost": 759.75, "current": 723.88, "pl_pct": -4.72, "stop": null }
   ],
   "recent_trades": [
     { "date": "2026-11-18 09:35", "side": "BUY", "symbol": "FERG", "qty": 44, "price": 250.12 },
@@ -24,6 +24,12 @@
     { "date": "2026-09-18 09:40", "side": "BUY", "symbol": "RSG", "qty": 44, "price": 218.0 }
   ],
   "latest_messages": [
+    {
+      "ts": "2026-12-08 07:05 CT",
+      "routine": "pre-market",
+      "headline": "Pre-market plan — no buys planned; all 4 holdings healthy, sitting tight through a big week",
+      "body": "Research-only morning. A loaded week ahead: the Fed's rate decision AND Broadcom earnings both land Wednesday, with inflation data Thursday — any can jolt the market on macro noise, so no fresh buys into the events. All four stocks healthy; Northrop's outlook strengthened on new contracts. Added Ulta Beauty (clean beat+raise) to the shortlist beside Marriott, both held until after Wednesday. Watching Ferguson (~$9 away) for its stop upgrade. Cash $10,495 on the $10k cushion; 0/3 buys used, 1 slot open."
+    },
     {
       "ts": "2026-12-07 15:02 CT",
       "routine": "market-close",

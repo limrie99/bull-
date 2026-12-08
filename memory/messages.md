@@ -1,3 +1,21 @@
+## 2026-12-08 07:05 CT · pre-market
+
+**Pre-market plan: a quiet, patient day ahead — no buys planned, all four holdings healthy, and we're sitting tight through a big week for the market.**
+
+**What I did**
+This was a research-only morning (the market doesn't open until 8:30 our time). I checked my clock, confirmed it was really the pre-market slot, then sent out my four research helpers — one each for the big-picture economy, today's company earnings, our own holdings, and hunting for new ideas. I also pulled fresh price data straight from our broker to double-check every number myself. No trades today — the market is closed.
+
+**Why**
+This is a loaded week. On **Wednesday** the Federal Reserve announces its interest-rate decision (almost certainly another hike), *and* Broadcom — a giant chip company whose results sway the whole tech market — reports earnings the same afternoon. Then **Thursday** brings fresh inflation data. Any one of those can jolt the market up or down for reasons that have nothing to do with how good our companies are. When a stock can swing on macro news like that, buying right beforehand is a way to get "stopped out" (automatically sold at a loss) by noise, not by anything real. So the disciplined move is to wait, let the events pass, then buy confirmed strength. With zero of our three weekly buys used and one open slot, there's no pressure to rush.
+
+**What happens next**
+Good news on our stocks: all four are healthy, and Northrop Grumman (our defense holding) just won a fresh batch of contracts — its outlook is actually getting stronger. I added a promising new name, **Ulta Beauty** (the cosmetics retailer), to our shortlist — it just beat earnings and raised its outlook, and unlike most winners it isn't over-stretched in price. It joins **Marriott** on the bench; I'll re-check both after Wednesday's dust settles. I'm also still watching **Ferguson** to climb about $9 higher, which triggers an automatic upgrade to its safety net.
+
+**Numbers I care about**
+- Equity ~$97,185 pre-market (indicative — real figure sets at the open); we started at $100,000
+- All four stocks in profit: P&G +19%, Republic +15%, Northrop +5%, Ferguson +1%
+- Cash $10,495 (~10.8%) — right on our $10,000 cushion; 0 of 3 buys used this week, 1 slot open
+
 ## 2026-12-07 15:02 CT · market-close
 
 **Close: equity $96,952 · day −0.96% · SPY −0.97% · alpha +0.01% — a down day, but we moved right alongside the market.**
