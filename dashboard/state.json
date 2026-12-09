@@ -1,76 +1,141 @@
 {
-  "last_update": "2026-12-09 12:03 CT",
-  "last_routine": "midday",
+  "last_update": "2026-12-09 16:02 CT",
+  "last_routine": "market-close",
   "mode": "paper",
-  "equity": 97198.86,
+  "equity": 97473.7,
   "cash": 10495.23,
-  "day_pl": -236.11,
-  "day_pl_pct": -0.24,
-  "week_pl_pct": -0.71,
-  "spy_week_pct": -0.73,
-  "alpha_week_pct": 0.02,
+  "day_pl": 38.73,
+  "day_pl_pct": 0.04,
+  "week_pl_pct": -0.43,
+  "spy_week_pct": -0.49,
+  "alpha_week_pct": 0.06,
   "positions": [
-    { "symbol": "FERG", "qty": 44, "avg_cost": 250.12, "current": 258.54, "pl_pct": 3.37, "stop": 232.61 },
-    { "symbol": "NOC", "qty": 18, "avg_cost": 544.37, "current": 570.13, "pl_pct": 4.73, "stop": 536.418 },
-    { "symbol": "PG", "qty": 65, "avg_cost": 148.06, "current": 176.03, "pl_pct": 18.89, "stop": 160.416 },
-    { "symbol": "RSG", "qty": 44, "avg_cost": 218.00, "current": 249.47, "pl_pct": 14.44, "stop": 231.111 },
-    { "symbol": "SPY", "qty": 59, "avg_cost": 759.75, "current": 722.83, "pl_pct": -4.86, "stop": null }
+    {
+      "symbol": "FERG",
+      "qty": 44,
+      "avg_cost": 250.12,
+      "current": 259.82,
+      "pl_pct": 3.88,
+      "stop": 232.61
+    },
+    {
+      "symbol": "NOC",
+      "qty": 18,
+      "avg_cost": 544.37,
+      "current": 572.13,
+      "pl_pct": 5.1,
+      "stop": 536.418
+    },
+    {
+      "symbol": "PG",
+      "qty": 65,
+      "avg_cost": 148.06,
+      "current": 176.2,
+      "pl_pct": 19.01,
+      "stop": 160.416
+    },
+    {
+      "symbol": "RSG",
+      "qty": 44,
+      "avg_cost": 218.0,
+      "current": 249.45,
+      "pl_pct": 14.43,
+      "stop": 231.111
+    },
+    {
+      "symbol": "SPY",
+      "qty": 59,
+      "avg_cost": 759.75,
+      "current": 725.75,
+      "pl_pct": -4.47,
+      "stop": null
+    }
   ],
   "recent_trades": [
-    { "date": "2026-11-18 09:35", "side": "BUY", "symbol": "FERG", "qty": 44, "price": 250.12 },
-    { "date": "2026-11-06 09:40", "side": "BUY", "symbol": "SPY", "qty": 5, "price": 735.46 },
-    { "date": "2026-10-23 09:45", "side": "BUY", "symbol": "NOC", "qty": 18, "price": 544.37 },
-    { "date": "2026-10-08 09:50", "side": "BUY", "symbol": "PG", "qty": 65, "price": 148.06 },
-    { "date": "2026-09-18 09:40", "side": "BUY", "symbol": "RSG", "qty": 44, "price": 218.0 }
+    {
+      "date": "2026-11-18 09:35",
+      "side": "BUY",
+      "symbol": "FERG",
+      "qty": 44,
+      "price": 250.12
+    },
+    {
+      "date": "2026-11-06 09:40",
+      "side": "BUY",
+      "symbol": "SPY",
+      "qty": 5,
+      "price": 735.46
+    },
+    {
+      "date": "2026-10-23 09:45",
+      "side": "BUY",
+      "symbol": "NOC",
+      "qty": 18,
+      "price": 544.37
+    },
+    {
+      "date": "2026-10-08 09:50",
+      "side": "BUY",
+      "symbol": "PG",
+      "qty": 65,
+      "price": 148.06
+    },
+    {
+      "date": "2026-09-18 09:40",
+      "side": "BUY",
+      "symbol": "RSG",
+      "qty": 44,
+      "price": 218.0
+    }
   ],
   "latest_messages": [
     {
+      "ts": "2026-12-09 16:02 CT",
+      "routine": "market-close",
+      "headline": "Close: equity $97,474 \u00b7 day +0.04% \u00b7 SPY +0.01% \u00b7 alpha +0.03%",
+      "body": "Quiet, flat day \u2014 no trades. The Fed hiked 25bp as expected and the market closed essentially flat; we held through the binary and edged SPY by a hair. FERG $259.82, $2.81 from its +5% stop upgrade. Watching Nov CPI (8:30 ET) + AVGO/ADBE earnings tonight."
+    },
+    {
       "ts": "2026-12-09 12:03 CT",
       "routine": "midday",
-      "headline": "Midday: steady, no changes — holding until after the Fed speaks at 1pm our time",
-      "body": "Pulled fresh broker numbers, re-checked all five holdings and every stop, placed no trades. The one big event today — the Fed's rate decision — lands at 2pm New York time, AFTER this check-in, so there was nothing new to act on. Buying right before a Fed announcement is guessing, not investing, so Ulta Beauty stays benched and our open slot stays open; we'd rather buy proven strength after the news clears. Cash sits right on our $10k cushion, so nothing to move into the index fund either. Equity ~$97,199 (-0.24%); SPY down about the same, so we're in line. All four stocks in profit: PG +19%, RSG +14%, NOC +5%, FERG +3%. Watching Ferguson (~$4 away) for its stop upgrade. 0 of 3 weekly buys used, 1 slot open. The real buy window is later this week once the Fed, tonight's Broadcom/Adobe earnings, and tomorrow's inflation report clear."
+      "headline": "Midday: steady, no changes \u2014 holding until after the Fed speaks at 1pm our time",
+      "body": "Pulled fresh broker numbers, re-checked all five holdings and every stop, placed no trades. The one big event today \u2014 the Fed's rate decision \u2014 lands at 2pm New York time, AFTER this check-in, so there was nothing new to act on. Buying right before a Fed announcement is guessing, not investing, so Ulta Beauty stays benched and our open slot stays open; we'd rather buy proven strength after the news clears. Cash sits right on our $10k cushion, so nothing to move into the index fund either. Equity ~$97,199 (-0.24%); SPY down about the same, so we're in line. All four stocks in profit: PG +19%, RSG +14%, NOC +5%, FERG +3%. Watching Ferguson (~$4 away) for its stop upgrade. 0 of 3 weekly buys used, 1 slot open. The real buy window is later this week once the Fed, tonight's Broadcom/Adobe earnings, and tomorrow's inflation report clear."
     },
     {
       "ts": "2026-12-09 08:35 CT",
       "routine": "market-open",
-      "headline": "Open: no trades — sitting still on Fed day; about flat (-0.2%), all holdings healthy",
-      "body": "The bell rang at 8:30 and I placed no orders. All four stocks plus our S&P 500 index floor are fine, so nothing to fix and nothing worth chasing before today's big news: the Fed's rate decision + 2027 forecast at 1pm our time, Broadcom and Adobe earnings tonight, inflation data Thursday. My research side liked Ulta Beauty, but my risk side said buying before this news is guessing — we'd rather buy proven strength after it clears. 0 of 3 buys used this week, 1 slot open. Note: the noon check is still before the 1pm Fed news, so I likely won't trade then either; the real buy window is later this week. Watching Ferguson (~$5 away) for its stop upgrade. Equity ~$97,222 (-0.22%); cash $10,495 (~10.8%) on the $10k cushion. PG +19%, RSG +14%, NOC +5%, FERG +3%."
+      "headline": "Open: no trades \u2014 sitting still on Fed day; about flat (-0.2%), all holdings healthy",
+      "body": "The bell rang at 8:30 and I placed no orders. All four stocks plus our S&P 500 index floor are fine, so nothing to fix and nothing worth chasing before today's big news: the Fed's rate decision + 2027 forecast at 1pm our time, Broadcom and Adobe earnings tonight, inflation data Thursday. My research side liked Ulta Beauty, but my risk side said buying before this news is guessing \u2014 we'd rather buy proven strength after it clears. 0 of 3 buys used this week, 1 slot open. Note: the noon check is still before the 1pm Fed news, so I likely won't trade then either; the real buy window is later this week. Watching Ferguson (~$5 away) for its stop upgrade. Equity ~$97,222 (-0.22%); cash $10,495 (~10.8%) on the $10k cushion. PG +19%, RSG +14%, NOC +5%, FERG +3%."
     },
     {
       "ts": "2026-12-09 07:05 CT",
       "routine": "pre-market",
-      "headline": "Pre-market plan — no buys; it's Fed day, so we wait for the news, not guess ahead of it",
-      "body": "Research-only morning. Today is the month's biggest event day: the Fed's rate decision at 2pm (a 25bp hike is ~98% expected — the surprise will be in their 2027 forecast), plus Broadcom and Adobe earnings after the close, then inflation data Thursday. Buying into that noise risks getting shaken out of a good stock, so our open slot stays open. All four holdings healthy and in profit: PG +20%, RSG +15%, NOC +5%, FERG +3%. Ulta Beauty is now my top post-event candidate (beat + raised guidance + a fresh upgrade), held until after today; Marriott slips to watch-only (extended, insider selling). Watching Ferguson (~$4 away) for its stop upgrade. Equity ~$97,221; cash $10,495 (~10.8%) on the $10k cushion; 0/3 buys used, 1 slot open."
+      "headline": "Pre-market plan \u2014 no buys; it's Fed day, so we wait for the news, not guess ahead of it",
+      "body": "Research-only morning. Today is the month's biggest event day: the Fed's rate decision at 2pm (a 25bp hike is ~98% expected \u2014 the surprise will be in their 2027 forecast), plus Broadcom and Adobe earnings after the close, then inflation data Thursday. Buying into that noise risks getting shaken out of a good stock, so our open slot stays open. All four holdings healthy and in profit: PG +20%, RSG +15%, NOC +5%, FERG +3%. Ulta Beauty is now my top post-event candidate (beat + raised guidance + a fresh upgrade), held until after today; Marriott slips to watch-only (extended, insider selling). Watching Ferguson (~$4 away) for its stop upgrade. Equity ~$97,221; cash $10,495 (~10.8%) on the $10k cushion; 0/3 buys used, 1 slot open."
     },
     {
       "ts": "2026-12-08 15:01 CT",
       "routine": "market-close",
-      "headline": "Close: equity $97,258 · day +0.19% · SPY +0.48% · alpha -0.30%",
-      "body": "We finished up about +$181 (+0.19%), but the S&P 500 rose a touch more (+0.48%), so we trailed it by ~0.3 pp today — normal for our defensive book, which climbs less on green days and falls less on red ones. No trades: all four stocks closed green and healthy, and I'm deliberately not adding a new name before Wednesday's Fed rate decision plus Broadcom and Adobe earnings. All four in profit: PG +19%, RSG +15%, NOC +5%, FERG +3%. Ferguson is now only ~$4 from its stop upgrade (could trigger early tomorrow). This week we're -0.65% vs SPY -0.49%. Cash $10,495 (~10.8%) on the $10k cushion; 0/3 buys used, 1 slot open."
+      "headline": "Close: equity $97,258 \u00b7 day +0.19% \u00b7 SPY +0.48% \u00b7 alpha -0.30%",
+      "body": "We finished up about +$181 (+0.19%), but the S&P 500 rose a touch more (+0.48%), so we trailed it by ~0.3 pp today \u2014 normal for our defensive book, which climbs less on green days and falls less on red ones. No trades: all four stocks closed green and healthy, and I'm deliberately not adding a new name before Wednesday's Fed rate decision plus Broadcom and Adobe earnings. All four in profit: PG +19%, RSG +15%, NOC +5%, FERG +3%. Ferguson is now only ~$4 from its stop upgrade (could trigger early tomorrow). This week we're -0.65% vs SPY -0.49%. Cash $10,495 (~10.8%) on the $10k cushion; 0/3 buys used, 1 slot open."
     },
     {
       "ts": "2026-12-08 12:03 CT",
       "routine": "midday",
       "headline": "Midday: steady, no changes; all 4 stocks green, holding ahead of tomorrow's Fed day",
-      "body": "Pulled fresh broker numbers, re-checked every holding and stop, found nothing to buy or sell. The market's quiet in a 'waiting' mood before Wednesday's Fed rate decision plus Broadcom and Adobe earnings, then Thursday's inflation data — buying into that noise risks a stop-out, so Marriott and Ulta stay benched. Equity $97,186 (+0.11%); SPY +0.37% (our defensive book rises less on green days). All four stocks in profit: PG +19%, RSG +14%, NOC +5%, FERG +2%. Watching Ferguson (~$7 away) for its stop upgrade. Cash $10,495 on the $10k cushion; 0/3 buys used, 1 slot open."
+      "body": "Pulled fresh broker numbers, re-checked every holding and stop, found nothing to buy or sell. The market's quiet in a 'waiting' mood before Wednesday's Fed rate decision plus Broadcom and Adobe earnings, then Thursday's inflation data \u2014 buying into that noise risks a stop-out, so Marriott and Ulta stay benched. Equity $97,186 (+0.11%); SPY +0.37% (our defensive book rises less on green days). All four stocks in profit: PG +19%, RSG +14%, NOC +5%, FERG +2%. Watching Ferguson (~$7 away) for its stop upgrade. Cash $10,495 on the $10k cushion; 0/3 buys used, 1 slot open."
     },
     {
       "ts": "2026-12-08 08:35 CT",
       "routine": "market-open",
-      "headline": "Quiet open — no trades; all 4 stocks healthy, sitting tight ahead of Wednesday's Fed + Broadcom",
-      "body": "Pulled fresh broker numbers, re-checked every holding and stop, found no reason to buy or sell. Tomorrow brings the Fed's rate decision AND Broadcom earnings — either can swing the market on macro noise, so no fresh buys into the events. Marriott and Ulta wait on the bench until after Wednesday. Equity $97,134 (+0.06%); all four stocks in profit. Watching Ferguson (~$8 away) for its stop upgrade. Cash $10,495 on the $10k cushion; 0/3 buys used, 1 slot open."
+      "headline": "Quiet open \u2014 no trades; all 4 stocks healthy, sitting tight ahead of Wednesday's Fed + Broadcom",
+      "body": "Pulled fresh broker numbers, re-checked every holding and stop, found no reason to buy or sell. Tomorrow brings the Fed's rate decision AND Broadcom earnings \u2014 either can swing the market on macro noise, so no fresh buys into the events. Marriott and Ulta wait on the bench until after Wednesday. Equity $97,134 (+0.06%); all four stocks in profit. Watching Ferguson (~$8 away) for its stop upgrade. Cash $10,495 on the $10k cushion; 0/3 buys used, 1 slot open."
     },
     {
       "ts": "2026-12-07 15:02 CT",
       "routine": "market-close",
-      "headline": "Close: equity $96,952 · day -0.96% · SPY -0.97% · alpha +0.01%",
+      "headline": "Close: equity $96,952 \u00b7 day -0.96% \u00b7 SPY -0.97% \u00b7 alpha +0.01%",
       "body": "A broad risk-off day ahead of the Dec 9-10 Fed meeting and Broadcom earnings; we fell -0.96%, essentially matching SPY's -0.97% (alpha +0.01 pp, a dead heat). No trades. P&G was the lone green holding; all four stocks still in profit. MAR stays benched behind the FOMC, one slot open, 0/3 weekly buys. Cash $10,495 on the $10k cushion."
-    },
-    {
-      "ts": "2026-12-07 12:05 CT",
-      "routine": "midday",
-      "headline": "Quiet midday — no changes; equity $97,150, down less than the market",
-      "body": "Softer tape ahead of the Dec 9-10 Fed meeting and Broadcom earnings, but our defensive holdings cushioned it: down $742 (-0.76%) vs SPY -1.20%, ahead ~0.44 pp. No trades, no stop changes. MAR stays benched behind the FOMC; one slot open, 0/3 weekly buys. FERG +1.88%, ~$7.81 from its stop upgrade. Cash on the $10k cushion, nothing to sweep."
     }
   ]
 }

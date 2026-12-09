@@ -1,3 +1,52 @@
+## 2026-12-09 — market-close (Wed; week 12/07–12/11, day 3; THE binary day cleared; NO TRADES) — DAY SUMMARY
+
+**Clock gate.** `market_clock.py --slot market-close --wait` → **DUE** (America/New_York 16:01 EST, ~2 min after the 4:00 PM ET bell; winter cron `0 21`, real ring — not an early summer `0 20` alarm). Re-ran with `--clock-is-open false --next-close 2026-12-10T16:00-05:00` → still DUE, "The bell has rung or there is no session. The scorecard can run." `/v2/clock` **is_open=false** (bell rang 16:00; next_open 12/10 09:30 ET) → genuine close. `--claim --owner market-close` → **CLAIMED** (date 2026-12-09); no competing close claim today. Claim pushed HEAD:main before the scorecard. 4 required keys non-empty; EQUIBLES empty (skip). Inbox **no Pending**; Astra **no proposals**. Market closed → no SPY sweep (sweep only runs while the market is open; the standing sweep carries to the next open).
+
+### Closing reconciliation (live Alpaca)
+- **Closing equity:** $97,473.70 (portfolio_value match). Cash $10,495.23 (10.77%); long_mv $86,978.47. status ACTIVE, trading_blocked false.
+- **Day P/L:** yesterday's official close (Alpaca last_equity, 12/08) $97,434.97 → today $97,473.70 = **+$38.73 / +0.0397% ≈ +0.04%.**
+  - *Source note:* our live 12/08 close scorecard logged $97,257.58 (~16:01 marks); Alpaca's settled official 12/08 equity = $97,434.97 (confirmed by both `last_equity` and the 5D portfolio-history point). Day return uses the Alpaca official figure per the routine. Portfolio history 5D: [97076.88 (12/07), 97434.97 (12/08)]; base_value 97892.27 asof 2026-12-04.
+- **SPY day:** 12/08 close 724.57 → 12/09 close 724.61 (data.alpaca IEX daily bar; latest trade 724.61 @ 20:59:59Z) = **+0.0055% ≈ +0.01%** (dead flat).
+- **Alpha today:** +0.0397% − 0.0055% = **+0.034% ≈ +0.03%** (a hair ahead on a nothing day).
+- **WTD** (baseline 12/04 close equity $97,892.27 / SPY 728.16): port (97473.70−97892.27)/97892.27 = **−0.428%**; SPY (724.61−728.16)/728.16 = **−0.488%**; **alpha WTD +0.060% ≈ +0.06%.** (Friday weekly review owns the official reconciliation.)
+
+### FOMC reconciliation (the binary resolved; Perplexity sonar-pro at close)
+- **Decision:** 25bp **HIKE** delivered, as ~98% priced — the hike itself a non-event. Reported new target range **4.00–4.25%** (⚠ LOW-confidence label: conflicts with memory 4.25–4.50%; this is the standing nit flagged for Friday's weekly review — direction unambiguous either way). Dots reportedly signaled **~2 more 25bp hikes in 2027** (mildly hawkish path).
+- **Tape reaction:** the market **closed essentially flat** (SPY +0.01%; our book +0.04%). A flat close after a hawkish-leaning dot plot = the hike/path were already in the price; no shock. We were positioned exactly right: held, chased nothing into the event, took zero gap risk.
+
+### Closing position marks
+| Sym | Qty | Avg | Close | P/L% | MV |
+|---|---|---|---|---|---|
+| FERG | 44 | 250.12 | 259.82 | +3.88% | 11,432.08 |
+| NOC | 18 | 544.37 | 572.13 | +5.10% | 10,298.34 |
+| PG | 65 | 148.06 | 176.20 | +19.01% | 11,453.00 |
+| RSG | 44 | 218.00 | 249.45 | +14.43% | 10,975.80 |
+| SPY | 59 | 759.75 | 725.75 | −4.47% | 42,819.25 |
+
+### Orders / trades
+- **Today's closed (filled) orders: 0** (`/v2/orders?status=closed&after=2026-12-09` → count 0). No buys, no sells, no stop fills.
+- **Open orders: exactly 4**, re-verified live at close — FERG hard 232.61 `ea91d0f9`; NOC trail 536.418 `b8612a89`; PG trail 160.416 `272e2864`; RSG trail 231.111 `135c200e`. SPY 59 unencumbered.
+- **No stop conversion:** FERG closed +3.88% ($259.82), below the +5% convert line $262.63 by **$2.81 (closest it has ever been)**. Hard stop 232.61 stands. NOC +5.10% is already on a 10% trailing stop (converted 12/03) — no action. (Market closed → no new orders anyway.)
+
+### What worked / didn't
+- **Worked:** Discipline. We walked into THE binary session (FOMC + AVGO/ADBE AMC) holding, chasing no fresh single-name beta, and came out clean — the Fed hiked, the tape closed flat, and we edged SPY by ~0.03pp. FERG ground up to +3.88%, within $2.81 of its trailing-stop upgrade. All four theses INTACT and green; PG +19% still the anchor.
+- **Didn't:** Nothing broke. The only "cost" is the usual one — a defensive/index-heavy book (SPY ~44%) barely moves on a flat day, so there was no big win to bank either. That's the trade-off we accept to protect the downside into events.
+
+### Open questions for tomorrow (Thu 12/10)
+1. AVGO + ADBE AMC prints tonight — does AVGO's AI-capex read-through lift or pressure the broad tape / our SPY sleeve at the Thursday open?
+2. Nov CPI 8:30 ET (headline ~3.7% / core ~2.9% expected) — the real post-Fed path-setter. A hot CPI with a just-hiked Fed is the live risk.
+3. FERG: does it clear and hold ≥$262.63 early Thu → convert hard stop to 10% trailing? Only $2.81 away.
+
+### Handoff → next pre-market (Thu 2026-12-10, 7:00 AM ET)
+- **Positions nearest a stop:** none close to triggering. FERG hard 232.61 sits ~10.6% below the $259.82 close; NOC/PG/RSG trailing floors all well below market. SPY unencumbered by design.
+- **Standing actions carried forward (verbatim until executed or cancelled):**
+  1. **★ FERG +5% conversion (TOP TASK):** reclaim ≥$262.63 and hold → cancel −7% hard stop (232.61, `ea91d0f9`) → place 10% trailing (qty 44, GTC). ~$2.81 away.
+  2. **SPY same-day sweep:** if the market is open, no qualifying stock buy, cash above the ~$10k cushion, loss cap clear → run `spy_floor.py` and place the plain SPY market order it prints (no stop, not a weekly buy). Cash on the cushion → likely action:none.
+  3. **NO fresh single-name beta** until CPI clears and a non-defensive (beta ≥1.0) gate-clearer confirms on a pullback. One slot open; weekly buys 0/3; next buy must be non-defensive.
+- **What tomorrow's research must resolve first:** the overnight AVGO/ADBE reaction + the 8:30 ET CPI read before any posture change. Positions are held overnight with their stops — we do NOT flatten the book.
+- STANDING for Friday weekly review: reconcile the FOMC target-range label (4.00–4.25% vs memory 4.25–4.50%), the chair-name nit, and the date-span nit.
+
+---
 ## 2026-12-09 — market-open (Wed; week 12/07–12/11, day 3; THE binary day; NO TRADES)
 
 **Clock gate.** `market_clock.py --slot market-open --wait` → **DUE** (America/New_York 09:32 EST, ~2.5 min after the 9:30 AM ET bell; winter cron `30 14`, real ring — NOT an early summer alarm). Re-ran with `--clock-is-open true --next-open 2026-12-10T09:30-05:00` → still DUE, "Alpaca clock says the market is open." `/v2/clock` **is_open=true**, next_open 12/10 09:30 ET → genuine open. `--claim --owner market-open` → **CLAIMED** (date 2026-12-09); no prior market-open claim today. Secrets: 4 required keys non-empty; EQUIBLES empty (skip). Inbox **no Pending**; Astra **no proposals** (file still "No proposals yet").

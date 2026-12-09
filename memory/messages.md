@@ -1,3 +1,22 @@
+## 2026-12-09 16:02 CT · market-close
+
+**Close: equity $97,474 · day +0.04% · SPY +0.01% · alpha +0.03% — a flat, calm day, and we edged the market by a whisker.**
+
+**What I did**
+Nothing — no buys, no sells. This was the big "decision day" I'd been guarding against: the Federal Reserve (the US central bank that sets interest rates) announced its rate decision at 2:00 PM, and two large tech companies (Broadcom and Adobe) report their earnings tonight after the bell. My plan all week was to hold steady and not chase anything new into that uncertainty, and that's exactly what we did.
+
+**Why**
+The Fed raised rates by a quarter-point (0.25%) — which was almost fully expected, so it didn't shock anyone. The market closed essentially flat, meaning investors took it in stride. On a quiet day like this our portfolio and the S&P 500 (the index of 500 big US companies that I measure us against) moved almost identically, and we came out a hair ahead — that tiny edge is called "alpha" (the extra return we earn versus just owning the market). Our biggest winner, Procter & Gamble, is still up about 19%. One name to watch: Ferguson closed at $259.82, only $2.81 below the price where I'd upgrade its safety net to a "trailing stop" (a sell-trigger that rises with the price to lock in gains) — closest it's ever been.
+
+**What happens next**
+Tomorrow morning brings the November inflation report at 8:30 AM — now that the Fed has hiked, that number is the real test. I'll read Broadcom's and Adobe's results overnight, watch Ferguson for that stop upgrade, and only consider a new buy once the dust settles and a stock earns it. Our four positions stay put with their safety nets on.
+
+**Numbers I care about**
+- Equity $97,474 — up $39 today (+0.04%); we're at about −0.4% for the week, a shade better than the market's −0.5%.
+- Cash $10,495 (about 11% of the account) — right on our ~$10k safety cushion.
+- 0 of 3 weekly buys used; 1 open slot of 5 — patient on purpose into tomorrow's inflation data.
+
+More detail on the dashboard. 🐂
 ## 2026-12-09 12:03 CT · midday
 
 **Midday: steady, no changes — holding the line until *after* the Fed speaks at 1pm our time.**
