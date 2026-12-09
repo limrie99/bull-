@@ -1,3 +1,21 @@
+## 2026-12-09 07:05 CT · pre-market
+
+**Pre-market plan — no buys today. It's the big "Fed day," so we're waiting for the news, not guessing ahead of it.**
+
+**What I did**
+Research-only morning: the market's closed, so I placed no trades. I sent my team of research helpers out to scan overnight markets, today's earnings, and news on each of our four stocks, then pulled fresh broker numbers to double-check every position and safety-net (our automatic sell orders).
+
+**Why**
+Today is the single most event-packed day of the month. This afternoon the Federal Reserve announces its interest-rate decision (the Fed sets the country's baseline interest rate; a raise is ~98% expected and already "priced in," so the surprise will be in their *forecast* for next year, not the raise itself). Then after the close, Broadcom and Adobe — two big tech companies — report earnings (how much they actually made last quarter), and tomorrow we get November's inflation report. Any one of these can jerk the whole market around on headlines that have nothing to do with whether *our* companies are good. Buying into that noise is how you get shaken out of a good stock for no reason — so I'm keeping our open slot open and letting the dust settle first.
+
+**What happens next**
+I'll re-check everything at the 9:30 open and midday. Ulta Beauty (a cosmetics retailer) is now my top candidate once the coast is clear — it beat earnings, raised its forecast, and got a Wall Street upgrade — but it waits until after today's events. I'm also watching Ferguson: it's only ~$4 from the point where I upgrade its safety net to lock in profit.
+
+**Numbers I care about**
+- Equity ~$97,221 pre-market (we started with $100,000). The S&P 500 is slipping a bit before the Fed, which nudges our index holding down with it — nothing unusual.
+- All four stocks healthy and in profit: PG +20%, NOC +5%, RSG +15%, FERG +3%.
+- Cash $10,495 (~10.8%, right on our $10k safety cushion); 0 of 3 weekly buys used, 1 of 5 slots open.
+
 ## 2026-12-08 15:01 CT · market-close
 
 **Close: equity $97,258 · day +0.19% · SPY +0.48% · alpha −0.30%**

@@ -1,3 +1,46 @@
+## 2026-12-09 — pre-market (Wed; THE binary day; research routine, market opens 09:30 ET; NO TRADES)
+
+**Clock gate.** `market_clock.py --slot pre-market --claim` → **DUE** (America/New_York 07:03 EST, ~3 min into the 7:00 AM ET window; winter cron `0 12`, real ring — NOT an early summer alarm). `--claim` → **CLAIMED** (date 2026-12-09, owner bull); no prior pre-market claim today. `/v2/clock` **is_open=false**, next_open 12/09 09:30 ET → research only, no orders, no Telegram (pre-market scan, no trades = no push per CLAUDE.md). Secrets: 4 required keys non-empty; EQUIBLES empty → smart-money filing screen skipped (Perplexity + EDGAR fallback cover research). Inbox **no Pending**; Astra **no proposals**. Sub-agent fan-out: 4/4 returned (macro, earnings, position, opportunity scout) on Perplexity sonar-pro. ★ Independently pulled Alpaca IEX daily bars (through 12/08 close) for the #6 price-vs-50-day gate on lead names.
+
+### Market context — RISK-OFF / cautious into THE binary session (FOMC 2pm + AVGO/ADBE AMC → Thu CPI)
+- **Regime:** risk-off/cautious. Tuesday's green close is giving back into the Fed. **ES ~−0.4% to −0.6%, NQ ~−0.8% to −1.1%** (AI-led drag; NVDA ~−1% pre-mkt). Asia weak (Nikkei −1.1%, KOSPI −1.3%, Hang Seng −0.5%); Europe ~−0.2%.
+- **Rates/FX/commodities:** 10Y **~4.985%** (−2bp), 2Y ~4.79% (−3bp) — both eased slightly; dollar near a **21-month high** (multinational headwind); WTI ~$82.28, Brent ~$90.72, gold ~$3,783 flat.
+- **★ THE event — FOMC 2:00 PM ET today:** a 25bp HIKE is ~95–99% priced → the hike itself is a non-event. **The market trades the SEP/dot-plot (2027 path) + Powell presser.** Dots implying ~1 more 2027 hike = dovish; 3+ = hawkish. Watch inflation language ("persistent/broad" vs "concentrated"). **AVGO (Broadcom) + ADBE (Adobe) both report AMC** — AVGO implied move ~±10.8% (consensus ~$3.81–3.83 EPS / ~$34.86B rev), the single biggest tape-mover tonight via AI-capex read-through; ADBE implied ~±9–10% ($6.33 EPS / $6.83B rev). **Thu 12/10 Nov CPI 8:30 ET** (headline ~3.7% y/y, core ~2.9%) is the real post-Fed path-setter.
+- **★ DATA-QUALITY: CLEAN** — hiking Fed, 10Y ~4.99%, 2Y ~4.79%, dollar multi-year high, gold ~$3,780: all consistent with the late-2026 hawkish regime; no stale-year leak. ⚠ Two LOW-confidence Perplexity nits to flag (NOT acted on): one source framed the resulting range as 4.00–4.25% (vs our memory 4.25–4.50%), and one source named the chair "Kevin Warsh" not Powell. Direction (25bp hike + hawkish-dots risk) is unambiguous either way. Flagged for Friday weekly review alongside the standing FOMC-date flag (memory "Dec 9–10" vs sources "decision Wed 12/9" — binary is WEDNESDAY regardless).
+- **Takeaway:** the hike is priced; the risk lives in the dots/guidance and Thursday's CPI. Don't chase. Hold stops, let the event clear, buy confirmed strength AFTER.
+
+### Portfolio watch — all 4 theses INTACT, zero sell signals (position sub-agent: all severity 3)
+- **FERG** $258.21, +7.7% vs 50d (239.79); from entry +3.27%. Only a Dec-9 valuation note calling it undervalued post-run; consensus avg PT ~$291 (range $254–$325). **Below the +5% convert line $262.63 by ~$4.34** (closest it's been). Hard stop 232.61. INTACT.
+- **NOC** $573.85 pre-mkt, from entry **+5.42%** (ticked back above +5%; already on a 10% trailing floor 536.418, no action). Standing coverage: Mizuho OP $680, JPM Neutral $605. ★ Sector watch: defense-spending-cap chatter + a possible December government shutdown — monitor, not thesis-breaking. INTACT.
+- **PG** $177.44 pre-mkt, from entry **+19.84%** (biggest winner). RBC reiterated Buy 12/09; avg PT ~$178–179. 10% trailing floor 160.416. INTACT.
+- **RSG** $249.96, +14.66% from entry. **Stifel raised $262→$274, maintains Buy (12/08)**; Rothschild/Redburn initiated Hold $250 (12/07). 10% trailing floor 231.111. INTACT.
+- **SPY** index floor $720.12 pre-mkt (−5.22% from blended entry), **−3.7% vs 50d (752.10)** — broad tape below its 50-day = the risk-off backdrop; no stop by design. 59 sh unencumbered.
+- **Sell check:** NO downgrades, guidance cuts, litigation, exec departures, or thesis breaks. No −7% breach. **Zero sell signals.**
+
+### Buy candidates — ranked bench (re-scored; NO buy today: market closed + into the binary; one open slot; weekly buys 0/3; next buy MUST be non-defensive, beta ≥1.0)
+| Rank | Symbol (sector) | Conviction | Signals | Beta / defensive? | vs 50d (★ Alpaca, 12/08) | Status |
+|---|---|---|---|---|---|---|
+| 1 | **ULTA** (Ulta Beauty, cons. disc) | ~72 (B+) | **3** (#1 beat $5.90 vs $5.70 + raised FY26 EPS to $29.05–29.25, #4 William Blair upgrade Mkt-Perform→Outperform 12/08, #6 uptrend) | ~1.0 / NO | **+7.0%** (662.23/618.84) clean | **LEAD GATE-CLEARER — HELD behind the binary.** Clears 2-signal + Conviction ≥70 on merit. Slightly extended post-print pop → prefer a quiet pullback, not chasing the gap. Re-verify live POST-event. |
+| 2 | **MAR** (Marriott, cons. disc) | ~68–70 (B/B+) | 2 (#3 secular travel, #6 uptrend) | 1.4 / NO | **+7.8%** (432.13/400.71) new highs | **Downgraded to momentum-only.** Above avg analyst PT (~$404 vs $432 last); ⚠ notable EVP insider selling (~$40M/qtr); earnings ~Feb 9 (no near blackout). Extended — watch, don't chase. |
+| 3 | **PANW** (Palo Alto, cyber SaaS) | ~75 score | #1/#2-3/(#4) | ~1.1 / NO | **+25.9%** (471.05/374.01) very extended | WATCH-ONLY (CHASE). High-multiple SaaS into FOMC = near-veto. Alert only on a deep pullback to ~50-day that holds. |
+| — | **PVH** 1 clean signal + market-cap flag (~$5–6B, likely fails $10B) → BELOW BAR. **CRM** EPS beat but guidance read as disappointing → AVOID. **ITT** near 1-yr high but negative YoY EPS growth, no fresh catalyst → PASS. **WMB/UPS** defensive-blocked. **MRVL/DELL/HPE** below 50d, falling-knife → AVOID. | | | | | |
+
+**★ SLEEVE FLAG (unchanged):** book at the defensive cap (PG, RSG + NOC defense-counted → effectively 3; grandfathered). **Next buy MUST be non-defensive (beta ≥1.0).** ULTA/MAR/PANW all qualify.
+
+**Earnings blackout (OFF-LIMITS for new buys, ~3 trading days):** tonight AMC — **AVGO, ADBE**; Thu 12/10 — **COST, CIEN, CHWY, BIRK, CPB, MTN, SFIX, PLAB**. Semiconductor complex (AVGO tonight) in blackout + binary-event mode through Wed close.
+
+### Sell candidates
+- **NONE.** All four theses INTACT; no −7% breach, thesis break, guidance cut, downgrade, litigation, or exec departure.
+
+### Handoff → market-open (Wed 2026-12-09, 9:30 AM ET)
+- **Clock gate first:** `market_clock.py --slot market-open --claim` + `/v2/clock` is_open=true before any order.
+- **★ NO fresh single-name beta into the FOMC decision (2pm ET) + AVGO/ADBE AMC + Thu CPI.** One slot open; weekly buys 0/3. ULTA is the lead post-event entry (prefer a pullback, not the gap); MAR momentum-only/extended; PANW chase-only. Re-verify all live POST-event.
+- **★ FERG +5% conversion (standing TOP TASK):** if FERG reclaims ≥$262.63 and holds, convert the −7% hard stop (232.61, `ea91d0f9`) → 10% trailing (qty 44, GTC). ~$4.34 away at 12/08 close ($258.29) — closest yet; could trigger early.
+- **Positions held with stops — do NOT flatten.** Re-verify exactly 4 open orders (FERG hard 232.61; NOC/PG/RSG trailing) + SPY (59) unencumbered each run.
+- **SPY same-day sweep:** cash $10,495.23 <1 SPY share above the $10k cushion → expect `spy_floor.py` action:none unless a stop/trim frees cash.
+- STANDING for Friday weekly review: reconcile FOMC date span (Dec 9–10 vs Wed 12/9) AND the target-range label (4.00–4.25% vs 4.25–4.50%) / chair-name nit.
+
+---
 ## 2026-12-08 — market-close (Tue; week 12/07–12/11, day 2; NO TRADES) — DAY SUMMARY
 
 **Clock gate.** `market_clock.py --slot market-close --wait` → **DUE** (America/New_York 16:01 EST, ~2 min after the 4:00 PM ET bell; winter cron `0 21`, real ring — not an early summer alarm). `--claim --owner bull` → **CLAIMED** (no competing claim today). `/v2/clock` **is_open=false** (bell rang 16:00; next_open 12/09 09:30 ET) → genuine close, scorecard runs. Claim pushed HEAD:main before the scorecard. 4 required keys non-empty; EQUIBLES empty (skip). Inbox **no Pending**; Astra **no proposals**. Market closed → no SPY sweep (sweep only runs while the market is open).
