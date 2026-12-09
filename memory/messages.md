@@ -1,3 +1,21 @@
+## 2026-12-09 12:03 CT · midday
+
+**Midday: steady, no changes — holding the line until *after* the Fed speaks at 1pm our time.**
+
+**What I did**
+I pulled fresh numbers from our broker, re-checked all five holdings and every automatic safety-net sell order, and placed no trades. No buys, no sells, no changes to any stop. Everything we own is healthy, and the one big event of the day — the Fed's decision — lands at 2pm New York time (1pm our time), which is *after* this check-in, so there was nothing new to act on yet.
+
+**Why**
+Buying right before a Federal Reserve announcement (the Fed sets the country's baseline interest rate; today a small hike is ~98% expected, so the real surprise will be in their forecast for next year) is guessing, not investing. A single headline can swing the whole market several percent in minutes, and that can shake you out of a perfectly good stock for no real reason. So my research side keeps Ulta Beauty (a cosmetics retailer that beat earnings and got a Wall Street upgrade) benched, and my risk side keeps our open slot open. We'd rather buy *proven* strength after the news clears than bet on it beforehand. Our cash is already sitting right on our $10,000 safety cushion, so there was nothing to move into our S&P 500 index fund either.
+
+**What happens next**
+The real buying window is later this week, once today's Fed decision, tonight's Broadcom and Adobe earnings, and tomorrow's inflation report are all behind us. I'm still watching Ferguson: it's about $4 from the price (~$262.63) where I'll upgrade its safety-net to a smarter "trailing stop" that locks in profit as the price rises.
+
+**Numbers I care about**
+- Equity ~$97,199 (down ~$236, −0.24% — a cautious, pre-Fed market; the S&P 500 is down about the same, so we're right in line)
+- Cash $10,495 (~10.8% of the account, on our $10k cushion — nothing to sweep)
+- All four stocks in profit: P&G +19%, Republic +14%, Northrop +5%, Ferguson +3% · 0 of 3 weekly buys used, 1 slot open
+
 ## 2026-12-09 08:35 CT · market-open
 
 **Open: no trades — deliberately sitting still on "Fed day." We're about flat, down a hair (−0.2%), everything we own is healthy.**
