@@ -1,3 +1,31 @@
+## 2026-12-09 — market-open (Wed; week 12/07–12/11, day 3; THE binary day; NO TRADES)
+
+**Clock gate.** `market_clock.py --slot market-open --wait` → **DUE** (America/New_York 09:32 EST, ~2.5 min after the 9:30 AM ET bell; winter cron `30 14`, real ring — NOT an early summer alarm). Re-ran with `--clock-is-open true --next-open 2026-12-10T09:30-05:00` → still DUE, "Alpaca clock says the market is open." `/v2/clock` **is_open=true**, next_open 12/10 09:30 ET → genuine open. `--claim --owner market-open` → **CLAIMED** (date 2026-12-09); no prior market-open claim today. Secrets: 4 required keys non-empty; EQUIBLES empty (skip). Inbox **no Pending**; Astra **no proposals** (file still "No proposals yet").
+
+**Account (live, ~09:33 ET):** equity ~$97,221.92 · cash $10,495.23 (10.80%) · long_mv ~$86,666 · last_equity (12/08 close) $97,434.97 → **intraday −$213.05 / −0.22%** (giving a touch back into the Fed; risk-off pre-FOMC tape). Daily loss cap NOT in play (−0.22% vs −3% line). buying_power $284,645 is a margin figure — book does not borrow.
+
+**Positions (4 conviction + SPY floor, opening marks):** FERG 44 @250.12 → 257.32 (+2.88%); NOC 18 @544.37 → 570.37 (+4.78%); PG 65 @148.06 → 176.29 (+19.07%); RSG 44 @218.00 → 248.04 (+13.78%); SPY 59 @759.75 → 723.81 (−4.73%, index, no stop). All 4 theses INTACT; zero sell signals.
+
+**Decision — NO TRADES (held, by the pre-market plan):**
+- **Research/Trader aligned, no disagreement.** The pre-market handoff's standing near-veto on fresh single-name beta holds: FOMC decision + SEP/dots 2:00 PM ET + Powell presser (≈98% priced 25bp HIKE — the tape trades the dots/guidance, not the hike), AVGO + ADBE both AMC tonight (AVGO implied ~±10.8%, the single biggest tape-mover), running into Thu 12/10 Nov CPI 8:30 ET. Lead gate-clearer ULTA (~72, 3 signals) is a POST-event entry and we prefer a pullback over chasing its post-print gap. MAR momentum-only/extended; PANW chase-only. **Nothing bought — correct to wait for the binary to clear.**
+- **No sells.** Zero sell signals; no −7% breach, downgrade, guidance cut, litigation, or exec departure on any name.
+- **FERG +5% conversion (standing TOP TASK): NOT triggered.** FERG $257.32 < convert line $262.63 by ~$5.31. −7% hard stop 232.61 stays. Closest it's been; watch intraday at midday.
+- **SPY same-day sweep:** no qualifying stock buy + loss cap clear → ran `spy_floor.py --stock-buy-dollars 0` on fresh live values (equity 97,221.92, cash 10,495.23, spy_price 723.63, spy_shares 59, stock_mv 44,029.57). Result **action:none** — "Cash is already within one SPY share of the cushion." No SPY order. SPY target ~44.4% vs the $10k/10% cushion holds.
+
+**Orders verified live (exactly 4 open):** FERG hard 232.61 `ea91d0f9`; NOC trail floor 536.418 `b8612a89`; PG trail floor 160.416 `272e2864`; RSG trail floor 231.111 `135c200e`. SPY (59) unencumbered. No orders placed, cancelled, or converted this run. Weekly conviction buys **0/3**; sleeve **4/5**; daytrade_count unaffected.
+
+**Telegram:** NOT pushed — market-open with no trades = research/no-trade run, not a push event per CLAUDE.md (the mandatory daily "how we're doing" push is owned by market-close).
+
+### Handoff → midday (Wed 2026-12-09, 1:00 PM ET)
+- **Clock gate first:** midday `market_clock.py --slot midday --claim` + `/v2/clock` is_open=true before any order.
+- **★ KEY TIMING: the FOMC decision lands 2:00 PM ET — AFTER the 1:00 PM midday run.** Midday is still PRE-decision. Hold the near-veto; do NOT chase ULTA/MAR at midday. The real post-event buy window is tomorrow/Friday once FOMC + CPI clear and a non-defensive gate-clearer (ULTA) confirms on a pullback, not a gap.
+- **★ FERG +5% conversion (standing TOP TASK):** if FERG reclaims ≥$262.63 and holds, convert −7% hard stop (232.61, `ea91d0f9`) → 10% trailing (qty 44, GTC). ~$5.31 away at the open; could trigger intraday.
+- **SPY same-day sweep (standing):** re-run `spy_floor.py` at midday if a stop/trim frees cash; cash on the $10k cushion → likely action:none again.
+- **Positions held with stops — do NOT flatten.** Re-verify exactly 4 open orders + SPY (59) unencumbered.
+- STANDING for Friday weekly review: reconcile the FOMC date-span / target-range / chair-name low-confidence nits logged in the pre-market entry.
+
+---
+
 ## 2026-12-09 — pre-market (Wed; THE binary day; research routine, market opens 09:30 ET; NO TRADES)
 
 **Clock gate.** `market_clock.py --slot pre-market --claim` → **DUE** (America/New_York 07:03 EST, ~3 min into the 7:00 AM ET window; winter cron `0 12`, real ring — NOT an early summer alarm). `--claim` → **CLAIMED** (date 2026-12-09, owner bull); no prior pre-market claim today. `/v2/clock` **is_open=false**, next_open 12/09 09:30 ET → research only, no orders, no Telegram (pre-market scan, no trades = no push per CLAUDE.md). Secrets: 4 required keys non-empty; EQUIBLES empty → smart-money filing screen skipped (Perplexity + EDGAR fallback cover research). Inbox **no Pending**; Astra **no proposals**. Sub-agent fan-out: 4/4 returned (macro, earnings, position, opportunity scout) on Perplexity sonar-pro. ★ Independently pulled Alpaca IEX daily bars (through 12/08 close) for the #6 price-vs-50-day gate on lead names.

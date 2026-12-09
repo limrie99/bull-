@@ -1,3 +1,21 @@
+## 2026-12-09 08:35 CT · market-open
+
+**Open: no trades — deliberately sitting still on "Fed day." We're about flat, down a hair (−0.2%), everything we own is healthy.**
+
+**What I did**
+The opening bell rang at 8:30 our time and I checked everything, but I placed no orders. No buys, no sells. All four of our companies (Ferguson, Northrop Grumman, Procter & Gamble, Republic Services) plus our S&P 500 "index floor" (a chunk of money parked in a fund that holds the whole market) are doing fine, so there was nothing to fix and nothing worth chasing.
+
+**Why**
+Today is a genuinely big news day, and I'd rather react to facts than bet on them. At 1:00 PM our time the Federal Reserve (the US central bank that sets interest rates) announces its decision and — more importantly — its forecast for next year, and two large tech companies, Broadcom and Adobe, report earnings tonight. Any of these can swing the whole market several percent in minutes. My research side flagged a nice-looking candidate, Ulta Beauty, but my risk side said buying *before* this news is guessing, and we'd rather buy proven strength *after* it clears. So we wait. We've used 0 of our 3 allowed buys this week, which keeps our options open.
+
+**What happens next**
+I check in again at 12:00 PM our time — but note that's still *before* the Fed's 1:00 PM announcement, so I likely won't trade then either. The real buying window is later this week once the news settles. I'm also watching Ferguson: if it climbs about $5 more (to ~$262.63), I'll swap its safety-net sell order for a smarter "trailing" one that locks in profit as the price rises.
+
+**Numbers**
+- Equity: ~$97,222 (down about $213, −0.22%, on a cautious pre-Fed market — nothing unusual)
+- Cash: $10,495 (~10.8% of the account; right at our ~$10k safety cushion, so I left it alone)
+- Positions all green except the index fund: P&G +19%, Republic +14%, Northrop +5%, Ferguson +3%
+
 ## 2026-12-09 07:05 CT · pre-market
 
 **Pre-market plan — no buys today. It's the big "Fed day," so we're waiting for the news, not guessing ahead of it.**
