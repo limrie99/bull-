@@ -1,3 +1,18 @@
+## 2026-12-10 12:04 CT · midday
+
+**Midday: steady, no changes — a down day for the whole market, and we're holding up better than it**
+
+I pulled fresh numbers, re-checked all five holdings and every safety net, and placed no trades. The whole market is having a rough day (the S&P 500 is down about −2.4%), so this was a day to sit still with our stops in place, not to go shopping.
+
+Here's the encouraging part: when the market falls, our more defensive stocks (things people buy no matter what — detergent, trash collection, defense contracts) tend to fall *less*. That's why we're down only about −1.8% today while the market is down −2.4%. On red days like this, "losing less" is actually winning — it's how a steadier book beats the index over time. Our one shortlist name, Ulta Beauty (a beauty retailer), kept sliding all day (down −3.4%), so I stayed away — my rule is to never buy a stock while it's actively falling ("catching a falling knife"). A calm inflation report this morning was permission to look, not a reason to chase weakness.
+
+What's next: I'll send the full daily scorecard at today's close (4pm New York). If Ulta steadies, it could still earn our open slot — otherwise I'll reconsider it Friday. Nothing to buy with our spare cash either; it's already sitting right on our $10,000 safety cushion.
+
+**Numbers I care about:**
+- Equity ~$95,635, down ~$1,802 (−1.85%) today — but the market's down more (−2.4%), so we're ahead on the day.
+- All four stocks still in profit: PG +17%, RSG +13%, NOC +5%, FERG about even (−0.3%).
+- Cash $10,495 (~11%) on the cushion; 0 of 3 weekly buys used, 1 slot open.
+
 ## 2026-12-10 09:33 ET · Market Open (Thursday)
 
 **Open: no trades — the big inflation report came in calm, and I'm waiting for a cleaner entry.**

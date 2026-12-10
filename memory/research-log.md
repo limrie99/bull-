@@ -17403,3 +17403,39 @@ Conviction stock mv $43,901.02 (44.80%); SPY sleeve 44.49%; cash 10.71%. Largest
 - **SPY same-day sweep (standing):** re-run `spy_floor.py` if a stop/trim frees cash; cash on the $10k cushion → likely action:none.
 - **Positions held with stops — do NOT flatten.** Re-verify exactly 4 open orders + SPY (59) unencumbered.
 - STANDING for Friday weekly review: reconcile the FOMC target-range label (4.00–4.25% vs memory 4.25–4.50%) + the chair-name / date-span nits.
+
+## 2026-12-10 MIDDAY (Thu, 13:04 ET / 12:04 CT) — NO TRADES (steady)
+
+**Clock gate:** `market_clock.py --slot midday --claim` → DUE (13:03 EST, ~3 min after bell; winter cron `0 18`, real ring, not the summer `0 17` alarm). `--claim` → CLAIMED (owner bull). Claim pushed HEAD:main before any order. `/v2/clock` is_open=true → genuine midday. 4 required keys present; EQUIBLES empty (skip). Inbox no Pending; Astra no proposals ("No proposals yet").
+
+**Account (live ~13:04 ET):** equity $95,634.51 · cash $10,495.23 (10.98%) · long_mv $85,139.28 · last_equity (12/09 close) $97,436.15 → **intraday −$1,801.64 / −1.85%** (loss cap NOT in play vs −3%). ACTIVE, not blocked.
+
+**Tape:** clearly risk-off. SPY −2.43% on the day (prevClose 724.61 → last 707.01; bar high 725.58, low 706.77). Book −1.85% — defensive sleeve (PG/RSG/NOC) falling less than the index, which is why alpha improves on a down day.
+
+**Positions (live marks):** FERG 44 @ 250.12 → 249.31 (−0.32%); NOC 18 @ 544.37 → 572.24 (+5.12%); PG 65 @ 148.06 → 173.94 (+17.48%); RSG 44 @ 218.00 → 246.53 (+13.09%); SPY 59 @ 759.75 → 707.06 (−6.93%, index floor, no stop by design).
+
+### Risk checks
+- **(a) −7%+ un-stopped?** NO. Worst conviction name FERG −0.32%. SPY −6.93% is the no-stop index sleeve by design — not a sell.
+- **(b) +5% hard→trailing conversion?** Only FERG holds a hard stop; at −0.32% it is far below the +5% convert line $262.63. NOC +5.12% already trailing (converted 12/03). No conversion.
+- **(c) Daily loss cap:** intraday −1.85%, inside −3%. Not triggered.
+- **(d) Sell signals?** NONE. All 4 theses INTACT. A broad risk-off tape is not a thesis break; stops stand.
+
+### Decision — NO TRADES (held)
+- **No stock buy.** Lead gate-clearer ULTA (~72 B+, non-defensive beta ~1.1) **kept bleeding into midday**: last $635.41, **−3.39% on the day**, open 653.06 AT its high → low 632.15 → last 635.41. Opened at the high and slid all day = the opposite of the stabilize/reclaim condition. Buying discretionary beta as it makes fresh intraday lows in a risk-off tape is the knife-catch / fresh-beta-into-weakness the entry-timing advisory and the open→midday handoff explicitly counsel against ("if it keeps bleeding in a weak tape, stand down"). Stood down. Conditional discipline, not paralysis — the entry condition is simply unmet.
+- **No high-conviction breaking catalyst** to justify a midday deviation from the pre-market plan. Buy window stays later this week / post-stabilization.
+- **No sells.** Zero sell signals; stops stand (FERG hard 232.61; NOC/PG/RSG 10% trailing). SPY unencumbered by design.
+- **FERG +5% conversion (standing TOP TASK): NOT triggered.** FERG $249.31 < convert line $262.63 by ~$13 (pulled back below entry today). Hard stop 232.61 stays.
+- **SPY same-day sweep:** no qualifying stock buy + loss cap clear → ran `spy_floor.py --equity 95634.51 --cash 10495.23 --spy-price 707.005`. Result **action:none** — "Cash is already within one SPY share of the cushion." No SPY order.
+
+**Orders verified live (exactly 4 open):** FERG hard 232.61 `ea91d0f9`; NOC trail 536.418 `b8612a89`; PG trail 160.416 `272e2864`; RSG trail 231.111 `135c200e`. SPY (59) unencumbered. No orders placed, cancelled, or converted this run. Weekly conviction buys 0/3; sleeve 4/5.
+
+**Week-to-date (estimates, baseline from open-routine anchors):** book ~−2.3%, SPY ~−2.8% → alpha ~+0.5pp (we're now ahead on the week because the defensive book is falling less on today's down day). Precise weekly reconciliation belongs to Friday's review.
+
+**Telegram:** NOT pushed — quiet midday / no-trade run is explicitly a non-push event per CLAUDE.md (the mandatory daily "how we're doing" push is owned by market-close).
+
+### Handoff → market-close (Thu 2026-12-10, 4:00 PM ET)
+- Clock gate first (close is not the close while >20 min out). **Mandatory daily scorecard message + Telegram push**, trade or not.
+- ULTA: buy only on a genuine base/reclaim re-scoring ≥70 — do NOT chase a name that slid all day; most likely carry to Friday.
+- FERG +5% conversion standing: reclaim ≥$262.63 and hold → cancel hard 232.61 `ea91d0f9` → place 10% trailing qty 44 GTC. ~$13 away.
+- SPY sweep: re-run if a stop frees cash; else action:none on the cushion.
+- Do NOT flatten. Re-verify exactly 4 open orders + SPY (59) unencumbered.
