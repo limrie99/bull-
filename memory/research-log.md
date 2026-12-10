@@ -17372,3 +17372,34 @@ Conviction stock mv $43,901.02 (44.80%); SPY sleeve 44.49%; cash 10.71%. Largest
 - ★ FERG +5% conversion (standing TOP TASK): if FERG reclaims ≥$262.63 and holds, convert the −7% hard stop (232.61 `ea91d0f9`) → 10% trailing (qty 44, GTC). ~$4.09 away at midday ($258.54) — closest yet; could trigger on an FOMC-relief pop.
 - SPY same-day sweep (standing): re-run `spy_floor.py` live at close; sweep only if a stop/trim frees cash above the $10k cushion.
 - Re-verify exactly 4 open orders + SPY (59) unencumbered.
+
+---
+## 2026-12-10 — market-open (Thu; week 12/07–12/11, day 4; post-CPI; NO TRADES)
+
+**Clock gate.** `market_clock.py --slot market-open --claim` → **DUE** (America/New_York 09:32 EST, ~2.5 min after the 9:30 bell; winter cron `30 14`, real ring — NOT an early summer `30 13` alarm). `--claim --owner bull` → **CLAIMED** (date 2026-12-10); no prior market-open claim today. Claim pushed HEAD:main (c6d6e25→new) before any order. `/v2/clock` **is_open=true**, next_open 2026-12-11 09:30 ET → genuine open. Secrets: 4 required keys non-empty; EQUIBLES empty → skip. Inbox **no Pending**; Astra **no proposals** (file still "No proposals yet").
+
+**Account (live, ~09:33 ET):** equity **$96,983.62** · cash $10,495.23 (10.82%) · long_mv $86,488.39 · last_equity (12/09 official close) $97,436.15 → **intraday −$452.53 / −0.46%**. Daily loss cap NOT in play (−0.46% vs −3%). status ACTIVE, trading_blocked false. buying_power $284,148 is margin — book does not borrow.
+
+**Positions (live open marks):** FERG 44 @250.12 → 256.675 (+2.62%); NOC 18 @544.37 → 571.54 (+4.99%); PG 65 @148.06 → 175.37 (+18.45%); RSG 44 @218.00 → 248.67 (+14.07%); SPY 59 @759.75 → 721.465 (−5.04%, index, no stop). All 4 theses INTACT; zero sell signals.
+
+### ★ THE event resolved — Nov CPI (8:30 ET) IN-LINE-to-COOL
+- Headline **−0.1% m/m / 3.7% y/y** (in line); core **+0.2% m/m / 2.9% y/y** (in line — NOT the hot ≥0.3% m/m / ≥3.0% y/y hawkish trigger). Print was in-line-to-slightly-cool, no upside inflation shock. **→ The binary macro near-veto on fresh beta is LIFTED.**
+- Tape still mildly risk-off this morning (SPY ~722, −0.3%ish; overnight NQ led the downside on AI-valuation fatigue, AVGO's big beat not lifting the broad index). Benign CPI ≠ a green-light rally; growth is still digesting the just-hiked Fed + hawkish dots.
+
+### Decision — NO TRADES (held)
+- **No stock buy.** Lead gate-clearer **ULTA** (~72 B+, 3 signals #1/#4/#6, non-defensive beta ~1.1) is the only name through the gate, but it is **NOT offering a clean entry that holds.** Alpaca tape: latest $644.95, today's bar open 653.055 → low 644.25 → last 644.95 = **DOWN ~2% from the ~$658 pre-market reference, sitting at its intraday low in a risk-off tape.** ⚠ DATA NOTE: Perplexity claimed ULTA "+2.3% at ~$673" — **contradicted by the Alpaca trade feed ($644.95); trust Alpaca for price per guardrails.** Buying discretionary beta as it makes fresh intraday lows in a weak growth-led tape is exactly the knife-catch / fresh-beta-into-weakness the entry-timing advisory counsels against (enter on a confirmed base / stabilize-reclaim). **Held for a midday/later re-score; not chased lower.** This is conditional discipline, not paralysis — CPI cleared benign, but the specific entry condition ("clean entry that holds, don't chase") is unmet.
+- **No sells.** Zero sell signals; all 4 theses INTACT (no −7% breach, downgrade, guidance cut, litigation, or exec departure). Stops stand (FERG hard 232.61; NOC/PG/RSG 10% trailing). SPY unencumbered by design.
+- **FERG +5% conversion (standing TOP TASK): NOT triggered.** FERG $256.675 < convert line $262.63 by **~$5.96** (pulled back from pre-market $259.67). −7% hard stop 232.61 stays.
+- **SPY same-day sweep:** no qualifying stock buy + loss cap clear → ran `spy_floor.py --equity 96983.62 --cash 10495.23 --spy-price 721.465 --spy-shares 59 --stock-market-value 43921.95 --stock-buy-dollars 0`. Result **action:none** — "Cash is already within one SPY share of the cushion." No SPY order. spy_target ~$43,062 / ~44.4%.
+
+**Orders verified live (exactly 4 open):** FERG hard 232.61 `ea91d0f9`; NOC trail 536.418 `b8612a89`; PG trail 160.416 `272e2864`; RSG trail 231.111 `135c200e`. SPY (59) unencumbered. No orders placed, cancelled, or converted this run. Weekly conviction buys **0/3**; sleeve **4/5**; daytrade_count unaffected.
+
+**Telegram:** NOT pushed — market-open with no trades = research/no-trade run, not a push event per CLAUDE.md (the mandatory daily "how we're doing" push is owned by market-close).
+
+### Handoff → midday (Thu 2026-12-10, 1:00 PM ET)
+- **Clock gate first:** midday `market_clock.py --slot midday --claim` + `/v2/clock` is_open=true before any order.
+- **★ ULTA re-score (lead task):** CPI is behind us. Buy ULTA for the open slot ONLY if it stabilizes/reclaims (holds a base, re-scores ≥70, non-defensive, 0/3 weekly) — a clean entry, NOT a chase lower and NOT a knife-catch. If it keeps bleeding in a weak tape, stand down. Watch HPQ/ITT only if they firm with a cleaner 2nd signal; MAR/PANW chase-only/WATCH.
+- **★ FERG +5% conversion (standing TOP TASK):** reclaim ≥$262.63 and hold → cancel −7% hard stop (232.61, `ea91d0f9`) → place 10% trailing (qty 44, GTC). ~$5.96 away at the open.
+- **SPY same-day sweep (standing):** re-run `spy_floor.py` if a stop/trim frees cash; cash on the $10k cushion → likely action:none.
+- **Positions held with stops — do NOT flatten.** Re-verify exactly 4 open orders + SPY (59) unencumbered.
+- STANDING for Friday weekly review: reconcile the FOMC target-range label (4.00–4.25% vs memory 4.25–4.50%) + the chair-name / date-span nits.
