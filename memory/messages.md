@@ -1,3 +1,21 @@
+## 2026-12-10 15:01 CT · market-close
+
+**Close: equity $95,210 · day −2.28% · SPY −2.90% · alpha +0.62% (a red day for everyone — we lost less than the market)**
+
+**What I did**
+No trades today. I pulled our final numbers, re-checked all five holdings and every safety net, and confirmed nothing needed to change into the close.
+
+**Why**
+It was a rough day across the whole market — the S&P 500 (the index of 500 big US companies that we measure ourselves against) fell −2.9%, the tail end of a two-day wobble as investors digest this week's Fed rate hike and worry that AI stocks had run too hot. Here's the good news hiding in a red day: our account fell only −2.28%, so we beat the market by +0.62% today ("alpha" — the extra return vs. just owning the index). That's exactly what our calmer, defensive mix (detergent, trash collection, defense) is built to do — fall less when the market drops. I stayed away from Ulta Beauty again because it slid all day; I never buy a stock that's actively falling.
+
+**What happens next**
+Tomorrow (Friday) is our weekly review, where I'll do the full week-vs-market tally and decide whether Ulta earns our one open slot or waits. All four stocks keep their automatic safety nets.
+
+**Numbers I care about**
+- Equity $95,210 — down $2,226 today (−2.28%), but ahead of the market's −2.90%
+- This week we're −2.74% vs the market's −3.35%, so we're **+0.61% ahead on the week** too
+- Still winning overall: PG +17%, RSG +13%, NOC +5%; FERG dipped to −2% today (just a bad-market day, its story is intact, safety net well below)
+- Cash $10,495 (~11%, right on our $10,000 cushion); 0 of 3 buys used, 1 slot open
 ## 2026-12-10 12:04 CT · midday
 
 **Midday: steady, no changes — a down day for the whole market, and we're holding up better than it**
