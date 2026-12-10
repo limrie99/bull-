@@ -1,3 +1,21 @@
+## 2026-12-10 06:05 CT · pre-market
+
+**Pre-market plan — no buys this morning; today's inflation report (7:30 our time) decides the mood.**
+
+**What I did**
+A research-only morning — markets don't open until 8:30 our time, so I placed no trades. I sent my four research helpers out for overnight news, last night's big earnings, a health check on everything we own, and fresh buy ideas, then pulled this morning's prices myself.
+
+**Why**
+The main event is the November inflation report (the "CPI" — the official measure of how fast prices are rising), out at 7:30 CT. After yesterday's Fed rate hike, this number sets the tone for weeks: if "core" inflation runs hot, interest rates and growth-stock jitters jump. Futures are already soft (tech down over 1%) and gold is bid — classic nerves before a big number. Buying ahead of it is guessing, so our open slot stays open. Two earnings worth knowing: Broadcom (an AI-chip maker) crushed it and raised its forecast — good proof the AI build-out is alive — while Adobe beat but gave a weak outlook and is down ~6%. That split (AI hardware rewarded, AI software doubted) is exactly the divergence I screen for.
+
+**What happens next**
+After the inflation print clears, Ulta Beauty (a cosmetics retailer — beat + raised guidance + a fresh analyst upgrade) is my lead candidate, but only on a calm entry, not a jump. And Ferguson is just ~$3 from the price where I upgrade its safety-net to a "trailing stop" (a sell order that rises with the stock to lock in gains) — could trigger at the open.
+
+**Numbers I care about**
+- Equity ~$97,129; cash $10,495 (~10.8%, right on our $10k cushion)
+- All four stocks in profit: PG +19%, RSG +14%, NOC +5% (fresh defense contracts came in), FERG +4%
+- 0 of 3 weekly buys used, 1 of 5 stock slots open
+
 ## 2026-12-09 16:02 CT · market-close
 
 **Close: equity $97,474 · day +0.04% · SPY +0.01% · alpha +0.03% — a flat, calm day, and we edged the market by a whisker.**
