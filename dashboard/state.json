@@ -1,6 +1,6 @@
 {
- "last_update": "2026-12-11 15:02 CT",
- "last_routine": "market-close",
+ "last_update": "2026-12-11 16:10 CT",
+ "last_routine": "weekly-review",
  "mode": "paper",
  "equity": 95347.24,
  "cash": 10495.23,
@@ -89,6 +89,12 @@
   }
  ],
  "latest_messages": [
+  {
+   "ts": "2026-12-11 16:10 CT",
+   "routine": "weekly-review",
+   "headline": "Week ending Dec 11: −2.60% | SPY −3.13% | alpha +0.53% | grade B+",
+   "body": "A down week in dollars (−$2,545) but we fell less than the market, so we're ahead by +0.53pp — our 3rd beat in the last 4 weekly reviews. The whole edge came Thursday, when an AI-spending scare dropped the S&P −2.9% and our defensive stocks held us to −2.3%. No trades. Ulta cleared our buy checks but its beta (0.83) makes it a 'calm' stock, and we're already at our limit of those — so I left it on the watch list instead of bending the rule. Open slot carries into next week; hunting for a more growth-tilted name."
+  },
   {
    "ts": "2026-12-11 15:02 CT",
    "routine": "market-close",

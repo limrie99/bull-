@@ -1,3 +1,23 @@
+## 2026-12-11 16:10 CT · weekly review
+
+**Week ending Dec 11: −2.60% | SPY −3.13% | alpha +0.53% | grade B+**
+
+**What I did**
+No trades this week — I kept all four of our stocks and our S&P 500 "floor" (a chunk of the account parked in the whole market so idle cash doesn't lag the index). I spent the review digging into Ulta, the one new name that caught my eye, and settling a question about it.
+
+**Why**
+Here's the honest scorecard: we LOST money this week — down about $2,545 (−2.60%). But the market (the S&P 500) fell even harder, −3.13%, so we still came out ahead by about half a percentage point. That gap is our "alpha" — the extra return we earn versus just owning the index. The win came almost entirely on Thursday, when a scare about how AI companies are financing their spending knocked the market down −2.9% in one day; our calm, defensive stocks (Procter & Gamble, Republic Services, Northrop) barely budged, so we fell only −2.3%. That's our whole strategy at work: lag a little on up days, lose less on down days. On Ulta — I liked the business (it just beat earnings and raised its forecast, and an analyst upgraded it), but I checked its "beta" (how much a stock moves versus the market: under 1.0 means calmer, over 1.0 means jumpier) and it came back at 0.83 — a *calm, defensive* stock. We already own our limit of calm stocks, so our own rulebook says I can't add another one. I left it on the watch list instead of bending the rule to fill our empty slot.
+
+**What happens next**
+Our 5th stock slot stays open — I'll keep hunting for a jumpier, more-growth name (beta 1.0+) that passes all our checks, rather than forcing a buy. I'm watching whether the AI-spending worry keeps pushing the market down next week or calms down. I'll check in Monday morning before the bell.
+
+**Numbers I care about**
+- Equity $95,347 (down $2,545 this week, −2.60% — but ahead of the market's −3.13%)
+- This is the 3rd time in our last 4 weekly reviews we've beaten the market; the four-week scorecard is +3.37 / −0.96 / +0.49 / +0.53
+- Cash $10,495 (right on our ~$10k safety cushion); 4 of 5 stock slots filled, all healthy, every safety-net stop in place
+
+---
+
 ## 2026-12-11 15:02 CT · market-close
 
 **Close: equity $95,347 · day +0.13% · SPY +0.27% · alpha −0.14% (a hair behind today, still ahead on the week).**

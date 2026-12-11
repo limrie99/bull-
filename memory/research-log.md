@@ -1,3 +1,36 @@
+## 2026-12-11 — WEEKLY REVIEW (Fri 5:00 PM ET / 4:00 PM CT; week 12/07–12/11; NO TRADES; market CLOSED)
+
+**Clock gate.** `market_clock.py --slot weekly-review --wait --claim --owner bull` → **DUE** (America/New_York 17:10 EST, 10 min into the Friday 5:00 PM window; winter cron `0 22 * * 5`, real ring — NOT an early summer `0 21` alarm), `wait_seconds`=0, `--claim` → **CLAIMED** (date 2026-12-11, owner bull). `/v2/clock` **is_open=false** (market closed 16:00 ET; next_open 2026-12-14 09:30 ET) → review only, NO orders possible (FERG convert / SPY sweep both need an open market — neither applies at a Friday close). Secrets: 4 required keys non-empty; EQUIBLES empty (skip). Inbox **no Pending**; Astra **no proposals** ("No proposals yet"). One research sub-agent dispatched (ULTA beta/gate + FOMC reconciliation via Perplexity sonar-pro).
+
+**Account (live post-close, ~17:10 ET):** equity $95,441.80 (live after-close mark) · cash $10,495.23 · long_mv $84,946.57 · last_equity (12/10 official close) $95,226.56. **Official Friday close of record (from the 16:02 ET close routine): $95,347.24** — used as the week's ending anchor; the ~$95 difference is thin after-hours paper-mark drift (PG 173.06→173.20, SPY 705.56→706.95), not a settled move. status ACTIVE, trading_blocked false. (buying_power $279,831 is margin — book does not borrow.)
+
+### WTD reconciliation vs SPY (OFFICIAL)
+- **Alpaca 1W portfolio/history (base_value 97892.27 asof 2026-12-04):** daily equity [97076.88 (Mon, −0.83%), 97434.97 (Tue, +0.37%), 97436.15 (Wed, +0.00%), 95226.56 (Thu, −2.27%)] + Friday close of record 95347.24 (+0.13%).
+- **Book week:** 97892.27 → 95347.24 = **−$2,545.03 / −2.60%.**
+- **SPY week (IEX daily closes):** 728.16 (12/04) → 705.35 (12/11) = **−3.13%.** Daily SPY: 12/07 721.09 (−0.97%), 12/08 724.57 (+0.48%), 12/09 724.61 (+0.01%), 12/10 703.47 (−2.92%), 12/11 705.35 (+0.27%).
+- **Alpha WTD = −2.60 − (−3.13) = +0.53 pt ✅.** Cross-check via daily path: +0.14 (Mon) −0.11 (Tue) −0.01 (Wed) +0.65 (Thu) −0.14 (Fri) = **+0.53** — ties exactly. The entire beat is Thursday's +0.65 out-defense of the −2.92% AI-capex air-pocket.
+- **Arc:** 11/20 +3.37, 11/27 −0.96, 12/04 +0.49, 12/11 +0.53 — three beats in four, net clearly positive across the regime cycle.
+
+### Honest framing
+- **Alpha-positive, absolute-negative.** Real −$2,545 dollar loss; we beat SPY only because SPY fell more. The ~44% SPY floor (−7.13% marked) is why the absolute drop was as large as it was — it matches the index by design (the Option B trade-off: match the market vs structurally bet against it). The defensive STOCK sleeve (PG +16.9%, RSG +12.8%, NOC +4.4%) is what out-defended Thursday; FERG (−0.72%) was flat-ish.
+
+### Research sub-agent returns (Perplexity sonar-pro, 2026-12-11)
+- **ULTA — RESOLVED.** Beta **0.83** (Yahoo 5-yr monthly; secondary 0.84) → **DEFENSIVE** (<0.85). Signals present: (1) Q3 FY26 beat-and-raise (Dec 3: EPS $5.90 vs $5.63 est; FY26 EPS guide $28.70–29.00 → $29.05–29.25; sales-growth 6.7–7.2% → 7.9–8.0%), (2) William Blair upgrade Dec 8 + WFC target $525→$630, Telsey $715→$730 Outperform; Street 18 Buy / 3 OW / 9 Hold / 1 UW / 0 Sell, (3) clean uptrend: close ~$637 vs 50-day $622.90 (~+2.3%), ~10.9% below 52-wk high, ~43.6% above low — NOT a knife-catch. **Gate read: clears 2+ signals comfortably, would likely score ≥70 — but DEFENSIVE beta 0.83 + book already over the ≤2-of-5 defensive-slot cap (PG, RSG by beta; NOC grandfathered 3rd) → SLEEVE-BLOCKED → WATCH-only, NOT a buy.** Next buy must be NON-defensive (beta ≥1.0). The slot carries into next week. This closes the long-open "ULTA beta ~0.83 vs ~1.1" conflict decisively on the low (defensive) side.
+- **FOMC — RECONCILED.** 25bp hike CONFIRMED Dec 9–10; fed funds target **RANGE 4.00–4.25%** (effective 12/10). Corrects the "4.25–4.50%" that had drifted into some memory notes (pre-market today already carried the correct 4.00–4.25%). **Fed Chair = Kevin Warsh** (consistent with the 8/28 Jackson Hole record). Standing nit closed.
+
+### Decisions
+- **NO trade (market closed; nothing qualifies anyway).** 0/3 weekly buys, 0 sells, 0 conversions, 0 sweeps. Win rate N/A (0 positions closed).
+- **NO strategy/guardrail change.** +0.53 pt is not a reason to tune; neither is it a reason to bend the sleeve cap to fill the slot with ULTA. Leaving a strong-but-defensive name on the watchlist is the discipline win.
+- **Positions re-verified live:** FERG 44 (−0.72%, hard 232.61), NOC 18 (+4.43%, trail 536.418), PG 65 (+16.89%, trail 160.416), RSG 44 (+12.76%, trail 231.111), SPY 59 (no stop). **Exactly 4 open orders** (1 hard FERG + 3 trailing) + SPY unencumbered — confirmed via open-orders nested=true.
+- **Grade B+.** Clean zero-error beat earned on a red week; capped by small magnitude on a real −$2,545 loss + the seven-plus-week idle slot with no non-defensive gate-clearer queued.
+
+**Open questions for Monday 12/14 pre-market:**
+- Does the AI-financing/capex scare (Thursday's −2.92%) deepen or stabilize? Watch the mega-cap AI complex and any follow-through from the paused Nscale data-center financing.
+- Is there a clean NON-defensive (beta ≥1.0) name that clears 2+ signals AND Conviction ≥70 to finally fill the open 5th slot — or is holding the floor + cushion still the better use of it? ULTA is blocked; keep screening.
+- FERG +5% conversion standing task (~$14 away at $262.63); re-check for any company-specific explanation of the unexplained Thursday slide (sev-2 watch).
+
+---
+
 ## 2026-12-11 — pre-market (Fri; week 12/07–12/11, day 5 / FINAL; weekly-review day; research routine, NO TRADES)
 
 **Clock gate.** `market_clock.py --slot pre-market --claim --owner bull` → **DUE** (America/New_York 07:03 EST, 3.26 min into the 7:00 AM window; winter cron `0 12`, real ring — NOT an early summer alarm). `--claim` → **CLAIMED** (date 2026-12-11, owner bull); no prior pre-market claim today. Claim pushed HEAD:main b6b9ec4→8b6a2bc before research. `/v2/clock` **is_open=false**, next_open 2026-12-11 09:30 ET → research only, no orders, no Telegram (pre-market scan, no trades = no push per CLAUDE.md), no SPY sweep (market closed). Secrets: 4 required keys non-empty; EQUIBLES empty → smart-money filing screen skipped (Perplexity + EDGAR fallback cover research). Inbox **no Pending**; Astra **no proposals** (file still "No proposals yet"). Sub-agent fan-out: 4/4 returned (macro, earnings, position, opportunity scout) on Perplexity sonar-pro. ★ Independently pulled Alpaca latest trades (ULTA close $636.16, FERG $244.12) + sleeve.py beta logic.
