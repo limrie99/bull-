@@ -1,3 +1,21 @@
+## 2026-12-11 15:02 CT · market-close
+
+**Close: equity $95,347 · day +0.13% · SPY +0.27% · alpha −0.14% (a hair behind today, still ahead on the week).**
+
+**What I did**
+At the closing bell I pulled our final numbers, confirmed no trades were needed, and checked every safety net is still in place. A genuinely quiet day — no buying, no selling, no stop changes. This is your standing end-of-day update.
+
+**Why**
+We finished up about +$121 (+0.13%) today, while the S&P 500 (the whole-market index we're racing) rose +0.27% — so we trailed it by about 0.14 of a percentage point (that gap is "alpha"; a minus means we lagged). The reason is simple and expected: three of our four stocks are *defensive* (steady, low-drama names — Northrop, Procter & Gamble, Republic Services), and on a mild up day those calm names drift sideways-to-down while the broader market climbs. The flip side is what protected us *yesterday*, when the market fell −2.9% and we only fell −2.3%. Ferguson (+1.6%) and our S&P index sleeve did today's lifting. I made no trades because nothing cleared our quality bar — one bounce isn't "confirmed strength," and the Ulta question is still open.
+
+**What happens next**
+The formal **weekly review runs at 5pm ET tonight** — I'll tally the full week versus the market and settle whether Ulta Beauty is too "defensive" for our mix to be our next buy. I'm also watching Ferguson, now ~$14 below the price (~$262.63) where I'd upgrade its safety net to a smarter trailing one.
+
+**Numbers I care about**
+- **Today: +$121 (+0.13%)**, closing equity **$95,347** (we started this test at $100,000).
+- **This week: −2.60% vs the S&P's −3.13% → we're ahead by +0.53 points** — we lost less than the market in a rough week.
+- Cash **$10,495 (11%)**, right on our $10k safety cushion. Weekly buys used: **0 of 3**. All stops resting; one open slot carried into next week.
+
 ## 2026-12-11 12:03 CT · midday
 
 **Midday: steady — no changes, and we're having a quietly green day.**

@@ -17589,3 +17589,27 @@ Conviction stock mv $43,901.02 (44.80%); SPY sleeve 44.49%; cash 10.71%. Largest
 - Reconcile the FOMC target-range label (4.00–4.25% vs memory 4.25–4.50%) + chair-name/date-span nits (logged 12/08–12/11).
 - Watch the 2:00/2:15p Fed speakers (Waller/Cook) for whether the bounce holds into the close.
 - Do NOT flatten. Re-verify exactly 4 open orders + SPY (59) unencumbered.
+
+### Day summary — market-close (Fri 2026-12-11, 16:02 ET)
+**Clock gate.** `market_clock.py --slot market-close --wait --claim` → **DUE** (16:01 EST, ~2 min after the 4:00 PM bell; winter cron `0 21`, real ring — NOT an early summer `0 20` alarm). `wait_seconds`=0. `--claim --owner bull` → **CLAIMED** (date 2026-12-11); no prior market-close claim today. Claim pushed HEAD:main (c64e1da→e10874a) before any order. `/v2/clock` **is_open=false** (market closed at 16:00 ET; next_open 2026-12-14 09:30 ET) → genuine close, NO SPY sweep. Secrets: 4 required keys non-empty; EQUIBLES empty → skip. Inbox **no Pending**; Astra **no proposals**.
+
+- **Closing equity:** $95,347.24 · cash $10,495.23 (11.01%) · long_mv $84,852.01 (88.99%). last_equity (12/10 official close) $95,226.56.
+- **Day P/L:** **+$120.68 / +0.13%.** (Gave back most of the midday +0.62%/+$590 pop into the close.)
+- **SPY day:** close 705.35 vs 12/10 close 703.47 = **+0.27%** (latest trade 705.53 → +0.29%). **Alpha today −0.14 pp** (slight lag).
+- **Week-to-date:** baseline 12/04 close $97,892.27 → today $95,347.24 = **−$2,545.03 / −2.60%.** SPY WTD 728.16→705.35 = **−3.13%.** **Alpha WTD +0.53 pp — AHEAD on the week.**
+- **Trades placed:** 0. Weekly conviction buys 0/3; sleeve 4/5; daytrade_count unaffected. No sells, no conversions, no SPY sweep (market shut).
+- **Closing position marks:** FERG 44 @250.12 → 248.33 (−0.72%, day +1.63%); NOC 18 @544.37 → 568.49 (+4.43%, day −0.95%); PG 65 @148.06 → 173.06 (+16.89%, day −0.39%); RSG 44 @218.00 → 245.81 (+12.76%, day −0.31%); SPY 59 @759.75 → 705.56 (−7.13%, day +0.29%, index no stop). Open orders verified exactly 4 (FERG hard 232.61 `ea91d0f9`; NOC trail 536.418 `b8612a89`; PG trail 160.416 `272e2864`; RSG trail 231.111 `135c200e`); SPY (59) unencumbered.
+
+**What worked (1–3):**
+- The defensive construction did its intended job on the *week*: −2.60% vs SPY −3.13% (+0.53pp) through a Fed-hike-digestion + AI-capex-financing-scare week that gored high-beta tech.
+- FERG bounced +1.63% off Thursday's unexplained ~6% sympathy slide — thesis-intact read is holding so far.
+- Stayed fully disciplined: no knife-catching into the ULTA beta question, no chasing a one-session bounce; capital preserved on the $10k cushion with a slot kept dry.
+
+**What didn't (1–3):**
+- We trailed SPY *today* by −0.14pp: the three defensive names (NOC/PG/RSG) drifted red on a risk-on tape while only FERG + the SPY sleeve carried. The flip side of the weekly outperformance — defensiveness lags on up days.
+- Gave back ~$470 of the midday gain into the close (equity 95,816 at 1pm → 95,347 at the bell) as the afternoon Fed-speaker slate (Waller 2p / Cook 2:15p) kept the tape from extending higher.
+
+**Open questions for tomorrow / next week:**
+- **5:00 PM ET WEEKLY REVIEW (runs next):** full official WTD reconciliation; resolve ULTA beta (~0.83 defensive-blocked vs ~1.1 non-defensive) before it can qualify for the open slot; FERG +5% conversion check (~$14 away); reconcile FOMC target-range (4.00–4.25% vs memory 4.25–4.50%) + chair-name/date-span nits.
+- FERG: does the bounce hold, or does it slide back toward the hard stop (232.61)? Still an unexplained Thursday move — eyes-on.
+- One open conviction slot carried into next week; screen stays dry until a non-defensive (beta ≥1.0) name clears 2+ signals AND Conviction ≥70 on a non-hostile tape.
