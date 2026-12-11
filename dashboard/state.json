@@ -1,11 +1,11 @@
 {
-  "last_update": "2026-12-11 06:05 CT",
-  "last_routine": "pre-market",
+  "last_update": "2026-12-11 08:33 CT",
+  "last_routine": "market-open",
   "mode": "paper",
-  "equity": 95330.49,
+  "equity": 95360.52,
   "cash": 10495.23,
-  "day_pl": 103.93,
-  "day_pl_pct": 0.11,
+  "day_pl": 133.96,
+  "day_pl_pct": 0.14,
   "week_pl_pct": -2.74,
   "spy_week_pct": -3.35,
   "alpha_week_pct": 0.61,
@@ -14,40 +14,40 @@
       "symbol": "FERG",
       "qty": 44,
       "avg_cost": 250.12,
-      "current": 244.35,
-      "pl_pct": -2.31,
+      "current": 247.38,
+      "pl_pct": -1.10,
       "stop": 232.61
     },
     {
       "symbol": "NOC",
       "qty": 18,
       "avg_cost": 544.37,
-      "current": 568.51,
-      "pl_pct": 4.43,
+      "current": 572.00,
+      "pl_pct": 5.08,
       "stop": 536.418
     },
     {
       "symbol": "PG",
       "qty": 65,
       "avg_cost": 148.06,
-      "current": 174.49,
-      "pl_pct": 17.85,
+      "current": 173.92,
+      "pl_pct": 17.47,
       "stop": 160.416
     },
     {
       "symbol": "RSG",
       "qty": 44,
       "avg_cost": 218.0,
-      "current": 246.58,
-      "pl_pct": 13.11,
+      "current": 246.59,
+      "pl_pct": 13.12,
       "stop": 231.111
     },
     {
       "symbol": "SPY",
       "qty": 59,
       "avg_cost": 759.75,
-      "current": 706.09,
-      "pl_pct": -7.06,
+      "current": 703.58,
+      "pl_pct": -7.39,
       "stop": null
     }
   ],
@@ -90,15 +90,21 @@
   ],
   "latest_messages": [
     {
+      "ts": "2026-12-11 08:33 CT",
+      "routine": "market-open",
+      "headline": "Open: no trades — a calmer bell than feared, happy to sit tight",
+      "body": "Feared-lower open came in orderly; SPY ~flat, our book +0.14%. One calm hour isn't a green light, so no buys into a jittery tape. Ulta still has a beta question to settle. All 5 holdings healthy; stops intact. Weekly review tonight 5pm ET."
+    },
+    {
       "ts": "2026-12-11 06:05 CT",
       "routine": "pre-market",
-      "headline": "Pre-market plan: deep risk-off morning \u2014 planning no buys, just minding our safety nets",
+      "headline": "Pre-market plan: deep risk-off morning — planning no buys, just minding our safety nets",
       "body": "AI-financing fears are driving a global sell-off; I won't catch a falling knife. Our one candidate (Ulta) has a beta question to settle first. Northrop keeps winning contracts. Weekly review tonight at 5pm ET."
     },
     {
       "ts": "2026-12-10 15:01 CT",
       "routine": "market-close",
-      "headline": "Close: equity $95,210 \u00b7 day -2.28% \u00b7 SPY -2.90% \u00b7 alpha +0.62% (lost less than the market)",
+      "headline": "Close: equity $95,210 · day -2.28% · SPY -2.90% · alpha +0.62% (lost less than the market)",
       "body": "No trades. Market fell -2.9% on Fed-hike digestion + AI worries; our defensive mix fell only -2.28%. Stayed away from Ulta as it slid all day. Weekly review Friday."
     }
   ]

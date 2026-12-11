@@ -17525,3 +17525,32 @@ Conviction stock mv $43,901.02 (44.80%); SPY sleeve 44.49%; cash 10.71%. Largest
 - FERG +5% conversion standing: reclaim ≥$262.63 and hold → cancel hard 232.61 `ea91d0f9` → 10% trailing qty 44 GTC. ~$18 away after today's slide.
 - Reconcile the FOMC target-range label + chair-name/date-span nits (logged 12/08–12/10).
 - Do NOT flatten. Re-verify exactly 4 open orders + SPY (59) unencumbered.
+
+## 2026-12-11 — market-open (Fri; week 12/07–12/11, day 5 / FINAL; weekly-review day; NO TRADES)
+
+**Clock gate.** `market_clock.py --slot market-open --wait --claim` → **DUE** (America/New_York 09:32 EST, ~2.5 min after the 9:30 bell; winter cron `30 14`, real ring — NOT an early summer `30 13` alarm). `wait_seconds`=0. `--claim --owner bull` → **CLAIMED** (date 2026-12-11); no prior market-open claim today. Claim pushed HEAD:main (0479946→f6b41cb) before any order. `/v2/clock` **is_open=true**, next_open 2026-12-14 09:30 ET → genuine open. Secrets: 4 required keys non-empty; EQUIBLES empty → skip. Inbox **no Pending**; Astra **no proposals** (file still "No proposals yet").
+
+**Account (live, ~09:33 ET):** equity **$95,360.52** · cash $10,495.23 (11.01%) · long_mv $84,865.29 · last_equity (12/10 official close) $95,226.56 → **intraday +$133.96 / +0.14%**. Daily loss cap NOT in play (+0.14% vs −3%). status ACTIVE, trading_blocked false. buying_power $279,603 is margin — book does not borrow.
+
+**Positions (live open marks):** FERG 44 @250.12 → 247.38 (−1.10%, day +1.24%); NOC 18 @544.37 → 572.00 (+5.08%, day −0.34%); PG 65 @148.06 → 173.92 (+17.47%); RSG 44 @218.00 → 246.59 (+13.12%); SPY 59 @759.75 → 703.58 (−7.39%, index, no stop). All 4 theses INTACT; zero sell signals.
+
+### Tape — stabilizing after Thu's rout
+- SPY ~$703.58 vs 12/10 close 703.72 → roughly **FLAT on the day** (−0.02%). The deep-risk-off AI-capex-financing scare that led the overnight tape (ES/NQ ~−0.7/−0.8% pre-market) has NOT followed through into a cash-session leg down so far; the open is orderly-to-slightly-green. Our book +0.14%, nudging ahead of a flat index. Fed speakers still ahead (Waller 2:00p, Cook 2:15p) — the real test of whether the bounce holds.
+
+### Decision — NO TRADES (held, per the pre-market verdict)
+- **No stock buy.** Per the 12/11 pre-market VERDICT: deep risk-off + a dry screen + the ULTA beta conflict = no clean ≥70 non-defensive gate-clearer. ULTA (prior ~72 lead) is now **beta-questionable (~0.83 → would be BLOCKED as defensive under sleeve.py's <0.85 test, and we're already over the ≤2 defensive-slot cap)** AND facing a hostile tape; its entry is gated on resolving beta ≥1.0 AND a clean base/reclaim. No other name clears 2 signals + the beta≥1.0 gate (AVGO fails #6 clean-uptrend; PHM rate-sensitive at lows; FIVE/NAVN fail beta/size). Screen is dry. A one-session bounce is not the "confirmed strength on a non-hostile tape" the entry condition requires. **Held — open slot carried into next week; ULTA re-score (incl. beta) belongs to today's 5PM weekly review.** Conditional discipline, not paralysis.
+- **No sells.** Zero sell signals; all 4 theses INTACT (no −7% breach, downgrade, guidance cut, litigation, or exec departure). FERG's Thu −6% slide stays an unexplained sympathy move (sev-2 watch), not a thesis break — it is bouncing +1.24% today. Stops stand (FERG hard 232.61; NOC/PG/RSG 10% trailing). SPY unencumbered by design.
+- **FERG +5% conversion (standing TOP TASK): NOT triggered.** FERG $247.38 < convert line $262.63 by **~$15.25**. −7% hard stop 232.61 stays.
+- **SPY same-day sweep:** no qualifying stock buy + loss cap clear → ran `spy_floor.py --equity 95360.52 --cash 10495.23 --spy-price 703.58 --spy-shares 59 --stock-market-value 43335.48 --stock-buy-dollars 0`. Result **action:none** — "Cash is already within one SPY share of the cushion." No SPY order. spy_target ~$42,025 / ~44.1%.
+
+**Orders verified live (exactly 4 open):** FERG hard 232.61 `ea91d0f9`; NOC trail 536.418 `b8612a89`; PG trail 160.416 `272e2864`; RSG trail 231.111 `135c200e`. SPY (59) unencumbered. No orders placed, cancelled, or converted this run. Weekly conviction buys **0/3**; sleeve **4/5**; daytrade_count unaffected.
+
+**Telegram:** NOT pushed — market-open with no trades = research/no-trade run, not a push event per CLAUDE.md (the mandatory daily "how we're doing" push is owned by market-close).
+
+### Handoff → weekly review (Fri 2026-12-11, 5:00 PM ET)
+- **Clock gate first:** `market_clock.py --slot weekly-review`. Full WTD reconciliation vs SPY at the official Friday close. Open anchor: equity $95,360.52 · intraday +0.14%; Thursday close anchor equity $95,210.10 / WTD alpha +0.61 pp.
+- **★ ULTA re-score (lead task):** FIRST resolve the beta conflict (~0.83 defensive-blocked vs prior ~1.1 non-defensive). Only if confirmed non-defensive AND a clean base/reclaim ≥70 — do NOT chase. Most likely carry the open slot into next week.
+- **★ FERG +5% conversion (standing TOP TASK):** ~$15 away ($247.38 vs $262.63). Reclaim ≥$262.63 and hold → cancel −7% hard stop (232.61, `ea91d0f9`) → place 10% trailing (qty 44, GTC).
+- **SPY same-day sweep (standing):** re-run `spy_floor.py`; cash on the $10k cushion → likely action:none unless a stop frees cash.
+- **Positions held with stops — do NOT flatten.** Re-verify exactly 4 open orders + SPY (59) unencumbered.
+- STANDING for weekly review: reconcile the FOMC target-range label (4.00–4.25% vs memory 4.25–4.50%) + the chair-name / date-span nits logged 12/08–12/11 pre-market. Watch the 2:00/2:15p Fed speakers (Waller/Cook) for whether the bounce holds into the close.
