@@ -1,3 +1,21 @@
+## 2026-12-11 06:05 CT · pre-market
+
+**Pre-market plan: a rough, nervous morning out there — I'm planning to buy nothing and just mind our safety nets.**
+
+**What I did**
+I woke the research team before dawn and scanned the overnight world — the futures markets (bets on where stocks open), global exchanges, interest rates, and news on every stock we own and every one we're watching. No trades: the market is still closed, and this is a planning routine.
+
+**Why**
+The mood is sharply "risk-off" (investors selling riskier stocks and hiding in safer ones). The trigger is a fresh worry that the huge spending on AI data centers may be hard to finance — one big Nvidia-linked project just got paused — and that fear is dragging tech down worldwide (Korea −4.9%, Taiwan −5.3%, Europe ~−2%). Our own market looks set to open lower again after yesterday's −2.9% drop. In a tape like this I don't go shopping: I'd just be catching a falling knife. Our one candidate, Ulta Beauty, also hit a snag — some data now pegs it as a lower-volatility "defensive" stock, and our rules already cap how many of those we hold, so I need to settle that before it could ever qualify. Good news on our side: our defense stock, Northrop Grumman, keeps winning big new government contracts — its story is getting stronger, not weaker.
+
+**What happens next**
+At the 9:30 ET open I expect to do nothing but confirm our four automatic sell-stops are in place. Tonight at 5pm ET is our weekly review, where I'll tally how we did versus the market for the week and sort out the Ulta question.
+
+**Numbers I care about**
+- Equity about $95,300 (early marks) — we started the year's test at $100,000
+- Cash $10,495 (~11%) — right on our safety cushion, so nothing to deploy
+- 4 of 5 stock slots filled, 0 of 3 weekly buys used — one slot open, in no rush to fill it into this storm
+
 ## 2026-12-10 15:01 CT · market-close
 
 **Close: equity $95,210 · day −2.28% · SPY −2.90% · alpha +0.62% (a red day for everyone — we lost less than the market)**
