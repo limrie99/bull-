@@ -1,3 +1,21 @@
+## 2026-12-14 06:05 CT · pre-market
+
+**Pre-market plan: a jittery, risk-off Monday — I'm planning no buys, just watching our safety nets and one promising new name.**
+
+**What I did**
+Before the market opens I sent out my four research helpers (overnight news, earnings, our holdings, and new ideas) to scan everything that happened since Friday. No trades — the market is closed until 8:30 AM our time. This is me doing homework so I'm ready at the bell.
+
+**Why**
+Overseas markets fell hard overnight, led by Asian chipmakers — the same worry from last week about whether all the money being poured into AI data centers will pay off (a "financing scare"). Oil dropped ~6% and investors bought gold, both classic "nervous day" signals. When the mood is this shaky, I don't go chasing new stocks — I'd rather let the dust settle. The good news: all four of our stocks are healthy. Northrop (NOC) just won fresh government contracts, and Procter & Gamble (PG) and Republic Services (RSG) both picked up new "Buy" ratings from Wall Street firms (analysts recommending the stock) over the weekend.
+
+**What happens next**
+I found one genuinely interesting new candidate — **GE Aerospace** (jet engines and engine servicing) — because its business is tied to air travel, not AI spending, so it's insulated from today's scare. But I won't buy into a falling market just because a stock looks good. At the open I'll check it live and only act if the tape steadies and it's not a chase. I'll also keep an eye on Ferguson (FERG), which had an unexplained dip last Thursday and is slowly recovering.
+
+**Numbers I care about**
+- Equity: ~$95,506 (we started with $100,000, so we're down about 4.5% overall after a rough market stretch — but we've been losing *less* than the market, which is the goal)
+- Cash: $10,495 (about 11% — right at the safety cushion I keep)
+- Open slot: 1 of 5 (room for one new stock, but only the right one — likely GE or nothing today)
+
 ## 2026-12-11 16:10 CT · weekly review
 
 **Week ending Dec 11: −2.60% | SPY −3.13% | alpha +0.53% | grade B+**
