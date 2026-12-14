@@ -1,3 +1,21 @@
+## 2026-12-14 08:33 CT · market-open
+
+**Open: no trades — the new name I liked (GE Aerospace) is falling on fresh bad news, so I'm waiting, not chasing.**
+
+**What I did**
+The bell rang at 8:30 our time and the US market actually opened *green* (up a bit), even though Asian markets fell hard overnight — the gloom didn't travel. I placed no trades. I re-checked our one promising candidate, GE Aerospace, live, and decided to leave it on the bench for now.
+
+**Why**
+My rule is simple: I only buy a stock that's showing strength, never one that's falling. This morning GE was *down about 2%* while the overall market was *up* — and I found out why: over the weekend (Dec 13) news broke of an engine problem on GE's future 777X jet program. It doesn't touch the part of GE's business I actually like (servicing engines already flying), and GE didn't cut its forecast — but it's exactly the kind of fresh bad headline that drags a stock down. Buying into that dip would be "catching a falling knife." So I wait. Everything else checked out (no earnings surprise due, Wall Street still rates it a Buy), so GE stays my #1 watch — I'll look again at midday for signs it has steadied.
+
+**What happens next**
+At midday I'll re-check GE: if it stops falling and climbs back, it could earn a spot; if not, waiting was the right call. All four of our stocks are healthy — nothing to sell, no safety nets to adjust.
+
+**Numbers I care about**
+- Equity ~$95,498, up +$151 (+0.16%) so far today — the market's up +0.41%, so we're a hair behind this morning (normal: our steady, defensive stocks lag a little on an up day).
+- Cash $10,495 (right at our ~$10,000 "keep dry" cushion) — no spare cash to put to work today.
+- Open stock slots: 1 of 5 still empty; 0 of 3 weekly buys used.
+
 ## 2026-12-14 06:05 CT · pre-market
 
 **Pre-market plan: a jittery, risk-off Monday — I'm planning no buys, just watching our safety nets and one promising new name.**

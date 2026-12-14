@@ -17693,3 +17693,36 @@ Conviction stock mv $43,901.02 (44.80%); SPY sleeve 44.49%; cash 10.71%. Largest
 - **5:00 PM ET WEEKLY REVIEW (runs next):** full official WTD reconciliation; resolve ULTA beta (~0.83 defensive-blocked vs ~1.1 non-defensive) before it can qualify for the open slot; FERG +5% conversion check (~$14 away); reconcile FOMC target-range (4.00–4.25% vs memory 4.25–4.50%) + chair-name/date-span nits.
 - FERG: does the bounce hold, or does it slide back toward the hard stop (232.61)? Still an unexplained Thursday move — eyes-on.
 - One open conviction slot carried into next week; screen stays dry until a non-defensive (beta ≥1.0) name clears 2+ signals AND Conviction ≥70 on a non-hostile tape.
+
+## 2026-12-14 — market-open (Mon; week 12/14–12/18, day 1; NO TRADES)
+
+**Clock gate.** `market_clock.py --slot market-open --wait` → **DUE** (America/New_York 09:32 EST, 2.98 min after the 9:30 bell; winter cron `30 14 * * 1-5`, real ring — NOT an early summer `30 13` alarm), `wait_seconds`=0. `/v2/clock` **is_open=true** (next_close 2026-12-14 16:00 ET, next_open 2026-12-15 09:30) → genuine open, orders possible. `--claim --owner market-open` → **CLAIMED** (date 2026-12-14). Secrets: 4 required keys non-empty; EQUIBLES empty (skip). Inbox **no Pending**; Astra **no proposals** ("No proposals yet").
+
+**Account (live, ~09:33 ET):** equity **$95,497.75** · cash $10,495.23 (10.99%) · long_mv $85,002.52 (89.01%) · last_equity (thin after-hrs mark) $95,331.22 · **official Fri 12/11 close of record $95,347.24 → day +$150.51 / +0.16%** (loss cap NOT in play, nowhere near −3%). status ACTIVE, trading_blocked false. (buying_power $279,987.96 is margin — book does not borrow.) Positions re-verified: FERG 44, NOC 18, PG 65, RSG 44, SPY 59. **Exactly 4 open orders** confirmed live via `orders?status=open&nested=true`: FERG hard 232.61 (`ea91d0f9`), NOC trail 536.418 (`b8612a89`), PG trail 160.416 (`272e2864`), RSG trail 231.111 (`135c200e`) + SPY 59 unencumbered.
+
+### Tape read — overseas risk-off did NOT carry into the US cash open
+- **SPY +0.41% intraday** (708.22 vs Fri close 705.35) — the milder Friday/NVDA tone won over the Asian-chip-led overnight rout (KOSPI −5.4%, Taiwan −5.3%). The "melting open" veto the pre-market flagged as the main risk to a GE entry **did not materialize** — the US tape opened GREEN.
+- Book +0.16% vs SPY +0.41% → **alpha today ≈ −0.25 pp intraday** (expected: defensive stock tilt lags on a green up-day, plus FERG red). Not a concern — same tilt is why we out-defended last week.
+
+### Execution of the pre-market plan — re-validated live
+**★ GE Aerospace (lead buy candidate) — NOT BOUGHT. Verdict: WATCH, re-evaluate midday.** The pre-market plan was explicit: enter ONLY on confirmed strength at a clean non-chase price; do not force it. Live read is the opposite of confirmed strength:
+- **Price action: GE −1.97% (last $339.28 vs Fri close $346.11), sitting near session lows** (today o/h/l/c 340.20 / 340.71 / 337.51 / 339.17) on a **+0.41% green SPY tape** → ~2.4 pp of relative underperformance. Falling, not confirming.
+- **★ FRESH NEGATIVE CATALYST (new since pre-market): Dec 13 GE9X / Boeing 777X engine setback** — GE said it is changing its approach to fix a GE9X issue; coverage framed it as another 777X setback. Hits the long-dated GROWTH program (GE9X not yet in service), **not** the near-term cash-generating aftermarket (LEAP/GEnx/CFM56 servicing) that underpins the bull thesis; GE did NOT change guidance. But it is almost certainly WHY GE is red on a green tape → buying today = chasing weakness into a fresh bad headline = catching the knife (violates the clean-entry / #6 discipline).
+- **Verification cleared (sub-agent, Perplexity sonar-pro):** (1) Next earnings **Jan 21, 2027** — well clear of the 3-trading-day blackout ✅. (2) Insider: CEO Culp sold 10,200 sh @ ~$345 on Dec 9 via a **10b5-1 pre-scheduled plan** (routine, not a cluster); no cluster selling, no buying. (3) Analysts bullish, no downgrades: **Evercore initiated Outperform $390 (12/9)**, WFC Buy $380 (12/9), RBC Buy $375 (12/10). (4) Thesis intact: Q3 (Oct 20) adj EPS $2.25 vs $2.01 beat + raised FY26 EPS to $8.00–8.10; commercial-services backlog >$170B, low-double-digit services growth guided into 2027.
+- **Signals still present (#1 beat+raise, #3 aftermarket super-cycle, #4 fresh bullish initiations) → the gate's signal count holds**, but the **entry-quality / technical-timing requirement FAILS** (falling on fresh news, near lows) and the GE9X headline modestly dents thesis/sentiment → re-scored ~70–72 with a failed clean entry. **Right action: do NOT chase; keep GE #1 on the watchlist; re-check at midday — if it stabilizes and reclaims (e.g. back above ~$343–346 and holds), it becomes actionable; if it keeps sliding, waiting was correct.** Size, when/if taken, toward the 15% target (not 20% max) for the GE9X caveat.
+- **ULTA / HON / CW / Q — do not qualify today** (ULTA defensive beta 0.83 sleeve-blocked; HON beta/defensive unconfirmed; CW/Q unverified). Unchanged.
+
+### FERG +5% conversion (standing top task) — NOT TRIGGERED
+FERG last **$247.84** (−0.91% from entry), today −0.19%. **+5% convert line $262.63 is ~6.0% above** — not close. Hard stop **232.61** stands (GTC, `ea91d0f9`). No delayed catalyst for the Thu 12/10 slide surfaced; recovering slowly, still sev-2 watch, thesis INTACT.
+
+### Sells / conversions / sweeps
+- **NO sells.** All 4 theses INTACT — no −7% breach (FERG −0.91%; NOC +4.45%; PG +17.15%; RSG +12.65%; SPY −6.79% index-sleeve exempt), no thesis break, guidance cut, downgrade, litigation, or exec departure. NOC STRENGTHENING (fresh ~$245M awards incl. $141M B-2 tailpipe repair).
+- **NO conversion** (only FERG carries a hard stop; far below the convert line).
+- **SPY same-day sweep: `spy_floor.py --equity 95497.75 --cash 10495.23 --spy-price 709.25` → action:none** ("Cash is already within one SPY share of the cushion"). Cash $10,495.23 vs $10,000 cushion = ~$495 headroom < 1 SPY share ($709). Nothing to sweep. spy_target_dollars $85,497.75 / 89.53%.
+
+### Caps / sleeve status (unchanged)
+Conviction sleeve **4/5 — ONE open slot** (carried; 7+ weeks idle, no clean non-defensive gate-clearer today — GE close but failed clean-entry). Weekly conviction buys **0/3** (week 12/14–12/18, day 1). Cash **10.99%** ($10,495.23, ~$495 above the $10k cushion). Largest single name PG $11,274.58 (~11.81% of equity, well under 20% cap). Defensive count **2/4** (PG, RSG; NOC grandfathered-defensive → effectively 3) — next buy MUST be non-defensive (beta ≥1.0); GE (beta 1.36) fits if it ever confirms.
+
+### Decisions → midday (1:00 PM ET)
+- **0 trades this open.** Week 12/14–12/18: 0/3 conviction buys, 0 sells, 0 conversions, 0 sweeps. No Telegram (no-trade open is not a push event per CLAUDE.md).
+- **Midday priorities:** (1) re-check GE live — did it stabilize/reclaim (~$343+) or keep sliding? Actionable only on confirmed strength at a clean price, size ≤15% for the GE9X caveat; (2) FERG — any delayed catalyst / does it reclaim entry $250.12 / approach the $262.63 convert line; (3) re-run `spy_floor.py` — sweep only if a stop/trim frees cash; (4) hold all 4 stops, re-read trailing floors live (they ratchet up on new highs). Daily loss cap blocks all buys if the book turns down >3% intraday.

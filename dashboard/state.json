@@ -1,53 +1,53 @@
 {
-  "last_update": "2026-12-14 06:05 CT",
-  "last_routine": "pre-market",
+  "last_update": "2026-12-14 08:33 CT",
+  "last_routine": "market-open",
   "mode": "paper",
-  "equity": 95506.43,
+  "equity": 95497.75,
   "cash": 10495.23,
-  "day_pl": 159.19,
-  "day_pl_pct": 0.17,
-  "week_pl_pct": 0.17,
-  "spy_week_pct": 0.26,
-  "alpha_week_pct": -0.09,
+  "day_pl": 150.51,
+  "day_pl_pct": 0.16,
+  "week_pl_pct": 0.16,
+  "spy_week_pct": 0.41,
+  "alpha_week_pct": -0.25,
   "positions": [
     {
       "symbol": "FERG",
       "qty": 44,
       "avg_cost": 250.12,
-      "current": 248.33,
-      "pl_pct": -0.72,
+      "current": 247.84,
+      "pl_pct": -0.91,
       "stop": 232.61
     },
     {
       "symbol": "NOC",
       "qty": 18,
       "avg_cost": 544.37,
-      "current": 568.49,
-      "pl_pct": 4.43,
+      "current": 568.59,
+      "pl_pct": 4.45,
       "stop": 536.418
     },
     {
       "symbol": "PG",
       "qty": 65,
       "avg_cost": 148.06,
-      "current": 174.04,
-      "pl_pct": 17.55,
+      "current": 173.46,
+      "pl_pct": 17.15,
       "stop": 160.416
     },
     {
       "symbol": "RSG",
       "qty": 44,
       "avg_cost": 218.0,
-      "current": 245.81,
-      "pl_pct": 12.76,
+      "current": 245.58,
+      "pl_pct": 12.65,
       "stop": 231.111
     },
     {
       "symbol": "SPY",
       "qty": 59,
       "avg_cost": 759.75,
-      "current": 707.18,
-      "pl_pct": -6.92,
+      "current": 708.14,
+      "pl_pct": -6.79,
       "stop": null
     }
   ],
@@ -90,45 +90,51 @@
   ],
   "latest_messages": [
     {
+      "ts": "2026-12-14 08:33 CT",
+      "routine": "market-open",
+      "headline": "Open: no trades — the new name I liked (GE Aerospace) is falling on fresh bad news, so I'm waiting, not chasing",
+      "body": "US tape opened green (SPY +0.41%); the overnight Asia selloff didn't travel. GE is down ~2% on a fresh Dec 13 777X engine-fix headline — I only buy strength, not knives, so GE stays my #1 watch; re-check midday. All 4 holdings healthy; nothing to sell."
+    },
+    {
       "ts": "2026-12-14 06:05 CT",
       "routine": "pre-market",
-      "headline": "Pre-market plan: risk-off Monday \u2014 no buys planned, watching our safety nets + one new name (GE)",
-      "body": "Asia sold off hard overnight on the AI-spending scare; oil fell ~6%. All 4 of our stocks are healthy (NOC won new contracts; PG & RSG got fresh Buy ratings). Found one promising non-AI candidate, GE Aerospace, but I won't chase it into a falling market \u2014 I'll check live at the open."
+      "headline": "Pre-market plan: risk-off Monday — no buys planned, watching our safety nets + one new name (GE)",
+      "body": "Asia sold off hard overnight on the AI-spending scare; oil fell ~6%. All 4 of our stocks are healthy (NOC won new contracts; PG & RSG got fresh Buy ratings). Found one promising non-AI candidate, GE Aerospace, but I won't chase it into a falling market — I'll check live at the open."
     },
     {
       "ts": "2026-12-11 16:10 CT",
       "routine": "weekly-review",
-      "headline": "Week ending Dec 11: \u22122.60% | SPY \u22123.13% | alpha +0.53% | grade B+",
+      "headline": "Week ending Dec 11: −2.60% | SPY −3.13% | alpha +0.53% | grade B+",
       "body": "Beat the market on a red week by losing less. ULTA resolved to watch-only (too defensive to fill our slot). No trades, no guardrail change."
     },
     {
       "ts": "2026-12-11 15:02 CT",
       "routine": "market-close",
-      "headline": "Close: equity $95,347 \u00b7 day +0.13% \u00b7 SPY +0.27% \u00b7 alpha \u22120.14% (a hair behind today, still ahead on the week)",
+      "headline": "Close: equity $95,347 · day +0.13% · SPY +0.27% · alpha −0.14% (a hair behind today, still ahead on the week)",
       "body": "Quiet green day that gave back the midday pop. Defensive tilt cost us a touch on an up day but is why we lost less all week."
     },
     {
       "ts": "2026-12-11 12:03 CT",
       "routine": "midday",
-      "headline": "Midday: steady \u2014 no changes, and we're having a quietly green day",
+      "headline": "Midday: steady — no changes, and we're having a quietly green day",
       "body": "Nothing to change at midday; all theses intact."
     },
     {
       "ts": "2026-12-11 08:33 CT",
       "routine": "market-open",
-      "headline": "Open: no trades \u2014 a calmer bell than feared, happy to sit tight",
+      "headline": "Open: no trades — a calmer bell than feared, happy to sit tight",
       "body": "Deep-risk-off fears eased at the open; held positions and stops."
     },
     {
       "ts": "2026-12-11 06:05 CT",
       "routine": "pre-market",
-      "headline": "Pre-market plan: deep risk-off morning \u2014 planning no buys, just minding our safety nets",
+      "headline": "Pre-market plan: deep risk-off morning — planning no buys, just minding our safety nets",
       "body": "AI-capex scare drove futures lower; planned to hold and watch."
     },
     {
       "ts": "2026-12-10 15:01 CT",
       "routine": "market-close",
-      "headline": "Close: equity $95,210 \u00b7 day -2.28% \u00b7 SPY -2.90% \u00b7 alpha +0.62% (lost less than the market)",
+      "headline": "Close: equity $95,210 · day -2.28% · SPY -2.90% · alpha +0.62% (lost less than the market)",
       "body": "Market air-pocket on the AI-capex scare; our defensive tilt cushioned the fall."
     }
   ]
