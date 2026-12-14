@@ -17759,3 +17759,42 @@ Conviction sleeve **4/5 — ONE open slot** (carried; 7+ weeks idle, no clean no
 - 0/3 conviction buys this week (carried), 0 sells, 0 conversions, 0 sweeps. All stops rested and re-verified (exactly 4). Telegram NOT pushed (quiet midday, no trade / no stop event). Daily close owns the mandatory scorecard + push.
 
 **Handoff → close (4:00 PM ET):** Clock-gate first (close is not the close >20 min before the bell). Mandatory How-we're-doing scorecard + Telegram. Reconcile official day/WTD vs SPY (intraday ≈ +0.19 pp). Re-check GE (reclaim $343+? still WATCH, keep slot). FERG sev-2 (243.69, no catalyst, far from stop). Re-run spy_floor (likely none). Hold all stops; do NOT flatten. Loss cap blocks buys if book turns >−3%.
+
+## 2026-12-14 — market-close (Mon; week 12/14–12/18, day 1; NO TRADES)
+
+**Clock gate.** `market_clock.py --slot market-close --wait` → **DUE** (America/New_York 16:01 EST, 1.99 min after the 4:00 PM bell; winter cron `0 21 * * 1-5`, real ring — NOT an early summer `0 20` alarm), `wait_seconds`=0. `/v2/clock` **is_open=false** (bell rang 16:00 ET; next_open 2026-12-15 09:30 ET) → re-ran with `--clock-is-open false --next-close 2026-12-15T16:00` → **DUE** ("The bell has rung or there is no session. The scorecard can run."). `--claim --owner market-close` → **CLAIMED** (date 2026-12-14; no prior market-close claim today). Claim pushed HEAD:main before the scorecard. Secrets: 4 required keys non-empty; EQUIBLES empty (skip). Inbox **no Pending**; Astra **no proposals**.
+
+**Last-chance SPY sweep: N/A — bell already rung.** Market closed (is_open=false) by the time the close run executed, so no same-day SPY sweep is possible. Cash is also already at the cushion ($10,495.23 vs $10k floor; `spy_floor` → action:none all day). Standing action handed to Tue 12/15 market-open: re-run `spy_floor.py`; sweep only if a stop frees cash above the cushion while the market is open.
+
+### Day summary
+- **Closing equity:** $94,589.27 (cash $10,495.23 / 11.10%; long MV $84,094.04 / 88.90%).
+- **Day P/L:** −$741.95 / **−0.778%** (vs Alpaca last_equity = Fri 12/11 close $95,331.22).
+- **SPY day:** close 697.40 vs Fri 705.35 → **−1.127%** (latest trade 696.84 → −1.21%).
+- **Alpha today:** portfolio −0.78% − SPY −1.13% = **+0.35 pp** (out-defended the broad market on a red day — confirms the midday intraday read of ≈ +0.19 pp, which widened into the close).
+- **Week-to-date (day 1 of 5):** baseline Fri 12/11 close $95,331.22 → WTD −$741.95 / −0.78%; SPY WTD −1.13%; **alpha WTD +0.35 pp.**
+- **Trades placed:** 0 (0/3 conviction buys this week — carried; 0 sells, 0 conversions, 0 sweeps). Loss cap NOT triggered.
+- **Stops:** exactly 4 open, all rested & re-verified live — FERG hard 232.61; NOC trailing floor 536.418; PG trailing 160.416; RSG trailing 231.111. SPY (59 sh) unencumbered by design. No stop triggered today.
+
+**Day attribution (what moved the −$742):**
+- SPY sleeve −1.11% on ~$41.2k ≈ **−$462** (the bulk — it IS the market we're down with).
+- FERG −2.80% on ~$10.6k ≈ **−$305** (session low $241.41; now −3.46% from entry).
+- RSG −0.56% ≈ −$60; PG −0.20% ≈ −$22.
+- NOC **+1.05%** ≈ **+$107** (the lone green — defense bid; now +5.53% from entry, already on its trailing stop since 12/03, no conversion needed).
+
+**What worked:** (a) defensive tilt (NOC green, PG/RSG near-flat) softened a −1.13% SPY tape into a −0.78% book → +0.35 pp alpha. (b) Patience on GE and FERG: GE closed $338.50 (−2.20%, near session low $337.29, never reclaimed the $343+ line the open handoff required) — a knife-catch avoided for the third session running. FERG weakness still has **no disclosed catalyst** (Perplexity re-check Dec 14: no downgrade/guidance/filing/litigation; Buy consensus ~$292 PT intact) → non-fundamental sympathy pressure, not a thesis break.
+
+**What didn't / concerns:** (a) Heavy SPY weighting (43.5% of book) means most of the day's red is the index sleeve itself — on a down tape we fall with it; alpha comes only from the four conviction names. (b) FERG has now slid three sessions to the session low; hard stop 232.61 sits ~3.7% below the $241.47 close — still room, but the drift is one-directional and unexplained. (c) Open conviction slot still unfilled (4/5) — the one non-defensive candidate (GE) remains a no-clean-entry WATCH.
+
+**Open questions for tomorrow (Tue 12/15):**
+- FERG: does it stabilize or keep sliding toward the 232.61 stop? Re-hunt for a delayed catalyst at pre-market.
+- GE: any sign the GE9X/777X headline is fully digested and price reclaims ~$343+ on strength? Only then is it actionable (non-defensive, beta 1.36, size ≤15% for the GE9X caveat). Until then keep the slot.
+- Macro: **Tue 12/15 PPI (Nov) 8:30 ET** — a hot print pressures rate-sensitive/industrial names (FERG, GE) further; a cool one could stabilize them.
+
+**Handoff → next pre-market (Tue 2026-12-15):**
+- **Positions nearest a stop:** FERG (hard 232.61, ~3.7% below the $241.47 close, sliding 3 sessions, no catalyst) → sev-2 WATCH, re-investigate first. SPY sleeve −8.2% from blended cost but no-stop by design (index carve-out) — not at risk of a stop, just marks the market. All others comfortably above their trailing floors.
+- **Standing actions carried forward (verbatim until executed or cancelled):**
+  1. **SPY same-day sweep** — re-run `scripts/spy_floor.py` at the open; place the plain SPY market order it prints ONLY if cash is above the $10k cushion while the market is open (currently at cushion → likely action:none unless a stop frees cash). Not a weekly stock buy.
+  2. **GE WATCH** — keep the open conviction slot; buy ONLY on confirmed strength at a clean price (reclaim ~$343+ and hold after the GE9X headline digests), non-defensive, Conviction ≥70, 2+ signals, size ≤15%. Do not knife-catch.
+  3. **FERG sev-2 WATCH** — monitor for a delayed catalyst and whether it holds above the 232.61 hard stop.
+- **Tomorrow's research resolves first:** (1) FERG — any catalyst behind the 3-day slide, and does PPI make it worse? (2) GE — digested yet, clean entry forming? (3) PPI reaction across the industrial/rate-sensitive sleeve.
+- **Positions are held overnight with their stops — do NOT flatten.** 4 open orders to re-verify at the open (FERG hard 232.61; NOC/PG/RSG trailing) + SPY (59) unencumbered. Trailing floors ratchet up on new highs — re-read live.

@@ -1,3 +1,24 @@
+## 2026-12-14 · Close: equity $94,589 · day −0.78% · SPY −1.13% · alpha +0.35%
+
+**We finished down today — but we lost less than the market did, which is exactly what our defensive mix is built to do.** The whole U.S. market (the S&P 500) fell about 1.1%, and we were down 0.78%. The gap between those two — about a third of a percentage point in our favor — is what we call "alpha" (beating the market after you account for how the market itself moved). On a red day, winning means falling *less*, and we did.
+
+**What I did:** Nothing — no buys, no sells, no changes to our automatic safety-net sell orders (we have four resting, all confirmed in place). I re-checked the two names I've been watching and searched again for any news behind Ferguson's slide. The market actually closed before my routine ran, so there was no cash to put to work today anyway.
+
+**Why we held up better than the market:**
+- **Northrop Grumman (NOC), our defense stock, was the day's hero** — it rose about 1% while everything else fell, adding roughly $107 back to our account.
+- **Procter & Gamble and Republic Services** (household products and trash collection — boring, steady, recession-resistant) barely moved, down a fraction of a percent each. Boring is a feature on days like this.
+- **Most of our red was just the market itself.** Our biggest holding is a broad S&P 500 index fund (about 44% of the account), so when the market drops, we drop with that slice — that one piece accounted for about $462 of our $742 loss.
+
+**What I'm watching tomorrow:**
+- **Ferguson (FERG)** slipped for a third straight day to its low, now down 3.5% from where we bought it. I searched again and still found *no company news* to explain it — it looks like it's drifting with its sector, not breaking. It's still comfortably above its safety-net sell price (about 3.7% lower), but I'm watching it closely.
+- **GE Aerospace** closed near its low again and never showed the strength I need to buy it, so I kept our open slot empty — the right call three days running.
+- **Tuesday morning brings a wholesale-inflation report (PPI).** A hot number could pressure our industrial names (Ferguson, and GE if I owned it); a cool one could steady them.
+
+**Numbers I care about:**
+- Portfolio **$94,589** — down **$741.95 (−0.78%)** today; the S&P 500 fell −1.13%, so **we're ahead by about 0.35 of a point.** Since we started at $100,000, we're down about 5.4% overall.
+- **Cash $10,495** — right at our ~$10,000 "keep dry" safety cushion (about 11% of the account); the rest is invested.
+- **Buys used this week: 0 of 3. Open stock slots: 1 of 5** still waiting for the right non-defensive name to show real strength.
+
 ## 2026-12-14 · Midday — Steady, no changes (and why I passed on GE again)
 
 **Quiet midday — nothing to change, and I want to explain why.** I checked all four of our holdings and our market-index cushion, re-ran the risk rules, and looked again at GE Aerospace (the name I've been eyeing for our one open slot). No buys, no sells, no changes to our safety nets.
