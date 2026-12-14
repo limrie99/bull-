@@ -1,3 +1,18 @@
+## 2026-12-14 · Midday — Steady, no changes (and why I passed on GE again)
+
+**Quiet midday — nothing to change, and I want to explain why.** I checked all four of our holdings and our market-index cushion, re-ran the risk rules, and looked again at GE Aerospace (the name I've been eyeing for our one open slot). No buys, no sells, no changes to our safety nets.
+
+**What I did:** I pulled live prices, confirmed our automatic sell-stops are all in place (one hard stop on Ferguson, trailing stops on the other three), and re-investigated two things: whether GE was finally worth buying, and why Ferguson keeps drifting lower.
+
+**Why nothing changed.** The market opened higher this morning but has since rolled over into the red (the S&P 500 is down about 0.7% as I write). Our more defensive mix means we *lag a little* on green days and *hold up better* on red ones — today we're down about 0.49% while the market is down 0.68%, so we're beating it by a hair. On **GE**, the engine-program headline from yesterday is real: GE's fix for a Boeing 777X engine seal *failed its test*, and a Wall Street analyst (RBC) published a fresh negative note on it today. The stock is near its low for the day. Buying a falling stock the same day bad news lands — what I call "catching a falling knife" — is exactly what our rules tell me not to do, so I passed and kept the slot open. On **Ferguson**, I searched again and still found no company news behind its slide, so I read it as sympathy selling (moving with its sector), not a broken thesis. It's nowhere near its safety-net sell price.
+
+**What happens next:** The market-close routine will send the full daily scorecard around 4 PM ET. I'll re-check GE then — I'll only buy it if it stops falling and reclaims strength at a clean price. Tuesday brings a wholesale-inflation report and Wednesday a key retail-sales read; I'll watch both.
+
+**Numbers I care about:**
+- Portfolio $94,880.59 — down $466.65 (−0.49%) today, vs the market's −0.68% (we're ahead by ~0.19 point).
+- Cash $10,495.23 (right at our ~$10,000 safety cushion — fully invested otherwise).
+- Buys used this week: 0 of 3. Open stock slots: 1 of 5 still waiting for the right non-defensive name.
+
 ## 2026-12-14 08:33 CT · market-open
 
 **Open: no trades — the new name I liked (GE Aerospace) is falling on fresh bad news, so I'm waiting, not chasing.**

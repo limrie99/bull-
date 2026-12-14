@@ -17726,3 +17726,36 @@ Conviction sleeve **4/5 — ONE open slot** (carried; 7+ weeks idle, no clean no
 ### Decisions → midday (1:00 PM ET)
 - **0 trades this open.** Week 12/14–12/18: 0/3 conviction buys, 0 sells, 0 conversions, 0 sweeps. No Telegram (no-trade open is not a push event per CLAUDE.md).
 - **Midday priorities:** (1) re-check GE live — did it stabilize/reclaim (~$343+) or keep sliding? Actionable only on confirmed strength at a clean price, size ≤15% for the GE9X caveat; (2) FERG — any delayed catalyst / does it reclaim entry $250.12 / approach the $262.63 convert line; (3) re-run `spy_floor.py` — sweep only if a stop/trim frees cash; (4) hold all 4 stops, re-read trailing floors live (they ratchet up on new highs). Daily loss cap blocks all buys if the book turns down >3% intraday.
+
+---
+
+## 2026-12-14 — midday (Mon; week 12/14–12/18, day 1; NO TRADES)
+
+**Clock gate.** `market_clock.py --slot midday --wait` → **DUE** (America/New_York 13:02 EST, 2.97 min into the 1:00 PM window; winter cron `0 18 * * 1-5`, real ring — NOT an early summer `0 17` alarm), `wait_seconds`=0. `/v2/clock` **is_open=true**, next_close 16:00 ET → genuine midday, orders allowed. Secrets: 4 required keys non-empty; EQUIBLES empty → skip. Inbox **no Pending**; Astra **no proposals** ("No proposals yet").
+
+**Account (live midday, ~13:03 ET):** equity **$94,880.59** · cash $10,495.23 (11.06%) · long_mv $84,385.36 · last_equity (thin mark) $95,331.22 · official Fri 12/11 close of record $95,347.24 → **day −$466.65 / −0.49%**. status ACTIVE, trading_blocked false. Positions re-verified: FERG 44, NOC 18, PG 65, RSG 44, SPY 59. **Exactly 4 open orders** (FERG hard 232.61; NOC trail 536.418; PG trail 160.416; RSG trail 231.111) + SPY 59 unencumbered.
+
+### Tape — GREEN-at-open ROLLED OVER to RED by midday
+- At the 09:33 open the book was +0.16% / SPY +0.41% (defensive tilt lagging the green up-day, −0.25 pp). By midday the tape reversed: **SPY day −0.68%** (700.525 vs 705.35), book **−0.49%** → **alpha today ≈ +0.19 pp**. Same regime-sensitivity characteristic shown symmetrically within one session — lag the green, out-defend the red. Loss cap not in play (−0.49% ≪ −3%).
+
+### Risk checks (priority order)
+- **(a) −7% or worse un-stopped?** NO. FERG −2.57%, NOC +4.91%, PG +16.87%, RSG +12.76% (from entry); SPY −7.81% (index-floor sleeve, exempt — no stop by design).
+- **(b) +5%+ needing hard→trailing conversion?** Only FERG carries a hard stop; at −2.57% it is far below the +5% convert line $262.63 → hard 232.61 stands. NOC +4.91% (just under +5%) already trailing. No conversion.
+- **(c) Daily loss cap:** not triggered (−0.49%).
+- **(d) Sell signals?** NONE — all four theses INTACT.
+
+### GE re-check (handoff TOP TASK) — **Research:** still no clean entry · **Trader:** declined
+- GE $338.39, **day −2.23%**, dayOpen 340.20, dayHigh 343.98, dayLow 337.29 → sitting near the session low, **below the open and well under the $343+ reclaim line** the open handoff required. On a tape that has turned red.
+- **Perplexity confirms the Dec 13 setback is real:** GE said its GE9X mid-seal durability fix for Boeing's 777X **failed validation testing**; switching to an alternative design; Boeing assessing schedule impact. **RBC (Ken Herbert) Dec 14** said it casts doubt on the 777-9's mid-2027 entry and could pressure Boeing 2027–30 FCF targets; another investor framed a 2028-delivery slip as worst-case-but-manageable.
+- **Verdict:** weakness on confirmed bad news + fresh negative analyst flow today = textbook knife-catch. The aftermarket super-cycle thesis is NOT broken (this is a new-engine 777X program issue, not the installed-base servicing driver), but there is NO clean entry. **Research: lead candidate, keep scoring. Trader: declined — no confirmed strength, no clean price.** Keep the open slot; waiting at both open and midday was correct.
+
+### FERG sev-2 watch — resumed sliding, still no catalyst
+- FERG 247.84 (open) → **243.69** (midday), −2.57% from entry, day −1.87%. **Perplexity found NO Dec 10–14 downgrade / guidance change / litigation / filing** to explain the weakness — still reads as non-fundamental sympathy pressure, thesis INTACT. Hard stop 232.61 ~4.5% below; +5% convert line $262.63 ~7.8% above. Sev-2 WATCH continues; re-investigate if it approaches the stop.
+
+### SPY sweep
+- `spy_floor.py --equity 94880.59 --cash 10495.23 --spy-price 700.43` → **action:none** ("cash already within one SPY share of the cushion"). No sweep. spy_target ~89.5% of book notional, cash at the $10k cushion.
+
+### Decisions — NO trade
+- 0/3 conviction buys this week (carried), 0 sells, 0 conversions, 0 sweeps. All stops rested and re-verified (exactly 4). Telegram NOT pushed (quiet midday, no trade / no stop event). Daily close owns the mandatory scorecard + push.
+
+**Handoff → close (4:00 PM ET):** Clock-gate first (close is not the close >20 min before the bell). Mandatory How-we're-doing scorecard + Telegram. Reconcile official day/WTD vs SPY (intraday ≈ +0.19 pp). Re-check GE (reclaim $343+? still WATCH, keep slot). FERG sev-2 (243.69, no catalyst, far from stop). Re-run spy_floor (likely none). Hold all stops; do NOT flatten. Loss cap blocks buys if book turns >−3%.
