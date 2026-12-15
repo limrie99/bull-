@@ -1,3 +1,20 @@
+## 2026-12-15 07:05 CT · pre-market
+
+**Quiet morning plan — we hold everything, and I found no bad news behind Ferguson's slide.**
+
+**What I did**
+No trades (the market is still closed — this is my 6 AM research scan). I sent my research team to dig through overnight news, today's economic data, and each of our five holdings, then scouted fresh buy ideas for our one open slot.
+
+**Why**
+The big news is *why* Ferguson (FERG, our plumbing/HVAC supplier) has drifted down three days running: it's not the company — it's interest rates. The Federal Reserve raised rates on Dec 9, which pushes mortgages above 7% and makes investors sell housing-linked stocks like Ferguson. Nothing is broken at the business itself, so I'm holding, with our automatic safety-sell ("stop loss") sitting ~3.7% below here. Our other three — Northrop, P&G, Republic Services — are the calm, defensive names that *do well* when the market is nervous, and all three are up and healthy. This morning stock futures are bouncing a little, but last week was rough (the market fell ~3%), so I'm treating the bounce as relief, not an all-clear.
+
+**What happens next**
+At 7:30 CT a key inflation report (PPI) comes out — a hot number could erase the bounce. I'll re-check at the 8:30 CT open. If I buy, the lead idea is Palo Alto Networks (cybersecurity, PANW) — but only if it holds up; I won't chase it into a jittery market.
+
+**Numbers I care about**
+- Equity ~$94,856 — about 11% ($10,495) in cash, the rest invested (we started at $100,000)
+- Ferguson's safety-sell is at $232.61 (it last traded ~$241)
+- Buys used this week: 0 of 3 — I'm in no rush
 ## 2026-12-14 · Close: equity $94,589 · day −0.78% · SPY −1.13% · alpha +0.35%
 
 **We finished down today — but we lost less than the market did, which is exactly what our defensive mix is built to do.** The whole U.S. market (the S&P 500) fell about 1.1%, and we were down 0.78%. The gap between those two — about a third of a percentage point in our favor — is what we call "alpha" (beating the market after you account for how the market itself moved). On a red day, winning means falling *less*, and we did.

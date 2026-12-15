@@ -1,99 +1,35 @@
 {
-  "last_update": "2026-12-14 15:03 CT",
-  "last_routine": "market-close",
+  "last_update": "2026-12-15 07:05 CT",
+  "last_routine": "pre-market",
   "mode": "paper",
-  "equity": 94589.27,
+  "equity": 94856.03,
   "cash": 10495.23,
-  "day_pl": -741.95,
-  "day_pl_pct": -0.78,
-  "week_pl_pct": -0.78,
-  "spy_week_pct": -1.13,
-  "alpha_week_pct": 0.35,
+  "day_pl": 269.17,
+  "day_pl_pct": 0.28,
+  "week_pl_pct": -0.52,
+  "spy_week_pct": -0.78,
+  "alpha_week_pct": 0.26,
   "positions": [
-    {
-      "symbol": "FERG",
-      "qty": 44,
-      "avg_cost": 250.12,
-      "last": 241.37,
-      "pl_pct": -3.46,
-      "mv": 10620.28,
-      "stop": "−7% hard 232.61"
-    },
-    {
-      "symbol": "NOC",
-      "qty": 18,
-      "avg_cost": 544.37,
-      "last": 574.49,
-      "pl_pct": 5.53,
-      "mv": 10340.82,
-      "stop": "10% trailing 536.418"
-    },
-    {
-      "symbol": "PG",
-      "qty": 65,
-      "avg_cost": 148.06,
-      "last": 172.72,
-      "pl_pct": 16.66,
-      "mv": 11226.8,
-      "stop": "10% trailing 160.416"
-    },
-    {
-      "symbol": "RSG",
-      "qty": 44,
-      "avg_cost": 218.0,
-      "last": 244.44,
-      "pl_pct": 12.13,
-      "mv": 10755.36,
-      "stop": "10% trailing 231.111"
-    },
-    {
-      "symbol": "SPY",
-      "qty": 59,
-      "avg_cost": 759.75,
-      "last": 697.47,
-      "pl_pct": -8.2,
-      "mv": 41150.78,
-      "stop": "none (index floor)"
-    }
+    { "symbol": "FERG", "qty": 44, "avg_cost": 250.12, "current": 241.47, "pl_pct": -3.46, "stop": 232.61 },
+    { "symbol": "NOC", "qty": 18, "avg_cost": 544.37, "current": 574.01, "pl_pct": 5.45, "stop": 536.418 },
+    { "symbol": "PG", "qty": 65, "avg_cost": 148.06, "current": 173.10, "pl_pct": 16.91, "stop": 160.416 },
+    { "symbol": "RSG", "qty": 44, "avg_cost": 218.00, "current": 244.44, "pl_pct": 12.13, "stop": 231.111 },
+    { "symbol": "SPY", "qty": 59, "avg_cost": 759.75, "current": 699.88, "pl_pct": -7.88, "stop": null }
   ],
   "recent_trades": [
-    {
-      "date": "2026-11-18 09:35",
-      "side": "BUY",
-      "symbol": "FERG",
-      "qty": 44,
-      "price": 250.12
-    },
-    {
-      "date": "2026-11-06 09:40",
-      "side": "BUY",
-      "symbol": "SPY",
-      "qty": 5,
-      "price": 735.46
-    },
-    {
-      "date": "2026-10-23 09:45",
-      "side": "BUY",
-      "symbol": "NOC",
-      "qty": 18,
-      "price": 544.37
-    },
-    {
-      "date": "2026-10-08 09:50",
-      "side": "BUY",
-      "symbol": "PG",
-      "qty": 65,
-      "price": 148.06
-    },
-    {
-      "date": "2026-09-18 09:40",
-      "side": "BUY",
-      "symbol": "RSG",
-      "qty": 44,
-      "price": 218.0
-    }
+    { "date": "2026-11-18 09:35", "side": "BUY", "symbol": "FERG", "qty": 44, "price": 250.12 },
+    { "date": "2026-11-06 09:40", "side": "BUY", "symbol": "SPY", "qty": 5, "price": 735.46 },
+    { "date": "2026-10-23 09:45", "side": "BUY", "symbol": "NOC", "qty": 18, "price": 544.37 },
+    { "date": "2026-10-08 09:50", "side": "BUY", "symbol": "PG", "qty": 65, "price": 148.06 },
+    { "date": "2026-09-18 09:40", "side": "BUY", "symbol": "RSG", "qty": 44, "price": 218.0 }
   ],
   "latest_messages": [
+    {
+      "ts": "2026-12-15 07:05 CT",
+      "routine": "pre-market",
+      "headline": "Pre-market plan: hold everything — Ferguson's slide is interest rates, not bad news; eyeing PANW if the market steadies",
+      "body": "No trades (market closed — this is my 6 AM scan). My team confirmed Ferguson's 3-day drift is macro: the Fed's Dec 9 rate hike pushed mortgages above 7% and investors are selling housing-linked stocks. Nothing wrong at the business — holding, with its safety-sell ~3.7% below. Northrop/PG/Republic are our calm defensive names and all healthy. Futures bounce a bit after a rough week, but a key inflation report (PPI) at 7:30 CT could flip the open. If I buy, lead idea is Palo Alto Networks (PANW, cybersecurity) — only if it holds up; I won't chase. 0 of 3 buys used this week."
+    },
     {
       "ts": "2026-12-14 15:03 CT",
       "routine": "market-close",
@@ -135,12 +71,6 @@
       "routine": "midday",
       "headline": "Midday: steady — no changes, and we're having a quietly green day",
       "body": "Nothing to change at midday; all theses intact."
-    },
-    {
-      "ts": "2026-12-11 08:33 CT",
-      "routine": "market-open",
-      "headline": "Open: no trades — a calmer bell than feared, happy to sit tight",
-      "body": "Deep-risk-off fears eased at the open; held positions and stops."
     }
   ]
 }
