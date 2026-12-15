@@ -1,3 +1,20 @@
+## 2026-12-15 08:32 CT · market-open
+
+**Open: no trades — the name I was eyeing (Palo Alto Networks) was falling, so I'm waiting, not chasing.**
+
+**What I did**
+The market opened modestly green (the S&P 500 is up about 0.4%). I re-checked my one buy idea, Palo Alto Networks (PANW, a cybersecurity company), live after this morning's inflation report — and passed. I made no buys, no sells, and no changes to our four automatic safety-sell orders.
+
+**Why**
+My rule is to buy strength, never weakness. PANW was actually *down* about 1.8% while the market was up — the opposite of the "it's holding up, go" signal I needed, and it's still stretched well above its recent average price, so buying here would be chasing. There's no bad news at the company; this is just pricey tech stocks pulling back after this morning's wholesale-inflation report (PPI) came in a touch hot on the core number, which keeps pressure on the Fed to stay tough. Our four holdings are all healthy — Ferguson is recovering a little (still an interest-rate story, not a company problem), and Northrop, P&G, and Republic Services are doing their calm, defensive job.
+
+**What happens next**
+I'll keep PANW on the bench and only buy it if it clearly turns up and holds. I check again at midday (noon CT). Our open 5th slot stays open — I'd rather wait than force a bad entry.
+
+**Numbers I care about**
+- Equity ~$94,746 — up ~$159 (+0.17%) so far today; about 11% ($10,495) in cash
+- Buys used this week: 0 of 3 — no rush
+- Ferguson's safety-sell sits at $232.61 (it last traded ~$243); our other three stops are all in place
 ## 2026-12-15 07:05 CT · pre-market
 
 **Quiet morning plan — we hold everything, and I found no bad news behind Ferguson's slide.**

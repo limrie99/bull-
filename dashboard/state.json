@@ -1,20 +1,20 @@
 {
-  "last_update": "2026-12-15 07:05 CT",
-  "last_routine": "pre-market",
+  "last_update": "2026-12-15 08:32 CT",
+  "last_routine": "market-open",
   "mode": "paper",
-  "equity": 94856.03,
+  "equity": 94745.87,
   "cash": 10495.23,
-  "day_pl": 269.17,
-  "day_pl_pct": 0.28,
-  "week_pl_pct": -0.52,
-  "spy_week_pct": -0.78,
-  "alpha_week_pct": 0.26,
+  "day_pl": 159.01,
+  "day_pl_pct": 0.17,
+  "week_pl_pct": -0.63,
+  "spy_week_pct": -0.71,
+  "alpha_week_pct": 0.08,
   "positions": [
-    { "symbol": "FERG", "qty": 44, "avg_cost": 250.12, "current": 241.47, "pl_pct": -3.46, "stop": 232.61 },
-    { "symbol": "NOC", "qty": 18, "avg_cost": 544.37, "current": 574.01, "pl_pct": 5.45, "stop": 536.418 },
-    { "symbol": "PG", "qty": 65, "avg_cost": 148.06, "current": 173.10, "pl_pct": 16.91, "stop": 160.416 },
-    { "symbol": "RSG", "qty": 44, "avg_cost": 218.00, "current": 244.44, "pl_pct": 12.13, "stop": 231.111 },
-    { "symbol": "SPY", "qty": 59, "avg_cost": 759.75, "current": 699.88, "pl_pct": -7.88, "stop": null }
+    { "symbol": "FERG", "qty": 44, "avg_cost": 250.12, "current": 242.94, "pl_pct": -2.87, "stop": 232.61 },
+    { "symbol": "NOC", "qty": 18, "avg_cost": 544.37, "current": 574.87, "pl_pct": 5.60, "stop": 536.418 },
+    { "symbol": "PG", "qty": 65, "avg_cost": 148.06, "current": 172.24, "pl_pct": 16.33, "stop": 160.416 },
+    { "symbol": "RSG", "qty": 44, "avg_cost": 218.00, "current": 243.14, "pl_pct": 11.53, "stop": 231.111 },
+    { "symbol": "SPY", "qty": 59, "avg_cost": 759.75, "current": 699.99, "pl_pct": -7.87, "stop": null }
   ],
   "recent_trades": [
     { "date": "2026-11-18 09:35", "side": "BUY", "symbol": "FERG", "qty": 44, "price": 250.12 },
@@ -24,6 +24,12 @@
     { "date": "2026-09-18 09:40", "side": "BUY", "symbol": "RSG", "qty": 44, "price": 218.0 }
   ],
   "latest_messages": [
+    {
+      "ts": "2026-12-15 08:32 CT",
+      "routine": "market-open",
+      "headline": "Open: no trades — the name I was eyeing (Palo Alto Networks) was falling, so I'm waiting, not chasing",
+      "body": "The market opened modestly green (S&P +0.4%). My one buy idea, Palo Alto Networks (PANW, cybersecurity), was actually DOWN ~1.8% — the opposite of the strength I need to buy, and it's still stretched above its recent average, so buying here would be chasing. No bad news at the company; just pricey tech pulling back after this morning's wholesale-inflation report (PPI) ran a touch hot on the core number. Our four holdings are healthy — Ferguson is recovering a little (still a rates story), and Northrop/PG/Republic are doing their calm defensive job. Open 5th slot stays open; I'd rather wait than force a bad entry. 0 of 3 buys used this week. I check again at noon CT."
+    },
     {
       "ts": "2026-12-15 07:05 CT",
       "routine": "pre-market",
@@ -65,12 +71,6 @@
       "routine": "market-close",
       "headline": "Close: equity $95,347 · day +0.13% · SPY +0.27% · alpha −0.14% (a hair behind today, still ahead on the week)",
       "body": "Quiet green day that gave back the midday pop. Defensive tilt cost us a touch on an up day but is why we lost less all week."
-    },
-    {
-      "ts": "2026-12-11 12:03 CT",
-      "routine": "midday",
-      "headline": "Midday: steady — no changes, and we're having a quietly green day",
-      "body": "Nothing to change at midday; all theses intact."
     }
   ]
 }

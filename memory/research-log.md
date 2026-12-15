@@ -1,3 +1,40 @@
+## 2026-12-15 — market-open (Tue; week 12/14–12/18, day 2; NO TRADES)
+
+**Clock gate.** `market_clock.py --slot market-open --wait` → **DUE** (America/New_York 09:32 EST, ~2.5 min after the 9:30 bell; winter cron `30 14 * * 1-5`, real ring — NOT an early summer `30 13` alarm), `wait_seconds`=0. `/v2/clock` **is_open=true** (next_close 2026-12-15 16:00 ET) → genuine open, orders possible. `--claim --owner market-open` → **CLAIMED** (date 2026-12-15); claim pushed HEAD:main before any order. Secrets: 4 required keys non-empty; EQUIBLES empty (skip). Inbox **no Pending**; Astra **no proposals**.
+
+**Account (live open ~09:32 ET):** equity **$94,745.87** · cash $10,495.23 (11.08%) · long_mv $84,250.64 · last_equity (prior-close basis) $94,586.86 → intraday **+$159.01 / +0.17%**. SPY day **+0.42%** → book lagging the up-open by ~0.25 pp (defensive sleeve lags up-tapes — the designed-in characteristic; it is the open, not the scorecard). status ACTIVE, trading_blocked false. **Loss cap NOT in play** (+0.17% intraday). Positions re-verified live: FERG 44, NOC 18, PG 65, RSG 44, SPY 59. **Exactly 4 open orders** (FERG hard 232.61; NOC trail 536.418; PG trail 160.416; RSG trail 231.111) + SPY 59 unencumbered — matches pre-market handoff.
+
+### PPI print + open tape
+- **November PPI (8:30 ET):** headline **−0.1% m/m** (in line), **+5.7% y/y** (cooler than ~6.0% consensus); **core +0.4% m/m — HOTTER than +0.2% consensus.** Net mildly HAWKISH on core → reinforces higher-for-longer; not a dovish flip. The tape held modestly green through it (SPY +0.42%), AVGO +2.38% leading a semis relief bounce.
+- **Regime:** relief-bounce day over a risk-off week; modest green, not a trend reversal. Breadth still thin after Monday's 427 new 52-wk lows.
+
+### Buy decision — PANW FAILS the confirmed-strength test → NO BUY
+- **PANW $422.48, DOWN −1.76%** (prevClose $430.04) while SPY is **+0.42%.** The pre-market plan required PANW to show **confirmed strength at a clean non-chase price**; instead it is FALLING on an up-tape and is still ~14% above its 50-day (~$378) = a chase into weakness, exactly what the plan said to avoid. No company-specific bad news (Perplexity Dec 12–15: no downgrade, no fresh insider sale; last insider sale 900 sh Dec 1) — this is high-multiple-SaaS de-risking on the hot core PPI, thesis not broken, but it is **NOT an entry.** **Verdict: NO buy; PANW stays on the watchlist, actionable only on a confirmed reclaim that holds.**
+- **AVGO** (+2.38%) remains AI-capex-scare-capped (~65, below gate) — watchlist only, not a clean entry. **MA** (−0.51%), **V**, **META** — none showing a clean ≥70 non-defensive entry at the open. **ULTA/HON** stay sleeve-/gate-blocked.
+- **Open slot carried** (8th+ week). Weekly conviction buys **0/3.**
+
+### FERG +5% conversion (standing task) — NOT due
+- FERG $242.94, **−2.87%** from entry; +5% convert line **$262.63** (~8.1% above) — far away. Hard stop **232.61** (~4.3% below the last) stands. Sev-2 WATCH holds: recovering slightly (day +0.65%) but still under entry; macro/rate-sensitive pressure (hot core PPI is a mild headwind), thesis INTACT.
+
+### Sell candidates — NONE
+- No −7% breach (FERG −2.87%, NOC/PG/RSG green; SPY index-sleeve exempt). No thesis break, guidance cut, downgrade, litigation, or exec departure on any of the 4 — all INTACT. NOC crossed +5.60% but is **already on a 10% trailing stop** (converted 12/03) → no conversion.
+
+### SPY same-day sweep — action: none
+- `spy_floor.py` (equity 94745.87, cash 10495.23, spy 700.31, 59 sh, stock_mv 42931): **action `none`** — cash is within one SPY share of the $10k cushion. spy_target ~$41,815 / 44.1%; 59 sh held ≈ on target. Nothing to sweep.
+
+### Net: NO TRADES this open
+- 0 buys, 0 sells, 0 conversions, 0 sweeps. Stops all 4 intact; do NOT flatten. No Telegram (quiet open, no trades — per CLAUDE.md the mandatory daily push is the close routine's).
+
+**Handoff → midday (2026-12-15, 1:00 PM ET):**
+- **Clock gate first:** `market_clock.py --slot midday --wait` then `/v2/clock` is_open. Manage-what's-on slot.
+- **PANW** — re-check live: only actionable on a confirmed reclaim that holds (it was −1.76% at the open on hot core PPI). Still the lead for the open slot but NO chase.
+- **FERG sev-2 WATCH** — ~8% below the +5% convert line; watch whether it holds above/returns to entry or drifts toward hard stop 232.61. Re-check for any delayed catalyst.
+- **SPY sweep (standing)** — re-run `spy_floor.py`; sweep only if a stop/trim frees cash above the $10k cushion while open.
+- **Stops** — re-verify exactly 4 (FERG hard 232.61; NOC/PG/RSG trailing) + SPY unencumbered; trailing floors ratchet up on new highs.
+- **Daily loss cap** — blocks all buys (incl. SPY sweep) if the book turns down >3% intraday.
+
+---
+
 ## 2026-12-15 — pre-market (Tue; week 12/14–12/18, day 2; research routine, NO TRADES)
 
 **Clock gate.** `market_clock.py --slot pre-market` → **DUE** (America/New_York 07:02 EST, 2.98 min into the 7:00 AM window; winter cron `0 12 * * 1-5`, real ring — NOT an early summer `0 11` alarm), `wait_seconds`=0. Research routine → no orders, no Telegram (pre-market scan, no trades = no push per CLAUDE.md), no SPY sweep (market closed). Secrets: 4 required keys non-empty; EQUIBLES empty → filing screen skipped (Perplexity + EDGAR fallback cover research). Inbox **no Pending**; Astra **no proposals** ("No proposals yet"). Sub-agent fan-out: 4/4 returned (macro, earnings, position, opportunity scout) on Perplexity sonar-pro.
