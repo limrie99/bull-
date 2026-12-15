@@ -17902,3 +17902,37 @@ Conviction sleeve **4/5 — ONE open slot** (carried; 7+ weeks idle, no clean no
 4. **SPY same-day sweep (standing)** — re-run `spy_floor.py`; place the printed SPY market order ONLY if cash is above the $10k cushion while open. Not a weekly stock buy.
 5. **Positions held with stops — do NOT flatten.** Re-verify exactly 4 open orders + SPY (59) unencumbered. Trailing floors ratchet up on new highs.
 6. **Daily loss cap** blocks all new buys (incl. SPY) if the book turns down >3% intraday (currently −0.66%).
+
+### 2026-12-15 16:02 ET · MARKET-CLOSE (Tue, week 12/14–12/18 day 2) — NO TRADES, down day, still beat SPY
+**Clock gate.** `market_clock.py --slot market-close --wait` → **DUE** (America/New_York 16:01 EST, 1.94 min after the 4:00 PM bell; winter cron `0 21 * * 1-5`, real ring — NOT an early summer `0 20` alarm), `wait_seconds`=0. `/v2/clock` **is_open=false** (bell rang 16:00 ET; next_open 2026-12-16 09:30 ET) → re-ran with `--clock-is-open false --next-close 2026-12-16T16:00` → **DUE** ("The bell has rung or there is no session. The scorecard can run."). `--claim --owner market-close` → **CLAIMED** (date 2026-12-15; no prior market-close claim today). Claim pushed HEAD:main before the scorecard. Secrets: 4 required keys non-empty; EQUIBLES empty (skip). Inbox **no Pending**; Astra **no proposals**.
+
+**Closing account (16:02 ET):** equity **$93,426.52** · cash $10,495.23 (11.23%) · long_mv $82,931.29 (88.77%) · last_equity (prior-close basis, Mon 12/14) $94,586.86. status ACTIVE, trading_blocked false.
+
+**Positions (closing marks):** FERG 44 @250.12 last 237.19 (**−5.17%**, day −1.73%) mv $10,436.36; NOC 18 @544.37 last 558.41 (+2.58%, day −2.80%) mv $10,051.38; PG 65 @148.06 last 171.84 (+16.06%, day −0.51%) mv $11,169.60; RSG 44 @218.00 last 240.72 (+10.42%, day −1.52%) mv $10,591.68; SPY 59 @759.75 last 689.49 (−9.25%, day −1.14%, index sleeve) mv $40,679.80. Open orders re-verified = **exactly 4** (FERG hard 232.61; NOC trail 536.418; PG trail 160.416; RSG trail 231.111); SPY 59 unencumbered.
+
+**Risk checks (close):**
+- (a) −7%-or-worse un-stopped? NO. Worst conviction name FERG −5.17%, last 237.19 vs hard stop 232.61 = ~1.9% buffer. Perplexity 6-hr catalyst re-check at the close → NO company-specific news (no downgrade, guidance cut, litigation, exec departure; Buy rating intact; only prior item a 938-sh director sale filed Dec 12 — not new today). Move is macro/rate drift. Thesis INTACT → HOLD. (SPY −9.25% is index-sleeve, no-stop carve-out, exempt.)
+- (b) +5% needing hard→trailing conversion? NO. NOC slid to +2.58% (below +5%) and is already on a 10% trailing stop anyway; FERG (only hard stop) is −5.17%, far from the +5% convert line $262.63. No conversion.
+- (c) Daily loss cap? Not triggered (day −1.23%, inside the −3% line).
+- (d) Sell signals? NONE — all four theses intact.
+
+**SPY sweep:** NOT run — market is CLOSED at this close slot (is_open=false, bell rang 16:00 ET). The same-day sweep only applies while the market is still open. No action.
+
+## Day summary — 2026-12-15 (market-close)
+- **Closing equity:** $93,426.52.
+- **Day P/L:** −$1,160.34 / **−1.23%** (vs Mon 12/14 close $94,586.86).
+- **SPY day:** 688.52 vs Mon 697.40 = **−1.27%.**
+- **Alpha today:** **+0.05 pp** (ahead of the market on a down day — defensive sleeve earned its keep).
+- **Week-to-date (day 2 of 5):** equity vs Fri 12/11 close $95,347.24 → **−2.01%**; SPY vs 705.35 → **−2.39%**; **alpha WTD +0.38 pp.**
+- **Trades placed:** 0 (0 buys, 0 sells, 0 conversions, 0 sweeps). Weekly conviction buys **0/3**; open slot carried (8th+ week).
+- **What worked:** (1) Defensive tilt held up — PG only −0.51% and RSG −1.52% on a day SPY fell −1.27%, so the book lost slightly less than the index. (2) Discipline: no chase on PANW (still ~14% over its 50-day), no forced buy just to fill the slot.
+- **What didn't:** (1) FERG kept drifting (−4.19% midday → −5.17% close) on rate pressure — closed only ~1.9% above its hard stop. (2) NOC gave back its gain (+4.20% → +2.58%) on a −2.80% day despite fresh awards — defense names sold with the tape.
+- **Open questions for tomorrow:** Does FERG hold 237 or trip the 232.61 hard stop? Nov Retail Sales (Wed 8:30 ET) — a hot print = more rate pressure on rate-sensitive FERG. Does PANW give a clean confirmed-strength reclaim to finally fill the 5th slot?
+
+**Handoff → next pre-market (Wed 2026-12-16):**
+- **Clock gate first:** `market_clock.py --slot pre-market --wait` (winter cron `0 12 * * 1-5`).
+- **★ FERG (sev-2 WATCH)** — closed −5.17%, ~1.9% above hard stop 232.61. Closest-to-stop name. Re-check at the open for any catalyst; let the stop do its job if it breaks, HOLD while thesis intact.
+- **★ PANW** — lead for the open 5th slot; buy ONLY on a confirmed reclaim that holds at a clean non-chase price (non-defensive beta ≥1.0, Conviction ≥70, 2+ signals). No chase.
+- **★ Wed 12/16 Retail Sales (Nov) 8:30 ET** — macro catalyst; watch the rate reaction (hits FERG/rate-sensitive names).
+- **Positions held with stops — do NOT flatten.** Re-verify exactly 4 open orders + SPY (59) unencumbered. Trailing floors ratchet up on new highs.
+- **SPY same-day sweep (standing):** re-run `spy_floor.py` at the open/midday if cash is above the $10k cushion while the market is open. Not a weekly stock buy.

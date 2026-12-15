@@ -1,3 +1,26 @@
+## 2026-12-15 15:02 CT · market-close
+
+**Close: equity $93,427 · day −1.23% · SPY −1.27% · alpha +0.05%**
+
+**How we're doing (plain English):** We had a down day — the account slipped about $1,160 (−1.23%) — but the S&P 500 (the 500-largest-US-companies index we're trying to beat) fell a little more, down −1.27%. So even on a red day we came out *slightly ahead of the market*. That gap is called "alpha" (how much we beat or trail the market), and today it was +0.05 percentage points in our favor. For the week so far we're down −2.01% while the market is down −2.39%, so we're ahead by about +0.38 points week-to-date. Being down but losing less than the market is exactly what our defensive mix is built to do.
+
+**What I did**
+No trades today — no buys, no sells. I kept all four of our automatic safety-sell orders in place and checked every holding against closing prices. The one thing I investigated again was Ferguson (FERG), which drifted a bit lower into the close; I re-ran a news check and found nothing company-specific — it's just interest-rate pressure.
+
+**Why**
+- It was a second straight soft day for the whole market, so a small loss here was always likely — the point is we held up *better* than the index because our winners are steady, boring, defensive businesses.
+- **P&G (+16% for us) barely moved (−0.5%) and Republic Services (our waste-management company, +10%) only slipped −1.5%** — they cushioned the fall. Those are the "sleep-well" names doing their job.
+- **Ferguson closed down ~1.7% on the day (−5.2% from where we bought it).** It's our weakest holding and now sits about 2% above its automatic safety-sell at $232.61. This is a rate story (high rates + 7%+ mortgages lean on construction-supply names), not a broken company — its Buy ratings are intact.
+- I didn't force a trade just to fill our open 5th slot. Palo Alto Networks (the cybersecurity stock I've been eyeing) still hasn't given a clean, non-chasing entry, so I waited. Patience beats a bad buy.
+
+**What happens next**
+Tomorrow morning (Wed) brings a Retail Sales report at 7:30 CT — if shoppers spent more than expected, rates could stay high and lean on Ferguson again, so that's my main watch. If Ferguson drops to $232.61 its safety-sell triggers automatically and protects us. I'll also keep watching Palo Alto for a clean entry.
+
+**Numbers I care about**
+- Equity **$93,427** — down $1,160 (−1.23%) today, but ahead of the market's −1.27%.
+- **$10,495 cash** (~11% of the account) — our safety reserve, just above the $10k floor we always keep.
+- Still **0 of 3 trades used this week**, and 4 of 5 stock slots filled — plenty of dry powder if the right setup appears.
+
 ## 2026-12-15 12:03 CT · midday
 
 **Midday: steady, no changes — a quiet, slightly red day, and everything is behaving.**
