@@ -1,3 +1,20 @@
+## 2026-12-15 12:03 CT · midday
+
+**Midday: steady, no changes — a quiet, slightly red day, and everything is behaving.**
+
+**What I did**
+I checked all our holdings against live prices at midday and made no trades. No buys, no sells, no changes to our four automatic safety-sell orders. The one thing I actively investigated was Ferguson (FERG, our plumbing-and-heating-supplies company), which has been drifting lower — I ran a fresh news check and found no bad news behind it.
+
+**Why**
+The market gave back its morning gains and is now down about half a percent, and we're down a touch with it (−0.66% on the day). That's normal — nothing here needs action. Ferguson's slide is an interest-rate story, not a company problem: with the Fed keeping rates high and mortgages above 7%, construction-linked names get leaned on, but Ferguson's business is intact and Bank of America just *raised* its price target with a Buy rating. Our two big winners, P&G (+16%) and Republic Services (+10%), are holding their gains, and every position is protected by an automatic sell order underneath it. I don't force a trade on a quiet day — patience is a position too.
+
+**What happens next**
+I'll do the full end-of-day scorecard at 3:00 PM CT and send it to your phone — that one always comes, win or lose. I'm watching whether Ferguson holds above its safety-sell at $232.61 (it last traded ~$240) and whether Palo Alto Networks finally gives me a clean entry for our open 5th slot.
+
+**Numbers I care about**
+- Equity ~$93,960 — down ~$627 (−0.66%) on the day, roughly in line with the S&P 500
+- Ferguson's safety-sell: $232.61 (it last traded ~$240, so ~3% of cushion left)
+- Cash ~$10,495 (~11%) — right at our target reserve; buys used this week: 0 of 3
 ## 2026-12-15 08:32 CT · market-open
 
 **Open: no trades — the name I was eyeing (Palo Alto Networks) was falling, so I'm waiting, not chasing.**

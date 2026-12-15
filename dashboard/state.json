@@ -1,20 +1,20 @@
 {
-  "last_update": "2026-12-15 08:32 CT",
-  "last_routine": "market-open",
+  "last_update": "2026-12-15 12:03 CT",
+  "last_routine": "midday",
   "mode": "paper",
-  "equity": 94745.87,
+  "equity": 93959.98,
   "cash": 10495.23,
-  "day_pl": 159.01,
-  "day_pl_pct": 0.17,
-  "week_pl_pct": -0.63,
-  "spy_week_pct": -0.71,
-  "alpha_week_pct": 0.08,
+  "day_pl": -626.88,
+  "day_pl_pct": -0.66,
+  "week_pl_pct": -1.46,
+  "spy_week_pct": -1.61,
+  "alpha_week_pct": 0.15,
   "positions": [
-    { "symbol": "FERG", "qty": 44, "avg_cost": 250.12, "current": 242.94, "pl_pct": -2.87, "stop": 232.61 },
-    { "symbol": "NOC", "qty": 18, "avg_cost": 544.37, "current": 574.87, "pl_pct": 5.60, "stop": 536.418 },
-    { "symbol": "PG", "qty": 65, "avg_cost": 148.06, "current": 172.24, "pl_pct": 16.33, "stop": 160.416 },
-    { "symbol": "RSG", "qty": 44, "avg_cost": 218.00, "current": 243.14, "pl_pct": 11.53, "stop": 231.111 },
-    { "symbol": "SPY", "qty": 59, "avg_cost": 759.75, "current": 699.99, "pl_pct": -7.87, "stop": null }
+    { "symbol": "FERG", "qty": 44, "avg_cost": 250.12, "current": 239.64, "pl_pct": -4.19, "stop": 232.61 },
+    { "symbol": "NOC", "qty": 18, "avg_cost": 544.37, "current": 567.21, "pl_pct": 4.20, "stop": 536.418 },
+    { "symbol": "PG", "qty": 65, "avg_cost": 148.06, "current": 172.12, "pl_pct": 16.25, "stop": 160.416 },
+    { "symbol": "RSG", "qty": 44, "avg_cost": 218.00, "current": 240.63, "pl_pct": 10.38, "stop": 231.111 },
+    { "symbol": "SPY", "qty": 59, "avg_cost": 759.75, "current": 693.97, "pl_pct": -8.66, "stop": null }
   ],
   "recent_trades": [
     { "date": "2026-11-18 09:35", "side": "BUY", "symbol": "FERG", "qty": 44, "price": 250.12 },
@@ -24,6 +24,12 @@
     { "date": "2026-09-18 09:40", "side": "BUY", "symbol": "RSG", "qty": 44, "price": 218.0 }
   ],
   "latest_messages": [
+    {
+      "ts": "2026-12-15 12:03 CT",
+      "routine": "midday",
+      "headline": "Midday: steady, no changes — a quiet, slightly red day, and everything is behaving",
+      "body": "I checked all holdings live at midday and made no trades — no buys, no sells, no stop changes. The market gave back its morning gains (now ~−0.5%) and we're down with it (−0.66%), which is normal and needs no action. I investigated Ferguson's continued drift and found no bad news: it's an interest-rate story (Fed high, mortgages >7%), the business is intact, and BofA just RAISED its price target with a Buy. P&G (+16%) and Republic (+10%) are holding their gains, and every position has an automatic safety-sell beneath it. No SPY sweep — cash (~$10,495) is right at our $10k reserve. Full end-of-day scorecard comes to your phone at 3:00 PM CT, win or lose. Buys used this week: 0 of 3."
+    },
     {
       "ts": "2026-12-15 08:32 CT",
       "routine": "market-open",
@@ -65,12 +71,6 @@
       "routine": "weekly-review",
       "headline": "Week ending Dec 11: −2.60% | SPY −3.13% | alpha +0.53% | grade B+",
       "body": "Beat the market on a red week by losing less. ULTA resolved to watch-only (too defensive to fill our slot). No trades, no guardrail change."
-    },
-    {
-      "ts": "2026-12-11 15:02 CT",
-      "routine": "market-close",
-      "headline": "Close: equity $95,347 · day +0.13% · SPY +0.27% · alpha −0.14% (a hair behind today, still ahead on the week)",
-      "body": "Quiet green day that gave back the midday pop. Defensive tilt cost us a touch on an up day but is why we lost less all week."
     }
   ]
 }

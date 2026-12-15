@@ -17877,3 +17877,28 @@ Conviction sleeve **4/5 — ONE open slot** (carried; 7+ weeks idle, no clean no
   3. **FERG sev-2 WATCH** — monitor for a delayed catalyst and whether it holds above the 232.61 hard stop.
 - **Tomorrow's research resolves first:** (1) FERG — any catalyst behind the 3-day slide, and does PPI make it worse? (2) GE — digested yet, clean entry forming? (3) PPI reaction across the industrial/rate-sensitive sleeve.
 - **Positions are held overnight with their stops — do NOT flatten.** 4 open orders to re-verify at the open (FERG hard 232.61; NOC/PG/RSG trailing) + SPY (59) unencumbered. Trailing floors ratchet up on new highs — re-read live.
+
+### 2026-12-15 13:03 ET · MIDDAY (Tue, week 12/14–12/18 day 2) — steady, NO TRADES
+**Clock gate:** `market_clock.py --slot midday --wait` → DUE (13:03 EST, 3 min into the 1:00 PM slot; winter cron `0 18`, real ring, not an early summer `0 17` alarm), wait_seconds=0. `/v2/clock` is_open=true. `--claim --owner midday` → CLAIMED (2026-12-15), pushed before any action. 4 required keys present; EQUIBLES empty (skip). Inbox no Pending; Astra no proposals.
+
+**Live account (13:03 ET):** equity $93,959.98 · cash $10,495.23 (11.17%) · long_mv $83,464.75 · intraday −$626.88 / −0.66% vs prior-close basis $94,586.86. Loss cap NOT in play. SPY last 693.97 (~−0.49% vs Mon 697.40 close) — broad market gave back the green open.
+
+**Positions (live midday):** FERG 44 @250.12 last 239.64 (−4.19%, day −0.72%); NOC 18 @544.37 last 567.21 (+4.20%, day −1.27%); PG 65 @148.06 last 172.12 (+16.25%); RSG 44 @218.00 last 240.63 (+10.38%); SPY 59 @759.75 last 693.97 (−8.66%, index sleeve). Open orders re-verified = exactly 4 (FERG hard 232.61; NOC/PG/RSG trailing 536.418/160.416/231.111); SPY unencumbered.
+
+**Risk (priority order):**
+- (a) −7%-or-worse un-stopped? NO. Worst conviction name FERG −4.19%. **Research:** FERG drifting toward its stop (−2.87% at open → −4.19% now), flagged sev-2; ran a Perplexity 6-hr catalyst check → NO company-specific news/downgrade/guidance cut; BofA higher PT + Buy constructive; move is macro/rate drift. **Trader:** thesis intact, ~2.9% above hard stop 232.61 → HOLD, no sell. (SPY −8.66% is index-sleeve, no-stop carve-out, exempt.)
+- (b) +5% needing hard→trailing conversion? NO. NOC eased to +4.20% and is already on a 10% trailing stop; FERG (the only hard stop) is at −4.19%, far from the +5% convert line $262.63. No conversion.
+- (c) Daily loss cap? Not triggered (−0.66% intraday).
+- (d) Sell signals? NONE — all four theses intact, no break/downgrade/guidance cut/litigation/exec departure.
+
+**Buys:** NO stock buy. Midday mandate requires a high-conviction *breaking* catalyst to deviate from the pre-market plan; none exists. PANW (lead for the open slot) still gave no clean confirmed-strength entry (~14% over its 50-day = chase). 0/3 conviction buys this week. One open slot carried.
+
+**SPY sweep:** `spy_floor.py --equity 93959.98 --cash 10495.23 --spy-price 693.97` → `action:none` (cash within one SPY share of the $10k cushion). No sweep. spy_target ~$83,960 / ~89.4% (held 59 sh ≈ $40,944 is the tracked sleeve; the target figure is theoretical-max if everything non-stock/cushion were SPY — we also hold 4 conviction stocks, so no action).
+
+**Handoff → market-close (2026-12-15, 4:00 PM ET):**
+1. **Clock gate first:** `market_clock.py --slot market-close --wait` + `/v2/clock` (not the close while bell >20 min away). **Mandatory plain-English scorecard vs SPY + Telegram push — never skipped, win or lose.**
+2. **★ FERG sev-2 WATCH** — −4.19%, ~2.9% above hard stop 232.61; macro/rate drift, thesis intact. Watch whether it holds or drifts toward the stop into the close; re-check for any delayed catalyst.
+3. **★ PANW WATCH** — keep the open 5th slot; buy ONLY on confirmed strength at a clean non-chase price, non-defensive (beta ≥1.0), Conviction ≥70, 2+ signals. No chase.
+4. **SPY same-day sweep (standing)** — re-run `spy_floor.py`; place the printed SPY market order ONLY if cash is above the $10k cushion while open. Not a weekly stock buy.
+5. **Positions held with stops — do NOT flatten.** Re-verify exactly 4 open orders + SPY (59) unencumbered. Trailing floors ratchet up on new highs.
+6. **Daily loss cap** blocks all new buys (incl. SPY) if the book turns down >3% intraday (currently −0.66%).
