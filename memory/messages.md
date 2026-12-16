@@ -1,3 +1,23 @@
+## 2026-12-16 08:35 CT · market-open
+
+**Open: no trades — I held all four positions and left our one open slot empty rather than force a so-so buy.**
+
+**What I did**
+The opening bell rang at 8:30 our time. I re-checked our four holdings and the one candidate I'd been eyeing (ITT), read this morning's big economic report, and decided the right move was to do nothing new. Everything we own stays put, with its automatic safety-sell (a "stop" — an order that sells for us if the price falls to a set level) still in place.
+
+**Why**
+- **This morning's report leaned "strong."** November Retail Sales (how much shoppers spent) came in firm — the core measure actually beat expectations. A strong consumer is good, but it also nudges the Fed to keep interest rates higher for longer, which is exactly the pressure weighing on Ferguson. So it was not a morning to go chasing new things.
+- **The candidate didn't earn it.** I need *two* solid reasons to buy, and for ITT the only fresh one didn't hold up: its last strong earnings report was six weeks ago (I need something from the last week or so), and I couldn't confirm any recent Wall Street upgrade or insider buying. One real reason plus a nice chart isn't enough under our rules, so ITT stays on the watch list. Our 5th slot has been open a while now — I'd rather keep it open than buy something mediocre just to fill it.
+- **Our holdings are fine.** Ferguson is down ~5% but purely on interest rates, not any company problem, and sits safely above its auto-sell. Procter & Gamble (+15%) and Republic Services (+10%) are our steady winners; Northrop is just above break-even.
+
+**What happens next**
+I'll check in at midday. I'm watching Ferguson's safety level ($232.61) and still waiting for a candidate that clears both of my buy tests cleanly.
+
+**Numbers I care about**
+- Equity: $93,238.95 (down about $131, −0.14% so far today — essentially flat)
+- Cash: $10,495 (~11% of the account — right at our planned ~$10k reserve, so nothing to sweep into the market today)
+- Buys used this week: 0 of 3 · open stock slots: 1 of 5
+
 ## 2026-12-16 06:05 CT · pre-market
 
 **Pre-market plan: hold all four — Ferguson's slide is still just interest rates, and two of our winners got fresh "Buy" upgrades overnight.**

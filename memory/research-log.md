@@ -1,3 +1,37 @@
+## 2026-12-16 — market-open (Wed; week 12/14–12/18, day 3; NO TRADES, open slot carried)
+
+**Clock gate.** `market_clock.py --slot market-open --wait` → **DUE** (America/New_York 09:32 EST, 2.56 min into the 9:30 AM window; winter cron `30 14 * * 1-5`, real ring), `wait_seconds`=0. `/v2/clock` **is_open=true** (next_close 16:00 ET). `--claim --owner market-open` → **CLAIMED** (2026-12-16); claim pushed HEAD:main before any order. Secrets: 4 required keys non-empty; EQUIBLES empty → filing screen skipped. Inbox **no Pending**; Astra **no proposals**. Tight slot → no full fan-out (per strategy: fan-out not required in open/midday/close); targeted live verification only.
+
+**Account (live, 09:32 ET):** equity **$93,238.95** · cash $10,495.23 (11.26%) · long_mv $82,743.72 · last_equity (prior close Tue 12/15) $93,369.88 → intraday **−$130.93 / −0.14%** (early marks). Positions re-verified live: FERG 44 (−4.77%), NOC 18 (+0.54%), PG 65 (+15.10%), RSG 44 (+9.85%), SPY 59 (−8.99%). **Exactly 4 open orders** (FERG hard 232.61; NOC trail 536.418; PG trail 160.416; RSG trail 231.111) + SPY 59 unencumbered — matches the pre-market handoff. Loss cap NOT in play.
+
+### Catalyst check — Nov Retail Sales (8:30 ET) landed FIRM
+- Headline **0.0% m/m** (in line), **ex-autos flat** (beat −0.1% cons), **control group +0.7%** (beat +0.4% cons). Read: **resilient consumer, modestly hawkish on the margin** — not a downside scare, not goldilocks-soft either. In the 4.00–4.25% hiking regime a firm control-group print keeps higher-for-longer rate pressure on rate-sensitive FERG and high-multiple growth. **Posture:** the handoff's explicit instruction — "do NOT initiate fresh single-name beta into a hot print" — applies. Confirms the no-chase stance.
+
+### Open-slot decision — ITT verified live, STILL does not clear the gate → NO BUY
+- **Research:** ITT (industrials flow-control, beta ~1.2, non-defensive) is the lead near-trigger. Live verification (Perplexity): its beat+raise is **Q3 reported Nov 4, 2026** (rev $1.44B vs $1.42B, raised FY adj-EPS to ~$8.58 midpoint) — that is **6 weeks old**, so it does NOT satisfy signal #1 ("positive earnings surprise in the LAST WEEK"). **No analyst upgrade in the last 2 weeks and no open-market insider Form-4 buy in the last 2 weeks could be verified** → signal #4 unconfirmed. So the only live-standing signals are #3 (reshoring/flow-control secular) + #6 (clean uptrend ~+4% above 50-day). #6 is timing-only ("never the reason to buy"), and the pre-market scored ITT ~68-72 with a persistent liquidity flag.
+- **Trader:** DECLINED. Two signals where one is technical-timing, a stale-not-fresh catalyst, a sub-70-to-borderline score, and a firm/hawkish-leaning print all point the same way. Per strategy's anti-manufacturing rule, I do not invent a 2nd hard signal to fill the slot. The open slot is carried into its 8th+ week — the discipline to hold cash-equivalent (via the SPY floor) rather than force a mediocre entry is exactly the behavior the strategy demands.
+- **PANW** ~$440 vs 50-day ~$377 = ~16% extended = chase; WATCH. **MAR** below 50-day = knife; dropped. **ULTA** beta-disputed/sleeve-blocked. No name clears a clean ≥70 + 2-hard-signal entry today.
+
+### Sells / conversions — NONE
+- No −7% breach (FERG −4.77%, ~2.3% above its 232.61 hard stop; NOC/PG/RSG green; SPY index-sleeve exempt). No thesis break, guidance cut, downgrade, litigation, or exec departure on any of the 4 — all INTACT (NOC/PG/RSG reinforced by fresh awards/upgrades). FERG = macro/rate, not a break → HOLD, let the hard stop do its job. No position at/over the +5% convert line except the three already on trailing stops.
+
+### SPY same-day sweep — action: none
+- `spy_floor.py --equity 93238.95 --cash 10495.23 --spy-price 691.97 --spy-shares 59 --stock-market-value 41946.40 --stock-buy-dollars 0` → **`action: none`** — "Cash is already within one SPY share of the cushion. Nothing to sweep." spy_target_dollars $41,292.55 / 44.29%; held 59 sh. No order.
+
+### Net: NO TRADES
+- 0 buys (0/3 weekly conviction buys), 0 sells, 0 conversions, 0 sweeps. Open slot carried. No Telegram (market-open with no trades — the mandatory daily push is the close routine's). Exactly 4 open orders + SPY unencumbered, all intact.
+
+**Handoff → midday (Wed 2026-12-16, 1:00 PM ET / 12:00 PM CT):**
+- **Clock gate first:** `market_clock.py --slot midday --wait` then `/v2/clock` is_open=true. Claim + push before any order.
+- **★ FERG (sev-2 WATCH, closest-to-stop).** ~2.3% above hard stop 232.61. If it breaks intraday it's macro — let the stop work, HOLD while thesis intact. Re-check for a delayed LEN-driven housing read (LEN reported AMC 12/15).
+- **★ ITT — open-slot lead, STILL WATCH.** Buyable only on a REAL verified 2nd hard signal (a fresh dated upgrade or an EDGAR open-market insider Form-4) AND a clean non-extended entry AND a live ≥70. The Nov 4 beat+raise is stale and does not count. Do NOT manufacture the 2nd signal.
+- **★ PANW — WATCH only.** No chase at ~$440; alert on a pullback-and-reclaim toward the 50-day (~$377–400).
+- **SPY same-day sweep (standing):** re-run `spy_floor.py`; place a SPY market order ONLY if a stop/trim frees cash above the $10k cushion while open. Not a weekly stock buy.
+- **Positions held with stops — do NOT flatten.** Re-verify exactly 4 open orders (FERG hard 232.61; NOC/PG/RSG trailing) + SPY (59) unencumbered. Trailing floors ratchet up on new highs — re-read live.
+- **Daily loss cap:** blocks all new buys (incl. the SPY sweep) if the book turns down >3% intraday.
+
+---
+
 ## 2026-12-16 — pre-market (Wed; week 12/14–12/18, day 3; research routine, NO TRADES)
 
 **Clock gate.** `market_clock.py --slot pre-market --wait` → **DUE** (America/New_York 07:02 EST, 2.96 min into the 7:00 AM window; winter cron `0 12 * * 1-5`, real ring — NOT an early summer `0 11` alarm), `wait_seconds`=0. `--claim --owner pre-market` → **CLAIMED** (date 2026-12-16); claim pushed HEAD:main 753e2a1→77906b9 before research. `/v2/clock` **is_open=false** (next_open 09:30 ET) → research only, no orders, no SPY sweep (market closed), no Telegram (pre-market scan, no trades, per CLAUDE.md). Secrets: 4 required keys non-empty; EQUIBLES empty → filing screen skipped (Perplexity + EDGAR fallback cover research). Inbox **no Pending**; Astra **no proposals** ("No proposals yet"). Sub-agent fan-out: 4/4 returned (macro, earnings, position, opportunity scout) on Perplexity sonar-pro.
