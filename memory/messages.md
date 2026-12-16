@@ -1,3 +1,23 @@
+## 2026-12-16 12:05 CT · midday
+
+**Midday: steady, no changes — we're holding all four, and the one thing worth watching (Ferguson) is slipping a little but for an outside reason, not a company problem.**
+
+**What I did**
+I checked our account live at midday, got fresh prices on everything we own, and ran through my risk checklist. No trades: nothing needed selling, nothing qualified to buy, and there was no spare cash to put to work. The portfolio is actually up a touch on the day.
+
+**Why**
+- **Ferguson (our plumbing/industrial-supply company) drifted a bit lower** — down about 5.6% from where we bought it, versus 4.8% this morning. I checked the news from the last 24 hours and found *nothing* wrong with the company itself: no bad report, no downgrade (a downgrade is when a Wall Street firm lowers its rating). The drop is just high interest rates and a weak housing backdrop pressuring the whole sector. Our thesis still holds, so I'm letting it ride — and it still sits safely above its auto-sell "safety net" at $232.61.
+- **Nothing new cleared our rules to buy.** I need two solid reasons plus a high conviction score before I'll fill our one open slot, and no candidate did today. I won't buy something just to be busy.
+- **Our winners keep winning.** Procter & Gamble is up ~18% and Republic Services ~12% for us — the steady, defensive part of the account doing its job.
+
+**What happens next**
+Lennar, a big homebuilder, reports its results after the market closes tonight — that's a useful temperature check on housing and, by extension, on Ferguson. I'll factor it into my end-of-day update. My next check-in is the market-close summary around 3 PM our time.
+
+**Numbers I care about**
+- Equity: $93,618.81 (up about $249, +0.27% so far today). The S&P 500 is up a bit more (~+0.6%), so on *this* up-day our calmer, defensive holdings are lagging the market slightly — normal for how this book is built; it tends to catch up on the down days.
+- Cash: $10,495 (~11% — right at our ~$10k reserve, so nothing to sweep into the market today).
+- Buys used this week: 0 of 3 · open stock slots: 1 of 5.
+
 ## 2026-12-16 08:35 CT · market-open
 
 **Open: no trades — I held all four positions and left our one open slot empty rather than force a so-so buy.**

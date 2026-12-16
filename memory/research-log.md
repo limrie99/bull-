@@ -18018,3 +18018,33 @@ Conviction sleeve **4/5 — ONE open slot** (carried; 7+ weeks idle, no clean no
 - **★ Wed 12/16 Retail Sales (Nov) 8:30 ET** — macro catalyst; watch the rate reaction (hits FERG/rate-sensitive names).
 - **Positions held with stops — do NOT flatten.** Re-verify exactly 4 open orders + SPY (59) unencumbered. Trailing floors ratchet up on new highs.
 - **SPY same-day sweep (standing):** re-run `spy_floor.py` at the open/midday if cash is above the $10k cushion while the market is open. Not a weekly stock buy.
+
+## 2026-12-16 · MIDDAY (Wed, week 12/14–12/18 day 3) — no trades, quiet midday, open slot carried
+**Clock:** `market_clock.py --slot midday --wait` → DUE (13:03 EST, ~3 min into the 1:00 PM ET window; winter cron `0 18`, real ring), wait_seconds=0. `/v2/clock` is_open=true. `--claim --owner midday` → CLAIMED (2026-12-16), pushed HEAD:main before any order. 4 required keys non-empty; EQUIBLES empty (skip). Inbox no Pending; Astra no proposals.
+
+**Account (live 13:03 ET):** equity $93,618.81 · cash $10,495.23 (11.21%) · long_mv $83,123.58 · last_equity (Tue 12/15 close) $93,369.88 → intraday +$248.93 / +0.27% (up-day). Status ACTIVE, trading_blocked false. Loss cap NOT in play (book UP).
+
+**Intraday benchmark (not the scorecard):** SPY 688.52 → ~692.9 = +0.64% vs book +0.27% → lagging ~0.37 pp on an up-day — the familiar defensive up-day lag. Close routine marks the official number.
+
+**Risk checks:**
+- (a) −7%-or-worse un-stopped? NO. FERG −5.61% (last 236.09 vs hard stop 232.61 = ~1.5% buffer) — drifted from −4.77% at open. **Research (Perplexity 24-hr re-check):** NO company-specific FERG news (no downgrade, guidance cut, litigation, exec departure; latest analyst action a Citi upgrade Oct 27; no new insider sale). Slide is macro/rate (elevated mortgages/affordability). Thesis INTACT → HOLD, let the hard stop work if it breaks. (SPY −8.82% is index-sleeve no-stop carve-out, exempt.)
+- (b) +5% needing hard→trailing conversion? NO. Only FERG carries a hard stop and it is −5.61% (far from the +5% convert line $262.63). NOC (+0.17%), PG (+17.76%), RSG (+11.72%) already on 10% trailing stops.
+- (c) Daily loss cap? Not triggered (book UP +0.27%).
+- (d) Sell signals? NONE — all four theses intact.
+
+**Buys:** NONE (0/3 this week). No breaking midday catalyst; ITT 2nd hard signal still unconfirmed (Nov 4 beat+raise 6 wks stale). No manufacturing a 2nd signal. Open slot carried (8th+ week).
+
+**SPY sweep:** `spy_floor.py --equity 93618.81 --cash 10495.23 --spy-price 692.73 --spy-shares 59 --stock-market-value 42252.83` → `action: none` (cash within one SPY share of the $10k cushion; spy_target $41,365.98 / 44.19%). No order.
+
+**LEN note:** Lennar reports fiscal Q4 AMC TONIGHT 12/16 (NOT 12/15 as the prior handoff estimated). Housing/building-products read for FERG comes after the close — flag it in the close message.
+
+**Stops re-verified live (exactly 4):** FERG hard 232.61 `ea91d0f9…`; NOC trail 536.418 `b8612a89…`; PG trail 160.416 `272e2864…`; RSG trail 231.111 `135c200e…`. SPY (59) unencumbered. Telegram NOT pushed (quiet midday — guardrails forbid a push on a no-trade midday check).
+
+**Handoff → market-close (Wed 2026-12-16, 4:00 PM ET):**
+- Clock gate first; do NOT write the scorecard while Alpaca says the bell is >20 min away. Claim + push before scorecard/Telegram.
+- MANDATORY daily close scorecard + Telegram (lead with up/down $ & % vs SPY, whether ahead). Never skipped.
+- ★ FERG (sev-2 WATCH, closest-to-stop) — ~1.5% above hard stop 232.61 at midday. Macro/rate; let the stop work, HOLD while thesis intact. Note LEN's after-hours housing read in "watching tomorrow."
+- ★ Open-slot lead still WATCH — buy only on a REAL verified 2nd hard signal + clean entry + live ≥70. Do not manufacture it.
+- SPY same-day sweep (standing): re-run `spy_floor.py`; SPY market order only if a stop/trim freed cash above the $10k cushion while open. Not a weekly stock buy.
+- Positions held with stops — do NOT flatten. Re-verify exactly 4 open orders + SPY (59) unencumbered. Trailing floors ratchet up on new highs.
+- Daily loss cap blocks all new buys (incl. SPY sweep) if the book turns down >3% intraday.

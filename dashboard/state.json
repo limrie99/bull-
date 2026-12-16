@@ -1,53 +1,53 @@
 {
-  "last_update": "2026-12-16 08:35 CT",
-  "last_routine": "market-open",
+  "last_update": "2026-12-16 12:05 CT",
+  "last_routine": "midday",
   "mode": "paper",
-  "equity": 93238.95,
+  "equity": 93618.81,
   "cash": 10495.23,
-  "day_pl": -130.93,
-  "day_pl_pct": -0.14,
-  "week_pl_pct": -2.21,
-  "spy_week_pct": -1.9,
-  "alpha_week_pct": -0.31,
+  "day_pl": 248.93,
+  "day_pl_pct": 0.27,
+  "week_pl_pct": -1.81,
+  "spy_week_pct": -1.76,
+  "alpha_week_pct": -0.05,
   "positions": [
     {
       "symbol": "FERG",
       "qty": 44,
       "avg_cost": 250.12,
-      "current": 238.19,
-      "pl_pct": -4.77,
+      "current": 236.09,
+      "pl_pct": -5.61,
       "stop": 232.61
     },
     {
       "symbol": "NOC",
       "qty": 18,
       "avg_cost": 544.37,
-      "current": 547.33,
-      "pl_pct": 0.54,
+      "current": 545.30,
+      "pl_pct": 0.17,
       "stop": 536.418
     },
     {
       "symbol": "PG",
       "qty": 65,
       "avg_cost": 148.06,
-      "current": 170.41,
-      "pl_pct": 15.1,
+      "current": 174.36,
+      "pl_pct": 17.76,
       "stop": 160.416
     },
     {
       "symbol": "RSG",
       "qty": 44,
       "avg_cost": 218.0,
-      "current": 239.48,
-      "pl_pct": 9.85,
+      "current": 243.55,
+      "pl_pct": 11.72,
       "stop": 231.111
     },
     {
       "symbol": "SPY",
       "qty": 59,
       "avg_cost": 759.75,
-      "current": 691.46,
-      "pl_pct": -8.99,
+      "current": 692.73,
+      "pl_pct": -8.82,
       "stop": null
     }
   ],
@@ -89,6 +89,12 @@
     }
   ],
   "latest_messages": [
+    {
+      "ts": "2026-12-16 12:05 CT",
+      "routine": "midday",
+      "headline": "Midday: steady, no changes — holding all four; Ferguson slips a bit but only on rates, not a company problem",
+      "body": "No trades. FERG drifted to -5.6% on macro/rate pressure (24-hr news clean, thesis intact, still ~1.5% above its safety-sell). Nothing cleared the buy bar; no cash to sweep. Book +0.27% on the day, lagging SPY's +0.64% up-move as the defensive book tends to. Lennar reports tonight — a housing read for FERG."
+    },
     {
       "ts": "2026-12-16 08:35 CT",
       "routine": "market-open",
