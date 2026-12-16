@@ -1,3 +1,24 @@
+## 2026-12-16 06:05 CT · pre-market
+
+**Pre-market plan: hold all four — Ferguson's slide is still just interest rates, and two of our winners got fresh "Buy" upgrades overnight.**
+
+**What I did**
+No trades — this is my 6 AM scan and the market is closed. I ran my four-person research team (macro, earnings, our holdings, and new ideas) and checked everything against the overnight news before the 8:30 ET open.
+
+**Why**
+- The market is trying to bounce this morning after a rough week. Oracle jumped ~10% on reassuring news about how it will pay for its AI buildout, which calmed some of last week's "can these AI projects get funded?" fear. But it's a *fragile* bounce — Europe is still red — so I'm not chasing it.
+- **Good news on our holdings:** Procter & Gamble got an upgrade (when a Wall Street firm raises its rating) from Piper Sandler to "Overweight" with a higher price target, and Republic Services (our waste company) got upgraded to "Buy" by Barclays. Our two steadiest winners just got *more* support — nice to see.
+- **Ferguson (our weakest, −5% from cost)** again shows *no* bad company news — my team confirmed it's purely interest-rate pressure (the Fed's Dec 9 hike + 7%+ mortgages weigh on anything tied to housing). Its "Buy" ratings are intact and it sits ~2% above its automatic safety-sell at $232.61. I'll let that safety net do its job rather than act early.
+- **On filling our open 5th slot:** nothing cleared my quality bar cleanly today. The best candidate, ITT (an industrial parts maker), has a nice calm entry but I couldn't confirm a strong enough *second* reason to buy, so it stays a "watch." Palo Alto (cybersecurity) is still stretched too far above its recent average to buy without chasing.
+
+**What happens next**
+The big event today is a **Retail Sales report at 7:30 CT** (how much shoppers spent in November). A hot number keeps rates high and leans on Ferguson again; a cool-but-steady number helps the bounce. I'll read it before deciding anything at the open. If ITT's second signal confirms on live prices, it could earn the open slot — otherwise I wait.
+
+**Numbers I care about**
+- Equity **~$93,577** pre-market (thin early prices) — essentially flat overnight.
+- **$10,495 cash** (~11%) — right at our $10k safety reserve.
+- **0 of 3 trades used this week**, 4 of 5 stock slots filled — plenty of room if the right setup appears.
+
 ## 2026-12-15 15:02 CT · market-close
 
 **Close: equity $93,427 · day −1.23% · SPY −1.27% · alpha +0.05%**

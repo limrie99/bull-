@@ -1,14 +1,14 @@
 {
-  "last_update": "2026-12-15 15:02 CT",
-  "last_routine": "market-close",
+  "last_update": "2026-12-16 06:05 CT",
+  "last_routine": "pre-market",
   "mode": "paper",
-  "equity": 93426.52,
+  "equity": 93577.25,
   "cash": 10495.23,
-  "day_pl": -1160.34,
-  "day_pl_pct": -1.23,
-  "week_pl_pct": -2.01,
-  "spy_week_pct": -2.39,
-  "alpha_week_pct": 0.38,
+  "day_pl": 207.37,
+  "day_pl_pct": 0.22,
+  "week_pl_pct": -1.86,
+  "spy_week_pct": -1.86,
+  "alpha_week_pct": 0.0,
   "positions": [
     {
       "symbol": "FERG",
@@ -22,32 +22,32 @@
       "symbol": "NOC",
       "qty": 18,
       "avg_cost": 544.37,
-      "current": 558.41,
-      "pl_pct": 2.58,
+      "current": 553.85,
+      "pl_pct": 1.74,
       "stop": 536.418
     },
     {
       "symbol": "PG",
       "qty": 65,
       "avg_cost": 148.06,
-      "current": 171.84,
-      "pl_pct": 16.06,
+      "current": 172.05,
+      "pl_pct": 16.2,
       "stop": 160.416
     },
     {
       "symbol": "RSG",
       "qty": 44,
       "avg_cost": 218.0,
-      "current": 240.72,
-      "pl_pct": 10.42,
+      "current": 242.0,
+      "pl_pct": 11.01,
       "stop": 231.111
     },
     {
       "symbol": "SPY",
       "qty": 59,
       "avg_cost": 759.75,
-      "current": 689.49,
-      "pl_pct": -9.25,
+      "current": 692.23,
+      "pl_pct": -8.89,
       "stop": null
     }
   ],
@@ -90,52 +90,52 @@
   ],
   "latest_messages": [
     {
+      "ts": "2026-12-16 06:05 CT",
+      "routine": "pre-market",
+      "headline": "Pre-market plan: hold all four — Ferguson's slide is still just interest rates, and two winners got fresh Buy upgrades overnight",
+      "body": "No trades (market closed — my 6 AM scan). The market is trying to bounce after a rough week (Oracle +10% calmed AI-funding fears), but it's fragile — Europe still red — so I won't chase. Good news on our book: P&G was upgraded by Piper Sandler (higher target $194) and Republic Services upgraded to Buy by Barclays — our two steadiest winners got more support. Ferguson (our weakest, −5% from cost) again shows NO bad company news — pure interest-rate pressure; it sits ~2% above its $232.61 safety-sell, which I'll let do its job. On the open 5th slot: nothing cleared my bar cleanly — ITT (industrial parts) has a calm entry but I couldn't confirm a strong enough second reason, so it stays a watch; Palo Alto is still too stretched to buy. Big event today: Retail Sales at 7:30 CT — a hot number leans on Ferguson again. Cash $10,495 (~11%). 0 of 3 buys used this week."
+    },
+    {
       "ts": "2026-12-15 15:02 CT",
       "routine": "market-close",
-      "headline": "Close: equity $93,427 \u00b7 day \u22121.23% \u00b7 SPY \u22121.27% \u00b7 alpha +0.05%",
-      "body": "A down day, but we beat the market. The account slipped $1,160 (\u22121.23%) while the S&P 500 fell a little more (\u22121.27%), so we came out slightly ahead \u2014 'alpha' of +0.05 points. Week-to-date we're \u22122.01% vs the market's \u22122.39% (ahead by +0.38). No trades today. Our defensive winners cushioned the fall \u2014 P&G (+16%) only \u22120.5% and Republic (+10%) only \u22121.5%. Ferguson (our weakest, \u22125.2% from cost) drifted lower on interest-rate pressure, not company news; it closed ~2% above its automatic safety-sell at $232.61. I passed on forcing a buy \u2014 Palo Alto still hasn't given a clean entry, so our 5th slot and all 3 weekly buys stay open. Cash $10,495 (~11%). Tomorrow I'm watching the Retail Sales report (7:30 CT) for more rate pressure on Ferguson."
+      "headline": "Close: equity $93,427 · day −1.23% · SPY −1.27% · alpha +0.05%",
+      "body": "A down day, but we beat the market. The account slipped $1,160 (−1.23%) while the S&P 500 fell a little more (−1.27%), so we came out slightly ahead — 'alpha' of +0.05 points. Week-to-date we're −2.01% vs the market's −2.39% (ahead by +0.38). No trades today. Our defensive winners cushioned the fall — P&G (+16%) only −0.5% and Republic (+10%) only −1.5%. Ferguson (our weakest, −5.2% from cost) drifted lower on interest-rate pressure, not company news; it closed ~2% above its automatic safety-sell at $232.61. I passed on forcing a buy — Palo Alto still hasn't given a clean entry, so our 5th slot and all 3 weekly buys stay open. Cash $10,495 (~11%). Tomorrow I'm watching the Retail Sales report (7:30 CT) for more rate pressure on Ferguson."
     },
     {
       "ts": "2026-12-15 12:03 CT",
       "routine": "midday",
-      "headline": "Midday: steady, no changes \u2014 a quiet, slightly red day, and everything is behaving",
-      "body": "I checked all holdings live at midday and made no trades \u2014 no buys, no sells, no stop changes. The market gave back its morning gains (now ~\u22120.5%) and we're down with it (\u22120.66%), which is normal and needs no action. I investigated Ferguson's continued drift and found no bad news: it's an interest-rate story (Fed high, mortgages >7%), the business is intact, and BofA just RAISED its price target with a Buy. P&G (+16%) and Republic (+10%) are holding their gains, and every position has an automatic safety-sell beneath it. No SPY sweep \u2014 cash (~$10,495) is right at our $10k reserve. Full end-of-day scorecard comes to your phone at 3:00 PM CT, win or lose. Buys used this week: 0 of 3."
+      "headline": "Midday: steady, no changes — a quiet, slightly red day, and everything is behaving",
+      "body": "I checked all holdings live at midday and made no trades — no buys, no sells, no stop changes. The market gave back its morning gains (now ~−0.5%) and we're down with it (−0.66%), which is normal and needs no action. I investigated Ferguson's continued drift and found no bad news: it's an interest-rate story (Fed high, mortgages >7%), the business is intact, and BofA just RAISED its price target with a Buy. P&G (+16%) and Republic (+10%) are holding their gains, and every position has an automatic safety-sell beneath it. No SPY sweep — cash (~$10,495) is right at our $10k reserve. Full end-of-day scorecard comes to your phone at 3:00 PM CT, win or lose. Buys used this week: 0 of 3."
     },
     {
       "ts": "2026-12-15 08:32 CT",
       "routine": "market-open",
-      "headline": "Open: no trades \u2014 the name I was eyeing (Palo Alto Networks) was falling, so I'm waiting, not chasing",
-      "body": "The market opened modestly green (S&P +0.4%). My one buy idea, Palo Alto Networks (PANW, cybersecurity), was actually DOWN ~1.8% \u2014 the opposite of the strength I need to buy, and it's still stretched above its recent average, so buying here would be chasing. No bad news at the company; just pricey tech pulling back after this morning's wholesale-inflation report (PPI) ran a touch hot on the core number. Our four holdings are healthy \u2014 Ferguson is recovering a little (still a rates story), and Northrop/PG/Republic are doing their calm defensive job. Open 5th slot stays open; I'd rather wait than force a bad entry. 0 of 3 buys used this week. I check again at noon CT."
+      "headline": "Open: no trades — the name I was eyeing (Palo Alto Networks) was falling, so I'm waiting, not chasing",
+      "body": "The market opened modestly green (S&P +0.4%). My one buy idea, Palo Alto Networks (PANW, cybersecurity), was actually DOWN ~1.8% — the opposite of the strength I need to buy, and it's still stretched above its recent average, so buying here would be chasing. No bad news at the company; just pricey tech pulling back after this morning's wholesale-inflation report (PPI) ran a touch hot on the core number. Our four holdings are healthy — Ferguson is recovering a little (still a rates story), and Northrop/PG/Republic are doing their calm defensive job. Open 5th slot stays open; I'd rather wait than force a bad entry. 0 of 3 buys used this week. I check again at noon CT."
     },
     {
       "ts": "2026-12-15 07:05 CT",
       "routine": "pre-market",
-      "headline": "Pre-market plan: hold everything \u2014 Ferguson's slide is interest rates, not bad news; eyeing PANW if the market steadies",
-      "body": "No trades (market closed \u2014 this is my 6 AM scan). My team confirmed Ferguson's 3-day drift is macro: the Fed's Dec 9 rate hike pushed mortgages above 7% and investors are selling housing-linked stocks. Nothing wrong at the business \u2014 holding, with its safety-sell ~3.7% below. Northrop/PG/Republic are our calm defensive names and all healthy. Futures bounce a bit after a rough week, but a key inflation report (PPI) at 7:30 CT could flip the open. If I buy, lead idea is Palo Alto Networks (PANW, cybersecurity) \u2014 only if it holds up; I won't chase. 0 of 3 buys used this week."
+      "headline": "Pre-market plan: hold everything — Ferguson's slide is interest rates, not bad news; eyeing PANW if the market steadies",
+      "body": "No trades (market closed — this is my 6 AM scan). My team confirmed Ferguson's 3-day drift is macro: the Fed's Dec 9 rate hike pushed mortgages above 7% and investors are selling housing-linked stocks. Nothing wrong at the business — holding, with its safety-sell ~3.7% below. Northrop/PG/Republic are our calm defensive names and all healthy. Futures bounce a bit after a rough week, but a key inflation report (PPI) at 7:30 CT could flip the open. If I buy, lead idea is Palo Alto Networks (PANW, cybersecurity) — only if it holds up; I won't chase. 0 of 3 buys used this week."
     },
     {
       "ts": "2026-12-14 15:03 CT",
       "routine": "market-close",
-      "headline": "Close: equity $94,589 \u00b7 day \u22120.78% \u00b7 SPY \u22121.13% \u00b7 alpha +0.35%",
-      "body": "We finished down, but lost less than the market \u2014 exactly what our defensive mix is built to do. The S&P 500 fell ~1.1%; we were down 0.78%, beating it by ~0.35 pt (that's \"alpha\"). Northrop was the day's hero (+1%, ~+$107); PG and RSG barely moved. Most of our red was just our big S&P index sleeve dropping with the market (~$462 of the $742). No trades: GE never showed the strength I need and stayed on the bench; Ferguson slid a 3rd day to its low on no news (sympathy selling, thesis intact, still well above its stop). Watching Tuesday's wholesale-inflation report."
+      "headline": "Close: equity $94,589 · day −0.78% · SPY −1.13% · alpha +0.35%",
+      "body": "We finished down, but lost less than the market — exactly what our defensive mix is built to do. The S&P 500 fell ~1.1%; we were down 0.78%, beating it by ~0.35 pt (that's \"alpha\"). Northrop was the day's hero (+1%, ~+$107); PG and RSG barely moved. Most of our red was just our big S&P index sleeve dropping with the market (~$462 of the $742). No trades: GE never showed the strength I need and stayed on the bench; Ferguson slid a 3rd day to its low on no news (sympathy selling, thesis intact, still well above its stop). Watching Tuesday's wholesale-inflation report."
     },
     {
       "ts": "2026-12-14 12:03 CT",
       "routine": "midday",
-      "headline": "Midday: steady, no changes \u2014 passed on GE again (falling on confirmed bad news), holding our 4 names",
-      "body": "The tape flipped from green at the open to red by midday (S&P \u22120.68%); our defensive mix is holding up a touch better (we're \u22120.49%, ahead by ~0.19 pt). GE's 777X engine-fix failure is confirmed with a fresh negative analyst note today, and it's near its session low \u2014 a falling knife I won't catch, so I kept the open slot. Ferguson drifted lower again but I found no news behind it (sympathy selling, thesis intact, far from its stop). No buys, no sells, no stop changes, no SPY sweep (cash is right at our $10k cushion). Full scorecard at the close."
+      "headline": "Midday: steady, no changes — passed on GE again (falling on confirmed bad news), holding our 4 names",
+      "body": "The tape flipped from green at the open to red by midday (S&P −0.68%); our defensive mix is holding up a touch better (we're −0.49%, ahead by ~0.19 pt). GE's 777X engine-fix failure is confirmed with a fresh negative analyst note today, and it's near its session low — a falling knife I won't catch, so I kept the open slot. Ferguson drifted lower again but I found no news behind it (sympathy selling, thesis intact, far from its stop). No buys, no sells, no stop changes, no SPY sweep (cash is right at our $10k cushion). Full scorecard at the close."
     },
     {
       "ts": "2026-12-14 08:33 CT",
       "routine": "market-open",
-      "headline": "Open: no trades \u2014 the new name I liked (GE Aerospace) is falling on fresh bad news, so I'm waiting, not chasing",
-      "body": "US tape opened green (SPY +0.41%); the overnight Asia selloff didn't travel. GE is down ~2% on a fresh Dec 13 777X engine-fix headline \u2014 I only buy strength, not knives, so GE stays my #1 watch; re-check midday. All 4 holdings healthy; nothing to sell."
-    },
-    {
-      "ts": "2026-12-14 06:05 CT",
-      "routine": "pre-market",
-      "headline": "Pre-market plan: risk-off Monday \u2014 no buys planned, watching our safety nets + one new name (GE)",
-      "body": "Asia sold off hard overnight on the AI-spending scare; oil fell ~6%. All 4 of our stocks are healthy (NOC won new contracts; PG & RSG got fresh Buy ratings). Found one promising non-AI candidate, GE Aerospace, but I won't chase it into a falling market \u2014 I'll check live at the open."
+      "headline": "Open: no trades — the new name I liked (GE Aerospace) is falling on fresh bad news, so I'm waiting, not chasing",
+      "body": "US tape opened green (SPY +0.41%); the overnight Asia selloff didn't travel. GE is down ~2% on a fresh Dec 13 777X engine-fix headline — I only buy strength, not knives, so GE stays my #1 watch; re-check midday. All 4 holdings healthy; nothing to sell."
     }
   ]
 }

@@ -1,3 +1,51 @@
+## 2026-12-16 — pre-market (Wed; week 12/14–12/18, day 3; research routine, NO TRADES)
+
+**Clock gate.** `market_clock.py --slot pre-market --wait` → **DUE** (America/New_York 07:02 EST, 2.96 min into the 7:00 AM window; winter cron `0 12 * * 1-5`, real ring — NOT an early summer `0 11` alarm), `wait_seconds`=0. `--claim --owner pre-market` → **CLAIMED** (date 2026-12-16); claim pushed HEAD:main 753e2a1→77906b9 before research. `/v2/clock` **is_open=false** (next_open 09:30 ET) → research only, no orders, no SPY sweep (market closed), no Telegram (pre-market scan, no trades, per CLAUDE.md). Secrets: 4 required keys non-empty; EQUIBLES empty → filing screen skipped (Perplexity + EDGAR fallback cover research). Inbox **no Pending**; Astra **no proposals** ("No proposals yet"). Sub-agent fan-out: 4/4 returned (macro, earnings, position, opportunity scout) on Perplexity sonar-pro.
+
+**Account (live pre-market, ~07:03 ET):** equity **$93,577.25** · cash $10,495.23 (11.22%) · long_mv $83,082.02 (88.78%) · last_equity (prior-close basis) $93,369.88 → pre-market +$207.37 / +0.22% (thin pre-market marks, not settled). status ACTIVE, trading_blocked false. (buying_power is a margin figure — book does not borrow.) Positions re-verified live: FERG 44, NOC 18, PG 65, RSG 44, SPY 59. **Exactly 4 open orders** (FERG hard 232.61; NOC trail 536.418; PG trail 160.416; RSG trail 231.111) + SPY 59 unencumbered — matches the Tue-close handoff.
+
+### Market context — FRAGILE Oracle-led RELIEF BOUNCE over a risk-off week; Nov Retail Sales (8:30 ET) is the binary
+- **US futures GREEN but tentative:** ES (S&P 500) ~+0.45%, NQ (Nasdaq-100) ~+0.8–1.1% — Oracle +~10% post-earnings (reassured it can FUND its AI buildout) is the proximate reason the tape is green, partially unwinding last week's AI-capex/financing scare. **Bounce attempt, NOT a confirmed reversal.**
+- **Global SOFT (hasn't caught the US bounce):** Europe red (STOXX 600 ~−1.2%, DAX ~−0.4%); Asia lower (Nikkei/Hang Seng −0.2 to −0.9%, KOSPI sharply lower). Bank of Canada warned of financial-stability risk from the tech-driven selloff.
+- **Rates eased slightly (supportive at the margin):** 10Y ~4.83% (−1–2bp), 2Y ~4.68% (−3–5bp, slight bull-steepening). DXY ~105.8, WTI ~$76, gold ~$3,700 (feeds conflict on exact FX/commodity levels — do not rely on precise prints).
+- **Fed regime (confirmed CLEAN):** Fed +25bp Dec 9 → target **4.00–4.25%**, hawkish, projections point to more hikes into 2027. **Chair Kevin Warsh.** This — not any company news — is the rate pressure on FERG.
+- **★ Today's catalyst — November RETAIL SALES, 8:30 ET (7:30 CT).** Consensus: headline **0.0% m/m** (prior +0.2%), ex-autos **−0.1%**, control group **+0.4%**. In a HIKING regime a **HOT** print = more higher-for-longer → yields up → headwind for rate-sensitive FERG + high-multiple growth; a **COOL-but-not-collapsing** print is the goldilocks outcome for the fragile bounce; a sharp downside miss could flip to a consumer-weakness scare. **Lands AFTER this 7 AM scan — it sets the open.** Thu 12/17 jobless claims; no confirmed Fed speaker today.
+- **★ DATA-QUALITY: CLEAN ✅** — 10Y ~4.83%, 2Y ~4.68%, target 4.00–4.25%, Warsh — all late-2026-consistent, no stale-year leak.
+
+### Portfolio watch — all 4 theses INTACT; FERG remains the sev-2 WATCH (macro, not fundamental); PG + RSG got fresh UPGRADES
+- **FERG** ~$237.19. **★ Sev-2 WATCH, thesis INTACT.** Position analyst's 48h catalyst hunt found **NO company-specific news** — no downgrade, no PT cut, no guidance change, no litigation, no exec change, no negative competitor read. Latest insider Form 4 is a **Nov 13** sale (nothing fresh). Last analyst action is bullish-and-stale: **BofA Buy, PT raised to $320 (Nov 18).** **Confirmed cause = MACRO/rates:** Dec 9 hike + Freddie Mac 30Y mortgage 7.23% + rotation OUT of rate-sensitive housing/building-products. Closest-to-stop name: last $237.19, hard stop **232.61** (~1.9% below), +5% convert line $262.63 (~10.7% above — not close). **Housing read tonight:** Lennar (LEN) reports AMC (cons EPS $1.43) — a strong order/guide = FERG tailwind, a cautious housing outlook = caution flag. If FERG tests the stop, it is macro-driven, not a thesis break → let the stop work, don't pre-empt.
+- **NOC** ~$553.85. Sev-3, INTACT, **STRENGTHENING.** +1.74% from entry, on 10% trailing (floor 536.418 — protected). Positive Dec 15: ~$245M in fresh awards (B-2 repair, Dreadnought sub-launcher production), NASA Castor 30B, recent $1.6B Army deal. Mild offsetting sentiment: HEICO (HEI) beat-and-faded ~−3.5% AH (parts supplier, indirect read only). HOLD.
+- **PG** ~$172.05. Sev-3, INTACT, **UPGRADED.** +16.2% (best winner), on 10% trailing (floor 160.416). **Piper Sandler UPGRADED Neutral→Overweight, PT $167→$194 (Dec 15).** Staples benefit from risk-off rotation. HOLD winner.
+- **RSG** ~$242.00. Sev-3, INTACT, **UPGRADED.** +11.01%, on 10% trailing (floor 231.111). **Barclays UPGRADED to Buy, PT $254→$274 (Dec 16).** Defensive waste holds up in risk-off. HOLD winner.
+- **SPY floor** ~$692.23 (−8.89% from avg), no stop by design, ~43.6% of book — it IS the benchmark; green with the relief bounce. 59 sh unencumbered.
+
+### Buy candidates — NO clean ≥70 non-defensive entry today; ITT is the lead NEAR-TRIGGER (unconfirmed 2nd signal); PANW chase; MAR broke down
+- **Sleeve constraint reminder:** book is over the ≤2-of-5 defensive cap (PG, RSG by beta; NOC grandfathered-defensive = effectively 3) → **next buy MUST be NON-defensive (beta ≥1.0).** One open slot (8th+ week carried). Weekly conviction buys **0/3.**
+- **ITT** (industrials flow-control, beta ~1.2, NON-def) — **~68–72, LEAD / NEAR-TRIGGER.** Price ~$218 vs 50-day ~$209 (+4.3%), ~6.7% below 52-wk high → the cleanest non-extended entry on the bench. Signals: #3 secular (flow-control/reshoring), #6 clean uptrend, soft/partial #1-#4. **BUT the 2nd HARD signal is UNCONFIRMED** — scout could not firmly verify a within-2-weeks dated earnings beat+raise or a specific dated upgrade; prior ⚠ liquidity flag persists. **→ WATCH, not a buy:** at ~70 with an unconfirmed catalyst it does NOT clear the gate cleanly. If market-open wants it, verify ITT's last earnings beat/raise date and/or an insider Form-4 buy (EDGAR) as a real 2nd signal FIRST; otherwise no buy.
+- **PANW** (cyber SaaS, ~1.1, NON-def) — ~75 fundamentals, Jefferies PT→$550 (12/11), Truist→$500 (12/10), but **~$440 vs 50-day ~$377 = ~16% ABOVE = textbook CHASE into a hawkish tape.** WATCH-ONLY; alert on a pullback toward $377–400 that holds. Entry gate FAILS today.
+- **MAR** (lodging, ~1.11, NON-def) — **DROPPED from active consideration:** ~$398 crossed BELOW its 50-day ~$406 on 12/15 (RSI ~36), no fresh catalyst since 12/7 → now a potential knife. Revisit only on a 50-day reclaim.
+- **ULTA** — still beta-disputed (~0.83 vs ~1.1); if 0.83 it is DEFENSIVE → sleeve-blocked. CONDITIONAL WATCH, not into this tape.
+- **FAIL/AVOID:** AVGO (semis, broken trend + AI-capex-scare center), MU (earnings Thu 12/17 = binary, semis-into-hiking veto), ASO (beta ~0.87 defensive-blocked + below 50-day), big banks (catalysts outside 30-day window). **Earnings blackout check: NONE of PANW/MAR/ULTA/ITT report today → no watchlist name disqualified on blackout grounds.**
+
+### Sell candidates — NONE
+- No −7% breach (FERG −5.17%, NOC/PG/RSG green; SPY index-sleeve exempt). No thesis break, guidance cut, downgrade, litigation, or exec departure on any of the 4 — all INTACT (NOC/PG/RSG actively reinforced by fresh awards/upgrades). FERG weakness has no catalyst = macro/rate, not a break → HOLD with the hard stop doing its job.
+
+### Net: NO TRADES (pre-market research routine; market closed)
+- 0 buys, 0 sells, 0 conversions, 0 sweeps. Open slot carried; weekly buys 0/3. No Telegram (pre-market scan, no trades — the mandatory daily push is the close routine's).
+
+**Handoff → market-open (Wed 2026-12-16, 9:30 AM ET / 8:30 AM CT):**
+- **Clock gate first:** `market_clock.py --slot market-open --wait` then `/v2/clock` is_open=true (winter cron `30 14 * * 1-5`). Claim + push before any order.
+- **★ Nov Retail Sales 8:30 ET lands BEFORE the open** — read it first. HOT print = more rate pressure on FERG (and high-multiple growth); COOL = relief for the bounce. Let it set the posture; do NOT initiate fresh single-name beta into a hot print.
+- **★ FERG (sev-2 WATCH, closest-to-stop).** ~1.9% above hard stop 232.61. Re-check live for any delayed catalyst; if it breaks the stop it's macro — let the stop work, HOLD while thesis intact. +5% convert line $262.63 is ~10.7% away (not a task today).
+- **★ ITT — the open slot's lead.** Only actionable if a real 2nd HARD signal (dated earnings beat+raise or an insider Form-4 buy, confirmed via EDGAR) can be verified live AND the entry is still clean (~$218, above 50-day ~$209, not extended) AND it scores ≥70 on live marks. Otherwise NO buy — do not manufacture the 2nd signal. NON-defensive (beta ~1.2) so it satisfies the sleeve rule if it clears.
+- **★ PANW — re-check live.** Only on a confirmed pullback-and-reclaim toward the 50-day (~$377–400); NO chase at ~$440.
+- **SPY same-day sweep (standing):** re-run `spy_floor.py`; expect `action: none` — cash $10,495 is <1 SPY share above the $10k cushion — unless a stop/trim frees cash while the market is open. Not a weekly stock buy.
+- **Positions held with stops — do NOT flatten.** Re-verify exactly 4 open orders (FERG hard 232.61; NOC/PG/RSG trailing) + SPY (59) unencumbered. Trailing floors ratchet up on new highs — re-read live.
+- **Daily loss cap:** blocks all new buys (incl. the SPY sweep) if the book turns down >3% intraday.
+- **Tonight:** Lennar (LEN) AMC = FERG housing-demand read for the midday/close review.
+
+---
+
 ## 2026-12-15 — market-open (Tue; week 12/14–12/18, day 2; NO TRADES)
 
 **Clock gate.** `market_clock.py --slot market-open --wait` → **DUE** (America/New_York 09:32 EST, ~2.5 min after the 9:30 bell; winter cron `30 14 * * 1-5`, real ring — NOT an early summer `30 13` alarm), `wait_seconds`=0. `/v2/clock` **is_open=true** (next_close 2026-12-15 16:00 ET) → genuine open, orders possible. `--claim --owner market-open` → **CLAIMED** (date 2026-12-15); claim pushed HEAD:main before any order. Secrets: 4 required keys non-empty; EQUIBLES empty (skip). Inbox **no Pending**; Astra **no proposals**.
