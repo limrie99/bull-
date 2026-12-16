@@ -1,57 +1,56 @@
 {
-  "last_update": "2026-12-16 12:05 CT",
-  "last_routine": "midday",
+  "last_update": "2026-12-16 16:02 CT",
+  "last_routine": "market-close",
   "mode": "paper",
-  "equity": 93618.81,
-  "cash": 10495.23,
-  "day_pl": 248.93,
-  "day_pl_pct": 0.27,
-  "week_pl_pct": -1.81,
-  "spy_week_pct": -1.76,
-  "alpha_week_pct": -0.05,
+  "equity": 93386.04,
+  "cash": 20125.65,
+  "day_pl": 16.16,
+  "day_pl_pct": 0.02,
+  "week_pl_pct": -2.04,
+  "spy_week_pct": -1.31,
+  "alpha_week_pct": -0.73,
   "positions": [
     {
       "symbol": "FERG",
       "qty": 44,
       "avg_cost": 250.12,
-      "current": 236.09,
-      "pl_pct": -5.61,
+      "current": 235.57,
+      "pl_pct": -5.82,
       "stop": 232.61
-    },
-    {
-      "symbol": "NOC",
-      "qty": 18,
-      "avg_cost": 544.37,
-      "current": 545.30,
-      "pl_pct": 0.17,
-      "stop": 536.418
     },
     {
       "symbol": "PG",
       "qty": 65,
       "avg_cost": 148.06,
-      "current": 174.36,
-      "pl_pct": 17.76,
+      "current": 172.78,
+      "pl_pct": 16.70,
       "stop": 160.416
     },
     {
       "symbol": "RSG",
       "qty": 44,
       "avg_cost": 218.0,
-      "current": 243.55,
-      "pl_pct": 11.72,
+      "current": 241.58,
+      "pl_pct": 10.82,
       "stop": 231.111
     },
     {
       "symbol": "SPY",
       "qty": 59,
       "avg_cost": 759.75,
-      "current": 692.73,
-      "pl_pct": -8.82,
+      "current": 695.51,
+      "pl_pct": -8.46,
       "stop": null
     }
   ],
   "recent_trades": [
+    {
+      "date": "2026-12-16 15:22",
+      "side": "SELL",
+      "symbol": "NOC",
+      "qty": 18,
+      "price": 535.02
+    },
     {
       "date": "2026-11-18 09:35",
       "side": "BUY",
@@ -89,6 +88,12 @@
     }
   ],
   "latest_messages": [
+    {
+      "ts": "2026-12-16 16:02 CT",
+      "routine": "market-close",
+      "headline": "Close: equity $93,386 · day +0.02% · SPY +1.10% · alpha -1.09%",
+      "body": "Flat day (+$16) while the market rallied +1.10%, so we lagged. Northrop (NOC) auto-sold on its trailing stop at $535.02 (-1.7%, protecting capital on a fading winner). No buys. Defensive tilt + FERG softness kept us out of the rally. NOC's ~$9.6k freed cash gets swept into the index at tomorrow's open. FERG now ~1.3% above its safety-sell -- watching it."
+    },
     {
       "ts": "2026-12-16 12:05 CT",
       "routine": "midday",

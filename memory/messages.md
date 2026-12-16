@@ -1,3 +1,22 @@
+## 2026-12-16 16:02 CT · market-close
+
+**Close: equity $93,386 · day +0.02% · SPY +1.10% · alpha −1.09% — a flat day for us while the market jumped, so we lagged.**
+
+**What I did**
+I pulled our final numbers at the closing bell. We ended essentially flat — up just $16 on the day. One thing happened automatically: our Northrop Grumman (NOC) position hit its "trailing stop" and sold itself (a trailing stop is a safety net that rises as the stock rises, then sells if the price falls back a set amount — here, 10% off its high). It sold all 18 shares at $535.02. No buys today.
+
+**Why**
+- **Today was a strong "risk-on" day** — investors piled into growth and the S&P 500 (SPY, the whole-market index) rose +1.10%. Our account leans defensive right now (Procter & Gamble, Republic Services), and defensive stocks sit out big rallies. Add Ferguson still slipping and NOC turning into cash mid-rally, and we barely moved: +0.02% vs the market's +1.10%. That gap is our "alpha" (return vs. the market) — today it was −1.09%, meaning we trailed.
+- **NOC's auto-sell is the system working, not a mistake.** It locked in a tiny loss (−1.7%, −$168) rather than let a fading winner keep falling. It was up over +7% a couple weeks ago; the trailing stop protected the capital when it rolled over.
+- **Our real winners held:** PG +16.7% and Republic +10.8% kept the day from being worse.
+
+**What happens next**
+NOC's sale left us with ~$9,600 extra cash that the market closed before I could redeploy. First thing tomorrow I'll sweep that spare cash into the S&P 500 index so it's working again, unless a strong new stock pick earns the slot first. I'm watching Ferguson closely — it's now only ~1.3% above its auto-sell price ($232.61); if it trips, that's an outside interest-rate story, not a company problem, and I'll let the safety net do its job.
+
+**Numbers I care about**
+- Equity $93,386 — flat today (+$16), but down −2.0% this week (we started the week at $95,331). The market is down −1.3% this week too, so we're a touch behind it week-to-date.
+- Cash $20,126 (about 22% of the account) — higher than usual because NOC's sale freed cash I'll put back to work tomorrow.
+- We now hold 3 stocks + the index floor, with two open slots and 0 of our 3 weekly buys used. Patience, not activity.
 ## 2026-12-16 12:05 CT · midday
 
 **Midday: steady, no changes — we're holding all four, and the one thing worth watching (Ferguson) is slipping a little but for an outside reason, not a company problem.**

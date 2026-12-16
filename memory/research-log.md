@@ -1,3 +1,42 @@
+## 2026-12-16 — market-close (Wed; week 12/14–12/18, day 3; 1 SELL = NOC trailing-stop auto-exit; no buys; two open slots)
+
+**Clock gate.** `market_clock.py --slot market-close --wait` → **DUE** (America/New_York 16:02 EST, ~2 min after the 4:00 PM ET bell; winter cron `0 21 * * 1-5`, real ring — NOT an early summer `0 20` alarm), `wait_seconds`=0. `/v2/clock` **is_open=false** (bell rung, next_open Thu 09:30 ET); re-ran with `--clock-is-open false --next-close 2026-12-17T16:00:00-05:00` → "bell has rung, the scorecard can run." `--claim --owner market-close` → **CLAIMED** (2026-12-16); claim pushed HEAD:main before the scorecard. Secrets: 4 required keys non-empty; EQUIBLES empty → skip. Inbox **no Pending**; Astra **no proposals**.
+
+**Closing account (16:02 ET):** equity **$93,386.04** · cash **$20,125.65 (21.55%)** · long_mv $73,260.39 (78.45%) · last_equity (Tue 12/15 close) $93,369.88. Positions at close: FERG 44 (−5.82%, $10,365.08), PG 65 (+16.70%, $11,230.70), RSG 44 (+10.82%, $10,629.52), SPY 59 (−8.46%, $41,035.09). **Exactly 3 open orders** (FERG hard 232.61; PG trail 160.416/hwm 178.24; RSG trail 231.111/hwm 256.79) + SPY 59 unencumbered. NOC exited (see below).
+
+**NOC trailing stop FIRED.** 15:22:36 ET the 10% trailing_stop (floor 536.418) triggered and filled 18 @ **$535.023333** (order b8612a89…). Realized **−$168.24 / −1.72%** (18 × (535.023 − 544.37)); entry 10-23, ~54 days. Mechanical exit — NOC was +7.34% at the 12-03 hard→trailing conversion, rolled over this afternoon, stop locked a small loss vs entry instead of a deeper drawdown. Thesis not broken (fresh ~$245M awards Dec 15) → clean re-entry candidate on a fresh 2-signal + ≥70, not an automatic buy-back. Telegram push SENT (stop-triggered event).
+
+**SPY same-day sweep — NOT run (bell already rung).** Market closed when the close routine fired, so per the close routine rule the sweep is NOT forced at the close; it is handed to the Thu open as a standing action. Cash $20,125.65 sits ~$10.1k above the $10k cushion (~$9.6k is fresh from the NOC exit).
+
+### Day summary (Wed 2026-12-16)
+- **Closing equity:** $93,386.04. **Day P/L: +$16.16 / +0.02%** (essentially FLAT).
+- **SPY day:** 688.52 → 696.11 = **+1.10%**. **Alpha today: −1.09 pp** (lagged a strong up-day).
+- **Week-to-date** (from Fri 12/11 close $95,331.22): book **−2.04%** (−$1,945.18) vs SPY (705.35 → 696.11) **−1.31%** → **WTD alpha −0.73 pp**.
+- **Trades placed:** 1 (NOC trailing-stop auto-sell, −$168.24). 0 buys (0/3 weekly). 0 conversions. 0 sweeps (deferred).
+- **What worked:**
+  - Stops did their job — NOC's trailing stop auto-exited cleanly at 535.02 the moment it rolled over, protecting capital on a name that had given back its gains. Exactly the mechanical discipline the strategy relies on.
+  - Held the line on the open slots — no manufactured ITT buy into a firm/hawkish tape; patience over activity.
+  - The winners held: PG +16.70% and RSG +10.82%, both recently upgraded, kept the book from a worse lag.
+- **What didn't:**
+  - Big up-day lag: book +0.02% vs SPY +1.10%. Defensive tilt (PG/RSG) + FERG weakness + NOC exiting to cash mid-rally meant we barely participated in a broad rally.
+  - FERG slid further to −5.82%, now only ~1.26% above its hard stop (232.61) — rate-sensitive, no company catalyst, pure macro.
+  - NOC's ~$9.6k of proceeds landed in cash too late to redeploy (market closed before a sweep) — cash drag into tomorrow until swept.
+- **Open questions for tomorrow:**
+  - Does FERG test/break 232.61? If so it's macro — let the stop work, don't pre-empt.
+  - Redeploy: two open slots + $20.1k cash. Sweep excess into SPY at the open (standing action) unless a qualifying non-defensive stock buy appears first.
+  - Thu 12/17 jobless claims + MU earnings (semis binary) — risk-on/off swing factor.
+
+**Handoff → next pre-market (Thu 2026-12-17, 7:00 AM ET / 6:00 AM CT):**
+- **Clock gate first:** `market_clock.py --slot pre-market --wait` (winter cron `0 12 * * 1-5`); `/v2/clock` is_open=false → research only. Claim + push before research.
+- **★ FERG — CLOSEST-TO-STOP (~1.26% above hard 232.61 at the close), sev-2 WATCH.** Break = macro, let the stop work, do NOT pre-empt. Re-check 24-hr news; LEN's AMC 12/15 housing read landed with no new adverse signal into today.
+- **★ STANDING ACTION — SPY sweep carried to the Thu OPEN (verbatim):** re-run `scripts/spy_floor.py` on the live book and place the plain SPY market order it prints (no stop, NOT a weekly stock buy) to redeploy the ~$9.6k freed by the NOC exit / excess over the $10k cushion — UNLESS a qualifying conviction stock buy takes that cash first. Could not run today (market closed at the close routine).
+- **★ Two open conviction slots, weekly buys 0/3.** Buyable only on a REAL verified 2-signal + clean non-extended entry + live ≥70, NON-defensive (beta ≥1.0). ITT stays WATCH (stale Nov-4 beat+raise). PANW no chase at ~$440. Do NOT manufacture a signal.
+- **NOC** clean re-entry candidate on a fresh 2-signal + ≥70 — not automatic.
+- **Positions held with stops — do NOT flatten.** Re-verify exactly 3 open orders (FERG hard 232.61; PG/RSG trailing) + SPY (59) unencumbered. Trailing floors ratchet up on new highs.
+- **Daily loss cap:** blocks all new buys (incl. the SPY sweep) if the book turns down >3% intraday.
+
+---
+
 ## 2026-12-16 — market-open (Wed; week 12/14–12/18, day 3; NO TRADES, open slot carried)
 
 **Clock gate.** `market_clock.py --slot market-open --wait` → **DUE** (America/New_York 09:32 EST, 2.56 min into the 9:30 AM window; winter cron `30 14 * * 1-5`, real ring), `wait_seconds`=0. `/v2/clock` **is_open=true** (next_close 16:00 ET). `--claim --owner market-open` → **CLAIMED** (2026-12-16); claim pushed HEAD:main before any order. Secrets: 4 required keys non-empty; EQUIBLES empty → filing screen skipped. Inbox **no Pending**; Astra **no proposals**. Tight slot → no full fan-out (per strategy: fan-out not required in open/midday/close); targeted live verification only.
