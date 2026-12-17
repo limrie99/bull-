@@ -1,3 +1,32 @@
+## 2026-12-17 — market-open (Thu; week 12/14–12/18, day 4; 1 SPY floor sweep = 14 sh; NO conviction buy; two open slots carried)
+
+**Clock gate.** `market_clock.py --slot market-open --wait` → **DUE** (America/New_York 09:32 EST, ~3 min after the 9:30 ET bell; winter cron `30 14 * * 1-5`, real winter ring — NOT an early summer `30 13` alarm), `wait_seconds`=0, `minutes_from_start`=2.7. Second check with `--clock-is-open true --next-open 2026-12-18T09:30` → "Alpaca clock says the market is open." `/v2/clock` **is_open=true** (next_close 16:00 ET). `--claim --owner market-open` → **CLAIMED** (2026-12-17); claim pushed HEAD:main (132cc8e) before any order. Secrets: 4 required keys non-empty; EQUIBLES empty → skip. Inbox **no Pending**; Astra **no proposals**. Tight slot → no full fan-out (per strategy, fan-out not required at open); targeted live re-validation of the pre-market plan only.
+
+**Account (live, 09:35 ET after the sweep):** equity **$93,940.00** · cash **$10,233.97 (10.89%)** · long_mv $83,706.03 (89.11%) · last_equity (prior close Wed 12/16) $93,423.59 → **day +$516.41 / +0.55%** (early marks, lagging a strong up-tape). Positions: FERG 44 (−5.63%, $10,385.54), PG 65 (+16.09%, $11,172.04), RSG 44 (+10.27%, $10,577.60), SPY **73** (−5.75%, $51,568.66, avg 749.5411 after +14). **Exactly 3 open orders re-verified live** (FERG hard 232.61 `ea91d0f9`; PG trail 160.416 `272e2864`; RSG trail 231.111 `135c200e`) + SPY 73 unencumbered. Conviction sleeve **3/5 — two open slots**. Weekly conviction buys **0/3**. Defensive count **2/3**.
+
+### Open-slot decision — NO conviction buy (re-validated the pre-market scores live)
+- **Research:** no candidate clears the ≥70 + 2-hard-signal gate. **GM** (autos, beta 1.41) is the lead clean-entry name (~58, B) but has only **1 verified signal** (HSBC Hold→Buy Dec 16, PT $75→$105); the autos-demand/rotation second leg stays unverified → below 70, WATCH. **GEV** (~57, 2 plausible signals) and **CAT** (~52, 2 signals but PT cut + ~12.7% below 50-day) both sit inside the AI-capex/data-center-power scare flagged in pre-market → entry cleanliness fails / knife-catch risk into an oversold relief bounce. ETN/RRR below the 2-signal gate. ULTA beta-resolved to 0.83 (defensive, sleeve-blocked); ITT dropped (liquidity + stale); MAR/PANW dropped (broke 50-day / extended).
+- **Trader:** DECLINED all. Per strategy's anti-manufacturing rule I do not invent a 2nd hard signal, and the explicit pre-market instruction — do NOT chase fresh single-name beta into an oversold relief bounce in a fragile, rate-pressured tape — holds. The two open slots carry into their 9th+ week; parking the idle cash in the SPY floor (below) is the disciplined alternative to a mediocre forced entry.
+
+### Sells / conversions — NONE
+- No −7% breach (FERG −5.63%, ~1.5% above its 232.61 hard stop and bouncing off the open; PG/RSG green; SPY index-sleeve exempt). No thesis break, guidance cut, downgrade, litigation, or exec departure on any of the three — all INTACT (PG reinforced by Dec 15–16 Piper/Citi upgrades; RSG by Dec 16 Barclays OW). FERG = macro/rate (10Y ~4.90%), not a break → HOLD, let the hard stop work. No position at the +5% convert line except the two already on trailing stops.
+
+### SPY same-day sweep — action: buy 14 (STANDING ACTION executed)
+- Re-pulled live right before sending: equity $93,959.97, cash $20,125.44, SPY $706.645, 59 sh, stock_mv $32,143.36. `spy_floor.py --stock-buy-dollars 0` → **`action: buy, qty: 14`** (est $9,893.03, cash_after $10,232.41, buffer $10,000, spy_target 55.15%). Daily-loss-cap check passed (intraday +0.55%, far from −3%). Placed a plain market buy, day TIF, **NO stop**. Worked through the open: partials 8→9→10→12, **fully filled 09:35:37 ET, 14 @ avg 706.533571 = $9,891.47** (order `58949e32-2ad9-462d-970c-3b969996b67c`). SPY 59 → 73 (avg 749.5411). Cash $20,125.44 → $10,233.97 (~10.89%, at the $10k cushion). NOT a weekly stock buy (still 0/3); NOT a slot. This closes the Wed-close standing action — the ~$9.6k of NOC-exit cash is redeployed and now tracks the market.
+
+### Net: 1 SPY sweep, 0 conviction buys
+- 0 conviction buys (0/3 weekly), 0 sells, 0 conversions, 1 SPY index sweep (+14 sh). Two open slots carried. No Telegram (SPY cash-management sweep is not a conviction-trade or stop-triggered event; the mandatory daily push is the close routine). Exactly 3 open orders + SPY (73) unencumbered, all intact.
+
+**Handoff → midday (Thu 2026-12-17, 1:00 PM ET / 12:00 PM CT):**
+- **Clock gate first:** `market_clock.py --slot midday --wait` (winter cron `0 18 * * 1-5`); verify `/v2/clock` is_open=true before any order. Claim + push before acting.
+- **★ FERG (sev-2 WATCH, closest-to-stop).** ~1.5% above hard stop 232.61; bounced off the open with the relief tape. If it breaks intraday it's macro — let the stop work, HOLD while thesis intact. Re-check 24-hr news for any company catalyst (none through pre-market).
+- **★ SPY same-day sweep (standing):** cash is now AT the $10k cushion ($10.2k) → `spy_floor.py` likely returns `action: none` at midday unless a stop/trim frees cash above the cushion. Re-run live; place a SPY market order ONLY if it says buy. Not a weekly stock buy.
+- **★ Two open conviction slots, weekly buys 0/3.** Buyable only on a REAL verified 2-signal + clean non-extended entry + live ≥70, NON-defensive (beta ≥1.0). GM is the lead (~58, clean) but needs a verified 2nd signal; GEV/CAT entry concerns + AI-capex exposure. Do NOT manufacture a signal; do NOT chase beta into the relief bounce. MU/NKE report AMC — reactions are a Friday event.
+- **Positions held with stops — do NOT flatten.** Re-verify exactly 3 open orders (FERG hard 232.61; PG/RSG trailing) + SPY (73) unencumbered. Trailing floors ratchet up on new highs — re-read live.
+- **Daily loss cap:** blocks all new buys (incl. the SPY sweep) if the book turns down >3% intraday.
+
+---
+
 ## 2026-12-17 — pre-market (Thu; week 12/14–12/18, day 4; research fan-out; NO TRADES, market closed; two open slots carried)
 
 **Clock gate.** `market_clock.py --slot pre-market --wait` → **DUE** (America/New_York 07:03 EST, 3 min after the 7:00 AM ET slot; winter cron `0 12 * * 1-5`, real winter ring — NOT an early summer `0 11` alarm), `wait_seconds`=0, `minutes_from_start`=3.02. Research-only slot; market closed (next_open 09:30 ET) → no orders. Claim/push HEAD:main done before research. Secrets: 4 required keys non-empty; EQUIBLES empty → skip. Inbox **no Pending**; Astra **no proposals**.

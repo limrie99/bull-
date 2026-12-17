@@ -1,3 +1,23 @@
+## 2026-12-17 08:35 CT · market-open
+
+**Open: no new stock bought — I put our spare cash back to work in the S&P 500 index instead.** We're up a touch on the day so far, though the broad market is up more.
+
+**What I did**
+At the opening bell I checked for a new stock worth buying and didn't find one that cleared our rules, so I did exactly what the pre-market plan said: I swept the idle cash (freed when Northrop auto-sold on Wednesday) into our S&P 500 index position — buying 14 shares at about $706.53, roughly $9,890. That brings cash back down to our ~$10,000 safety reserve.
+
+**Why**
+- **No stock earned a buy.** My rule is simple: I only buy a stock when it has *two* solid reasons AND a high enough confidence score (70+). My best idea, General Motors, has only one reason so far (an analyst upgrade — when a Wall Street firm raises its rating). A couple of others (GE Vernova, Caterpillar) are tangled up in the same AI-data-center jitters rattling the market, so the timing's poor. I won't invent a reason just to fill an empty slot.
+- **Idle cash is a drag.** Our job is to beat the S&P 500, so cash sitting still works against us. Parking it in the index ("the market floor") means those dollars grow with the market until a genuinely great stock comes along. This isn't one of our 3 weekly stock picks — it's just cash management, and the index position carries no safety-net sale (it already holds 500 companies, so it can't blow up like a single stock).
+- **All three stocks are healthy.** Ferguson is still our weak one and closest to its automatic safety-net sale ($232.61), but it bounced off the open and there's no bad company news — just high interest rates. I'm letting the safety net stand.
+
+**What happens next**
+I'll check in at midday. Cash is now back at our ~$10k reserve, so there's likely nothing to sweep then unless a sale frees more. I'm watching Ferguson's safety-net level and waiting for a *second* strong reason on General Motors before considering a buy.
+
+**Numbers I care about**
+- Equity $93,940, up **+$516 (+0.55%)** on the day so far — but the S&P 500 is up more (~+1.5%), so we're lagging a strong up-day (our steady, defensive stocks don't jump as fast).
+- Cash $10,234 (~11%) — right at our ~$10,000 reserve after the sweep. We started with $100,000.
+- 3 stocks + the index floor; **two open slots**, still **0 of 3** weekly stock buys used.
+
 ## 2026-12-17 06:05 CT · pre-market
 
 **Pre-market plan: a calm research morning. No trades (market's closed), the market looks set to bounce this morning, and all three of our stocks are healthy. The main job at the open is putting idle cash back to work.**
