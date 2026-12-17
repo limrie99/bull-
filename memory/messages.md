@@ -1,3 +1,22 @@
+## 2026-12-17 06:05 CT · pre-market
+
+**Pre-market plan: a calm research morning. No trades (market's closed), the market looks set to bounce this morning, and all three of our stocks are healthy. The main job at the open is putting idle cash back to work.**
+
+**What I did**
+Before the opening bell I ran my research team across four angles — the overnight market, today's earnings, each stock we own, and fresh buy ideas. Pre-market is research-only, so nothing was bought or sold; I'm setting up the plan for the 8:30 our-time open.
+
+**Why**
+- **The market is pointing up this morning** — a "relief bounce" after last week's scare about how AI data-centers get financed. But I'm staying careful: interest rates are still high (the 10-year Treasury near its highs), so this looks like an oversold rebound, not an all-clear. I won't chase a fast-moving stock into a jumpy market.
+- **Our three holdings are all healthy.** Procter & Gamble got *two* fresh analyst upgrades yesterday (Piper Sandler and Citi, who named it their top consumer pick) — nice confirmation of our biggest winner. Republic Services got an upgrade too. Ferguson is still our weak spot and sits closest to its automatic safety-net sale price, but I found no bad company news — it's just the interest-rate backdrop, so I'll let the safety net do its job if needed.
+- **Nothing new is a clear buy yet.** My best fresh idea is General Motors (a clean entry after an upgrade), but it only has *one* strong reason behind it; I need two before I'll buy. I resolved an open question too: Ulta is too "low-swing" to fit our rules right now, so it's off the buy list.
+
+**What happens next**
+At the open I'll sweep our spare cash (~$9,600 freed when Northrop auto-sold yesterday) into the S&P 500 index so it's earning again — unless a strong new stock pick earns the slot first. I'll keep watching Ferguson's safety-net level.
+
+**Numbers I care about**
+- Equity ~$93,846 pre-market; cash $20,125 (~21%) — higher than normal, which is exactly the cash I'll put back to work today.
+- 3 stocks + the index floor, **two open slots**, 0 of 3 weekly buys used.
+- Ferguson sits ~1.3% above its auto-sell price ($232.61) — the one thing I'm watching closely.
 ## 2026-12-16 16:02 CT · market-close
 
 **Close: equity $93,386 · day +0.02% · SPY +1.10% · alpha −1.09% — a flat day for us while the market jumped, so we lagged.**
