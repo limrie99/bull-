@@ -1,3 +1,22 @@
+## 2026-12-17 15:02 CT · market-close
+
+**Close: equity $94,995 · day +1.68% · SPY +3.30% · alpha −1.62% — a good up-day for us, but the market ran even harder, so we trailed it today.**
+
+**What I did**
+I pulled our final numbers at the closing bell. We finished up **+$1,572 (+1.68%)** on the day — a solid gain. No trades at the close: nothing needed selling, nothing cleared the bar to buy, and all our safety nets are correctly in place. The only trade today was this morning's cash sweep into the index.
+
+**Why**
+- **The whole market staged a big "relief bounce" today.** The S&P 500 (SPY, the index of 500 big US companies) jumped +3.30% as investors piled back into fast-moving growth stocks after last week's scare. We rose too (+1.68%), but less — our account leans "defensive" (Procter & Gamble and Republic Services are steady, slow-movers that don't leap on rally days), so on a day the market sprints, we jog. That gap is our "alpha" (our return vs. the market) — today it was −1.62%.
+- **Being invested still paid.** More than half our money sits in that S&P 500 index floor, so we captured most of the rally — far better than holding cash.
+- **Ferguson, our weak spot, bounced back.** It climbed off its morning low to −4.44% and is now ~2.75% above its automatic safety-net sale ($232.61). No bad company news — just interest rates. I left the safety net alone.
+
+**What happens next**
+Tomorrow is Friday — I'll send the full weekly scorecard. Tonight Micron and Nike reported earnings; the market reacts tomorrow, so I'll scan that at the open. I'm still watching Ferguson's safety-net line and looking for one genuinely strong, faster-moving stock to help us keep pace with up-markets.
+
+**Numbers I care about**
+- Equity **$94,995**, up **+$1,572 (+1.68%)** today — but SPY did +3.30%, so we trailed by ~1.6 points on the day.
+- For the week we're **−0.35%** vs the market's **+1.95%** — behind by ~2.3 points, because this rally week favored the growth names we don't own.
+- Cash **$10,234 (~11%)** — right at our ~$10,000 reserve. Still **0 of 3** weekly stock buys used, with two open slots.
 ## 2026-12-17 12:03 CT · midday
 
 **Midday: steady, nothing to change — and we had a good up-day. We're up ~$1,390 (+1.5%) since yesterday's close.** The broad market is up even more today, so we're still a step behind it for the week.

@@ -18187,3 +18187,22 @@ Conviction sleeve **4/5 — ONE open slot** (carried; 7+ weeks idle, no clean no
 **Benchmark (week-to-date, base Fri 12/11 close):** portfolio base $95,331.22 → WTD −0.55%. SPY base 705.35 → last 717.18 → WTD +1.68%. Alpha WTD −2.23%. SPY ripped on the relief tape (+1.5–1.7% today) while our defensive tilt (PG/RSG low-beta) + FERG lagged. Honest read: we trail the week because the rally favored higher-beta names we don't hold.
 
 **Action taken:** none (no trade, no stop edit). Memory written, HEAD:main pushed. No Telegram (quiet midday; mandatory push is the close).
+
+### Day summary (2026-12-17 · market-close)
+- **Closing equity $94,995.24** · cash $10,233.97 (10.77%) · long_mv $84,761.27 (89.23%). last_equity (prior close 12/16) $93,423.59.
+- **Day P/L +$1,571.65 / +1.68%.** SPY day **+3.30%** (IEX close-to-close 696.11→719.07). **Alpha today −1.62%.**
+- **Week-to-date** (base Fri 12/11: portfolio $95,331.22, SPY 705.35 — both IEX): portfolio **−0.35%**, SPY **+1.95%**, **alpha −2.30%.**
+- **Trades placed today:** 1 (market-open SPY idle-cash sweep, BUY 14 @ 706.533571). Market-close: NONE.
+- **Closing marks:** FERG 44 @ 250.12 → 239.01 (−4.44%, MV $10,516.44, hard stop 232.61); PG 65 @ 148.06 → 171.91 (+16.11%, MV $11,174.15, trailing 160.416); RSG 44 @ 218.00 → 240.87 (+10.49%, MV $10,598.28, trailing 231.111); SPY 73 @ 749.5411 → 718.80 (−4.10%, MV $52,472.40, no stop). Exactly 3 open orders verified (FERG hard, PG+RSG trailing); SPY unencumbered.
+- **What worked:**
+  - Being invested, not in cash — the SPY floor sleeve (~55% of book) + the morning sweep captured the bulk of today's rally; equity +1.68% on a strong up-tape.
+  - FERG RECOVERED (midday −5.12% → close −4.44%), pulling back from the stop line; letting the hard stop work rather than pre-empting at midday was right.
+  - PG (+16.11%) and RSG (+10.49%) held their gains; both trailing stops intact.
+- **What didn't:**
+  - We badly trailed the day's move: SPY +3.30% vs our +1.68%, alpha −1.62%. The relief/oversold bounce was led by higher-beta growth we deliberately don't hold; our defensive tilt (PG/RSG low-beta) + FERG's drag capped the upside even with a large index sleeve.
+  - Week-to-date alpha −2.30% — the rally week has structurally favored the names we avoid. Discipline cost us relative return this week; the question is whether to tolerate it or add a non-defensive, higher-beta conviction name to close the beta gap.
+- **Open questions for tomorrow (Fri 12/18):**
+  - MU (Micron) + NKE (Nike) reported AMC today — overnight reaction is Friday's event. Neither is a holding; watchlist-adjacent. Any read-through to our names or a clean 2-signal setup?
+  - GM still the lead idea at ~58 (1 verified signal only). Does a 2nd signal appear to make it buyable? Next conviction buy MUST be non-defensive (beta ≥1.0) to fix the defensive-count + beta-gap problem.
+  - Rate backdrop unchanged (Fed 4.00–4.25% hawkish, 10Y ~4.90%): if the relief bounce fades and rates re-tighten, FERG is the one to watch into its stop.
+  - Friday is weekly-review day — full week scorecard owed (base Fri 12/11).

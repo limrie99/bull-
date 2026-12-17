@@ -1,45 +1,45 @@
 {
-  "last_update": "2026-12-17 12:03 CT",
-  "last_routine": "midday",
+  "last_update": "2026-12-17 15:02 CT",
+  "last_routine": "market-close",
   "mode": "paper",
-  "equity": 94810.53,
+  "equity": 94995.24,
   "cash": 10233.97,
-  "day_pl": 1386.94,
-  "day_pl_pct": 1.48,
-  "week_pl_pct": -0.55,
-  "spy_week_pct": 1.68,
-  "alpha_week_pct": -2.23,
+  "day_pl": 1571.65,
+  "day_pl_pct": 1.68,
+  "week_pl_pct": -0.35,
+  "spy_week_pct": 1.95,
+  "alpha_week_pct": -2.30,
   "positions": [
     {
       "symbol": "FERG",
       "qty": 44,
       "avg_cost": 250.12,
-      "current": 237.31,
-      "pl_pct": -5.12,
+      "current": 239.01,
+      "pl_pct": -4.44,
       "stop": 232.61
     },
     {
       "symbol": "PG",
       "qty": 65,
       "avg_cost": 148.06,
-      "current": 171.74,
-      "pl_pct": 15.99,
+      "current": 171.91,
+      "pl_pct": 16.11,
       "stop": 160.416
     },
     {
       "symbol": "RSG",
       "qty": 44,
       "avg_cost": 218.0,
-      "current": 241.21,
-      "pl_pct": 10.65,
+      "current": 240.87,
+      "pl_pct": 10.49,
       "stop": 231.111
     },
     {
       "symbol": "SPY",
       "qty": 73,
       "avg_cost": 749.5411,
-      "current": 717.18,
-      "pl_pct": -4.32,
+      "current": 718.80,
+      "pl_pct": -4.10,
       "stop": null
     }
   ],
@@ -96,6 +96,12 @@
   ],
   "latest_messages": [
     {
+      "ts": "2026-12-17 15:02 CT",
+      "routine": "market-close",
+      "headline": "Close · equity $94,995 · day +1.68% · SPY +3.30% · alpha −1.62%",
+      "body": "Good up-day (+$1,572) but the market's relief bounce ran harder, so we trailed it today and are −0.35% vs SPY +1.95% on the week. No trades at the close; all safety nets in place. Ferguson bounced off its low. Still 0 of 3 weekly buys, two open slots. Friday brings the weekly scorecard plus Micron/Nike earnings reactions."
+    },
+    {
       "ts": "2026-12-17 12:03 CT",
       "routine": "midday",
       "headline": "Midday steady · day +$1,387 (+1.5%) · no trades · trailing SPY on the week",
@@ -136,12 +142,6 @@
       "routine": "pre-market",
       "headline": "Pre-market · research morning, no trades",
       "body": "Scanned overnight news, earnings, holdings, and ideas. Nothing actionable pre-bell."
-    },
-    {
-      "ts": "2026-12-15 15:02 CT",
-      "routine": "market-close",
-      "headline": "Close · defensive tilt held up on a soft tape",
-      "body": "Quiet day; PG and RSG steady, Ferguson the laggard. No trades."
     }
   ]
 }
