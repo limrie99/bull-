@@ -18155,3 +18155,35 @@ Conviction sleeve **4/5 — ONE open slot** (carried; 7+ weeks idle, no clean no
 - SPY same-day sweep (standing): re-run `spy_floor.py`; SPY market order only if a stop/trim freed cash above the $10k cushion while open. Not a weekly stock buy.
 - Positions held with stops — do NOT flatten. Re-verify exactly 4 open orders + SPY (59) unencumbered. Trailing floors ratchet up on new highs.
 - Daily loss cap blocks all new buys (incl. SPY sweep) if the book turns down >3% intraday.
+
+---
+
+## 2026-12-17 13:03 ET (12:03 CT) · MIDDAY
+
+**Clock gate:** `market_clock.py --slot midday --wait` → status DUE, wait_seconds 0, now_new_york 2026-12-17 13:03 EST, 3.1 min after bell-time (winter cron `0 18 * * 1-5`, real winter ring). `/v2/clock` is_open=true, next_close 16:00 ET. `--claim --owner midday` → CLAIMED (2026-12-17). Pushed HEAD:main (6c682c6..089c43b) before any read of live book / any order. 4 required keys non-empty; EQUIBLES empty → skip. Inbox: no Pending. Astra: no proposals.
+
+**Live account (13:03 ET):** equity $94,810.53; cash $10,233.97 (10.79%); long_mv $84,576.56; last_equity (12/16 close) $93,423.59 → day +$1,386.94 / +1.48%. status ACTIVE, trading_blocked false.
+
+**Positions / marks:**
+- FERG 44 @ 250.12, last 237.31, −5.12%, MV $10,441.64. Hard stop 232.61 (~2.0% above). Improved off the open low (−5.63%→−5.12%).
+- PG 65 @ 148.06, last 171.74, +15.99%, MV $11,163.10. Trailing floor 160.416 (hwm 178.24).
+- RSG 44 @ 218.00, last 241.21, +10.65%, MV $10,613.24. Trailing floor 231.111 (hwm 256.79).
+- SPY 73 @ 749.5411, last 717.18, −4.32%, MV $52,354.14. No stop (index sleeve).
+
+**Open orders (live, exactly 3):** FERG stop 232.61 (`ea91d0f9…`); PG trailing_stop 10% floor 160.416 hwm 178.24 (`272e2864…`); RSG trailing_stop 10% floor 231.111 hwm 256.79 (`135c200e…`). SPY unencumbered. No new highs on PG/RSG since open → floors unchanged.
+
+**Risk voice:**
+- (a) −7% un-stopped? NO. FERG −5.12% above its hard stop; SPY −4.32% exempt (index sleeve). 
+- (b) +5% hard→trailing convert? NO. FERG (only hard stop) at −5.12%, far below +5% convert line $262.63. PG/RSG already trailing.
+- (c) Daily loss cap? NOT triggered — book +1.48% on the day. Buys/sweeps allowed.
+- (d) Sell signals? NONE — no breach, thesis break, guidance cut, downgrade, litigation, exec departure.
+
+**Research voice — FERG re-check (sev-2 WATCH, closest-to-stop):** Perplexity (sonar) query on last-6h company-specific news → NO downgrade, guidance cut, litigation, or exec departure; weakness consistent with macro/rate (bond-yield/Fed) trading; FERG modestly higher intraday ~$237.40. Thesis INTACT. Let the hard stop work; do not pre-empt.
+
+**Trader voice — SPY sweep:** `spy_floor.py --equity 94810.53 --cash 10233.97 --spy-price 717.18 --spy-shares 73 --stock-market-value 32217.98` → action: none ("Cash is already within one SPY share of the cushion. Nothing to sweep."). buffer 10000.0, spy_target_pct 55.47. No order.
+
+**Trader voice — new buys:** Midday gate = NO new buys absent a high-conviction breaking catalyst. None appeared. GM still lead idea (~58, clean entry, only 1 verified signal — HSBC Buy 12/16 — needs a 2nd). GEV/CAT entry/AI-capex concerns unchanged. MU+NKE report AMC today → reaction is a FRIDAY event, not front-run. Did NOT manufacture a signal; did NOT chase beta into the relief bounce. Weekly stock buys remain 0/3; conviction sleeve 3/5 (two open slots).
+
+**Benchmark (week-to-date, base Fri 12/11 close):** portfolio base $95,331.22 → WTD −0.55%. SPY base 705.35 → last 717.18 → WTD +1.68%. Alpha WTD −2.23%. SPY ripped on the relief tape (+1.5–1.7% today) while our defensive tilt (PG/RSG low-beta) + FERG lagged. Honest read: we trail the week because the rally favored higher-beta names we don't hold.
+
+**Action taken:** none (no trade, no stop edit). Memory written, HEAD:main pushed. No Telegram (quiet midday; mandatory push is the close).

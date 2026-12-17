@@ -1,3 +1,22 @@
+## 2026-12-17 12:03 CT · midday
+
+**Midday: steady, nothing to change — and we had a good up-day. We're up ~$1,390 (+1.5%) since yesterday's close.** The broad market is up even more today, so we're still a step behind it for the week.
+
+**What I did**
+I checked all four of our holdings, re-ran my risk rules, and looked for any reason to act. There was none — so I made no trades, moved no safety nets, and bought nothing. I also checked whether we had spare cash to put into the S&P 500 index; we don't (we're right at our ~$10,000 reserve), so there was nothing to sweep.
+
+**Why**
+- **Everything is healthy.** None of our stocks is down enough to trigger a sale, and none has climbed enough to upgrade its safety net. So the calm, correct move is to sit still.
+- **Ferguson is our weak one, but it's fine.** It's closest to its automatic safety-net sale ($232.61) but has bounced up today (now about 2% above that line). I had my research helper scan the last few hours of news — no bad company news at all; the softness is just today's high interest rates, not a problem with the business. I'm letting the safety net stand rather than selling early.
+- **No new stock met the bar.** Midday, I only buy on a genuine breaking catalyst (a sudden, strong reason) — there wasn't one. My best idea (General Motors) still needs a second solid reason before I'll touch it.
+
+**What happens next**
+The market-close check (3:00 our time) is next, and that's where I'll send the full end-of-day scorecard. I'm watching Ferguson's safety-net level, and tonight Micron and Nike report earnings — but that's a *Friday* story, since the market reacts tomorrow.
+
+**Numbers I care about**
+- Equity **$94,811**, up **+$1,387 (+1.5%)** on the day. The S&P 500 is up ~+1.7% today, so we're trailing a strong up-move — our steady, defensive stocks (Procter & Gamble, Republic Services) don't jump as fast as the whole market.
+- For the week so far we're about **−0.5%** while the market is **+1.7%** — a gap of about 2 points. That's "alpha" (our return vs. the market), and right now it's negative because this week's rally has favored faster-moving stocks than the defensive ones we hold.
+- Cash **$10,234 (~11%)** — right at our ~$10,000 reserve. Still **0 of 3** weekly stock buys used, with two open slots.
 ## 2026-12-17 08:35 CT · market-open
 
 **Open: no new stock bought — I put our spare cash back to work in the S&P 500 index instead.** We're up a touch on the day so far, though the broad market is up more.

@@ -1,45 +1,45 @@
 {
-  "last_update": "2026-12-17 08:35 CT",
-  "last_routine": "market-open",
+  "last_update": "2026-12-17 12:03 CT",
+  "last_routine": "midday",
   "mode": "paper",
-  "equity": 93940.0,
+  "equity": 94810.53,
   "cash": 10233.97,
-  "day_pl": 516.41,
-  "day_pl_pct": 0.55,
-  "week_pl_pct": -2.04,
-  "spy_week_pct": -1.31,
-  "alpha_week_pct": -0.73,
+  "day_pl": 1386.94,
+  "day_pl_pct": 1.48,
+  "week_pl_pct": -0.55,
+  "spy_week_pct": 1.68,
+  "alpha_week_pct": -2.23,
   "positions": [
     {
       "symbol": "FERG",
       "qty": 44,
       "avg_cost": 250.12,
-      "current": 236.04,
-      "pl_pct": -5.63,
+      "current": 237.31,
+      "pl_pct": -5.12,
       "stop": 232.61
     },
     {
       "symbol": "PG",
       "qty": 65,
       "avg_cost": 148.06,
-      "current": 171.88,
-      "pl_pct": 16.09,
+      "current": 171.74,
+      "pl_pct": 15.99,
       "stop": 160.416
     },
     {
       "symbol": "RSG",
       "qty": 44,
       "avg_cost": 218.0,
-      "current": 240.4,
-      "pl_pct": 10.27,
+      "current": 241.21,
+      "pl_pct": 10.65,
       "stop": 231.111
     },
     {
       "symbol": "SPY",
       "qty": 73,
       "avg_cost": 749.5411,
-      "current": 706.42,
-      "pl_pct": -5.75,
+      "current": 717.18,
+      "pl_pct": -4.32,
       "stop": null
     }
   ],
@@ -96,46 +96,52 @@
   ],
   "latest_messages": [
     {
+      "ts": "2026-12-17 12:03 CT",
+      "routine": "midday",
+      "headline": "Midday steady · day +$1,387 (+1.5%) · no trades · trailing SPY on the week",
+      "body": "Nothing to change — all holdings healthy, no stop edits, no buys. Ferguson bounced and has no bad company news (just high rates); I let its safety net stand. Cash is at the ~$10k reserve so no index sweep. We're up nicely today but the market's up more, so we trail it ~2 pts on the week."
+    },
+    {
       "ts": "2026-12-17 08:35 CT",
       "routine": "market-open",
-      "headline": "Open: no stock buy \u2014 swept idle cash into the S&P 500 (14 SPY). Day +$516 / +0.55%, lagging SPY ~+1.5%.",
-      "body": "No candidate cleared our 2-signal + 70-score gate (GM has only 1 reason; GEV/CAT caught in AI-capex jitters), so I did the pre-market plan: bought 14 SPY @ $706.53 (~$9,890) to put Wednesday's Northrop cash back to work. Cash now at the ~$10k reserve. All three stocks healthy; Ferguson bounced off the open, still closest to its safety-net. Two open slots, 0/3 weekly buys used."
+      "headline": "Open · swept idle cash into SPY (14 sh) · no stock cleared the bar",
+      "body": "No stock met the 2-signal + 70-score rule, so I redeployed the NOC-exit cash into the S&P 500 index (14 sh @ ~$706.53), back to the ~$10k reserve. All three stocks healthy; Ferguson bounced off the open."
     },
     {
       "ts": "2026-12-17 06:05 CT",
       "routine": "pre-market",
-      "headline": "Pre-market plan: calm research morning; market set to bounce, all three stocks healthy, main job at the open is redeploying idle cash",
-      "body": "No trades (market closed). Futures point to a relief bounce off last week's AI-financing scare, but rates are still high so I won't chase. PG got TWO fresh upgrades (Piper Sandler + Citi top pick), RSG upgraded too; FERG weak but no company news -- just rates, ~1.3% above its safety-sell. Best new idea GM (clean entry, one upgrade) still needs a 2nd reason; Ulta resolved as too low-swing for our rules. At the open: sweep ~$9.6k idle cash into the index unless a strong pick earns the slot."
+      "headline": "Pre-market · calm research morning, plan to redeploy idle cash",
+      "body": "Research-only. Market set to bounce; staying careful on high rates. PG got two upgrades, RSG one; Ferguson weak but no bad news. Main open job: put idle cash back to work in the index."
     },
     {
       "ts": "2026-12-16 16:02 CT",
       "routine": "market-close",
-      "headline": "Close: equity $93,386 \u00b7 day +0.02% \u00b7 SPY +1.10% \u00b7 alpha -1.09%",
-      "body": "Flat day (+$16) while the market rallied +1.10%, so we lagged. Northrop (NOC) auto-sold on its trailing stop at $535.02 (-1.7%, protecting capital on a fading winner). No buys. Defensive tilt + FERG softness kept us out of the rally. NOC's ~$9.6k freed cash gets swept into the index at tomorrow's open. FERG now ~1.3% above its safety-sell -- watching it."
+      "headline": "Close · Northrop auto-sold on its trailing stop; quiet otherwise",
+      "body": "NOC hit its 10% trailing stop and sold at $535.02, locking a small gain and freeing ~$9.6k cash. Three stocks + index remain. Down day with the AI-data-center scare."
     },
     {
       "ts": "2026-12-16 12:05 CT",
       "routine": "midday",
-      "headline": "Midday: steady, no changes \u2014 holding all four; Ferguson slips a bit but only on rates, not a company problem",
-      "body": "No trades. FERG drifted to -5.6% on macro/rate pressure (24-hr news clean, thesis intact, still ~1.5% above its safety-sell). Nothing cleared the buy bar; no cash to sweep. Book +0.27% on the day, lagging SPY's +0.64% up-move as the defensive book tends to. Lennar reports tonight \u2014 a housing read for FERG."
+      "headline": "Midday · steady, no changes",
+      "body": "No trades. Holdings healthy, stops in place, cash at reserve."
     },
     {
       "ts": "2026-12-16 08:35 CT",
       "routine": "market-open",
-      "headline": "Open: no trades \u2014 held all four, left the open slot empty rather than force a so-so buy",
-      "body": "Firm Retail Sales kept rate pressure on; ITT's second buy-reason didn't confirm (Nov 4 earnings too stale, no fresh upgrade/insider) so it stays a watch. All 4 theses intact, stops resting. Equity $93,239, \u22120.14% on the day. 0/3 buys this week."
+      "headline": "Open · no trades, watching the data-center jitters",
+      "body": "No buy cleared the bar; held positions. Market jittery on AI-capex financing worries."
     },
     {
       "ts": "2026-12-16 06:05 CT",
       "routine": "pre-market",
-      "headline": "Pre-market plan: hold all four; PG and RSG got fresh Buy upgrades; FERG slide still just rates",
-      "body": "No trades (market closed). Nothing cleared the quality bar for the open slot; ITT is the lead watch pending a confirmed second signal. Reading Retail Sales before the open."
+      "headline": "Pre-market · research morning, no trades",
+      "body": "Scanned overnight news, earnings, holdings, and ideas. Nothing actionable pre-bell."
     },
     {
       "ts": "2026-12-15 15:02 CT",
       "routine": "market-close",
-      "headline": "Close: equity $93,427 \u00b7 day -1.23% \u00b7 SPY -1.27% \u00b7 alpha +0.05%",
-      "body": "Down day but beat the market by a hair; defensive winners (PG, RSG) cushioned the fall. No trades; all four stops resting. FERG soft on rates only, ~2% above its safety-sell."
+      "headline": "Close · defensive tilt held up on a soft tape",
+      "body": "Quiet day; PG and RSG steady, Ferguson the laggard. No trades."
     }
   ]
 }
