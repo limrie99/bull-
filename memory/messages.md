@@ -1,3 +1,20 @@
+## 2026-12-18 06:05 CT · pre-market
+
+**Pre-market plan — calm, and our defensive mix is well-placed for a jittery, high-rate day.**
+
+**What I did**
+Research only — the market's still closed, so no trades. I sent my team of research helpers out in parallel to scan overnight news, earnings, our holdings, and fresh buy ideas, then pulled it into one plan for the 8:30 CT open.
+
+**Why**
+Yesterday's big bounce is cooling off this morning — stock futures (bets on where prices open) are slightly lower, led down by tech after Micron's results disappointed. Interest rates are still high (the 10-year Treasury yield near 4.97%) and traders now see an ~87% chance of a January rate hike, which keeps pressure on rate-sensitive names. The good news: the weakness is in the tech/chip stocks we *don't* own, while our steadier holdings (Procter & Gamble, Republic Services, plus our index fund) tend to hold up better on days like this. All three of our stocks are healthy — Ferguson actually *raised* its own sales forecast, so its recent softness is just about high rates, not the business.
+
+**What happens next**
+At the open I'll look hard at one new idea — **Eaton (ETN)**, an electrical-equipment maker riding the data-center power boom. It's the first non-defensive name in weeks that may clear our strict buy test (2 strong signals + a conviction score of 70+). I'll only buy if it still checks out live and isn't overpriced.
+
+**Numbers I care about**
+- Equity ~$94,794 pre-market; cash $10,234 (~10.8%, right at our safety reserve)
+- Still 0 of 3 weekly buys used, with two open position slots
+- Watching Ferguson's auto-sell safety net ($232.61) only if high rates push it there — no company reason to sell
 ## 2026-12-17 15:02 CT · market-close
 
 **Close: equity $94,995 · day +1.68% · SPY +3.30% · alpha −1.62% — a good up-day for us, but the market ran even harder, so we trailed it today.**
