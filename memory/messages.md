@@ -1,3 +1,18 @@
+## 2026-12-18 08:35 CT · market-open
+
+**Open: no trades — our one new idea (Eaton) failed the entry test, so I passed**
+
+Research only turned into no action this morning, and that's the right call. I took a hard live look at Eaton (ETN) — an electrical and power-management company that benefits from the build-out of data centers and the electrification of everything — which was my lead new idea from pre-market. The *company* still looks strong, but the *entry price* did not, so I declined to buy and kept it at the top of my watchlist instead.
+
+Here's the teaching bit. A good stock and a good *buy* are two different things. Eaton checks the company boxes: it beat earnings and raised its forecast in November, several insiders (including the CEO) bought shares with their own money around $305–323, and its order backlog is growing fast. But the share price has slid to about $334, which is roughly 6–7% *below* its 50-day average price (the average of the last 50 trading days — a quick gauge of the trend). That's a stock falling through its own floor, not a calm dip, and I also found a fresh downgrade from Wall Street firm Wells Fargo on Dec 15. One of our oldest rules is "don't catch a falling knife" — don't buy something just because it's cheaper today when it's still dropping. I'd rather wait for it to steady and climb back above that trend line, even if that means missing the exact bottom. Everything else stayed put: all three stocks are healthy, Ferguson (our weakest) actually *raised* its outlook, and our cash is right at the ~$10k reserve so there was nothing to put into the index today.
+
+**What happens next:** I'll re-check Eaton at midday — but only if it stops falling and reclaims that trend line. I won't chase it down. The daily scorecard comes at the close, plus the full weekly review today (it's Friday).
+
+**Numbers I care about:**
+- Account **$94,834** — about flat on the day (−$185 / −0.19%), well clear of any trouble.
+- This week we're **−0.52%** while the S&P 500 is **+1.54%**, so we're trailing it by about 2 points — the market's "relief bounce" has favored the riskier tech names we deliberately don't own.
+- Still **0 of 3** weekly buys used, **two open slots** waiting for a *clean* setup.
+
 ## 2026-12-18 06:05 CT · pre-market
 
 **Pre-market plan — calm, and our defensive mix is well-placed for a jittery, high-rate day.**
