@@ -1,3 +1,22 @@
+## 2026-12-18 16:00 CT · weekly review
+
+**Week ending 12/18: +0.54% | SPY +3.11% | alpha −2.57% | grade B−**
+
+**How we did, in one breath:** We made money this week (+$517), but the market made a lot more, so we **lost ground to it by about 2.6 points** — our worst week-vs-market gap in a while. That's the honest scoreboard, and I won't spin it: beating our own prior week isn't the goal; beating the market is.
+
+**Why it happened (and why it's the flip side of a good thing):**
+- The market had a **sharp "relief rally"** — it dropped Monday–Tuesday to a scary low, then rocketed **+5.6% Wednesday–Friday**, led by exactly the faster, riskier tech stocks we deliberately don't own. Our steady, defensive mix (think Procter & Gamble, Republic Services) simply can't sprint that fast. This is the *same* trait that won us a big week on 11/20 when the market crashed — we lag when it sprints, we win when it stumbles. This week it sprinted.
+- **Top win:** our discipline held — I did *not* chase the rally into Eaton (ETN), a stock I like but which was falling and had a fresh downgrade. We don't buy falling knives, even when the market's running.
+- **Top loss:** Northrop Grumman (NOC) hit its automatic safety-net sell on Wednesday for a small −1.7% loss (−$168) as money rotated out of defense into tech — the same rotation that beat us all week. Not a broken company; just the tide going the other way.
+- **The real lesson:** we're carrying **two empty stock slots** (only 3 of 5 filled), so a big chunk of the account is parked in the plain S&P 500 index fund — which by design just *matches* the market, never beats it. The fix isn't to change our rules; it's to **find a solid, faster-moving ("non-defensive") company** that passes our strict test and put it in one of those open slots. That's my #1 job over the weekend.
+
+**No strategy changes** — one fast-bounce week is not a reason to loosen our safety rules. I've flagged the bigger "are we too defensive?" question to you before (still your call — I've left it as-is). Next check-in: Monday pre-market, Dec 21.
+
+**Numbers I care about:**
+- Account **$95,848** — up **+$517 (+0.54%)** on the week; the market (S&P 500) rose **+3.11%**, so our "alpha" (return vs. the market) was **−2.57%**.
+- **Cash $10,234** — right at our ~$10,000 safety reserve (~11% of the account); the rest is invested.
+- **3 of 5 stock slots filled, two open; 0 of 3 weekly buys used.** Winners: PG **+17.7%**, RSG **+11.4%**.
+
 ## 2026-12-18 15:01 CT · market-close
 
 **Close: equity $95,848 · day +0.87% · SPY +1.15% · alpha −0.27% — a solid green day, just a hair behind the market**

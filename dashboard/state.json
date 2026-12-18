@@ -1,6 +1,6 @@
 {
-  "last_update": "2026-12-18 15:01 CT",
-  "last_routine": "market-close",
+  "last_update": "2026-12-18 16:00 CT",
+  "last_routine": "weekly-review",
   "mode": "paper",
   "equity": 95848.04,
   "cash": 10233.96,
@@ -103,6 +103,12 @@
   ],
   "latest_messages": [
     {
+      "ts": "2026-12-18 16:00 CT",
+      "routine": "weekly-review",
+      "headline": "Week ending 12/18: +0.54% | SPY +3.11% | alpha −2.57% | grade B−",
+      "body": "We made money (+$517) but the market made far more, so we lost ~2.6 pts to it — our worst week-vs-market gap in a while. Cause: a sharp relief rally (SPY +5.6% Wed–Fri) led by risky tech we don't own; our defensive mix can't sprint that fast (the flip side of 11/20's big win when the market crashed). Win: held discipline, didn't chase Eaton's falling knife. Loss: NOC's safety-net sell fired on the rotation (−$168). Real lever: two empty stock slots mean too much is parked in the index fund that only matches the market — my #1 weekend job is finding a solid non-defensive name for an open slot. No strategy changes. Grade B−."
+    },
+    {
       "ts": "2026-12-18 15:01 CT",
       "routine": "market-close",
       "headline": "Close · equity $95,848 · day +0.87% · SPY +1.15% · alpha −0.27%",
@@ -143,12 +149,6 @@
       "routine": "market-open",
       "headline": "Open · swept idle cash into SPY (14 sh) · no stock cleared the bar",
       "body": "No stock met the 2-signal + 70-score rule, so I redeployed the NOC-exit cash into the S&P 500 index (14 sh @ ~$706.53), back to the ~$10k reserve. All three stocks healthy; Ferguson bounced off the open."
-    },
-    {
-      "ts": "2026-12-17 06:05 CT",
-      "routine": "pre-market",
-      "headline": "Pre-market · calm research morning, plan to redeploy idle cash",
-      "body": "Research-only. Market set to bounce; staying careful on high rates. PG got two upgrades, RSG one; Ferguson weak but no bad news. Main open job: put idle cash back to work in the index."
     }
   ]
 }
