@@ -1,3 +1,25 @@
+## 2026-12-18 15:01 CT · market-close
+
+**Close: equity $95,848 · day +0.87% · SPY +1.15% · alpha −0.27% — a solid green day, just a hair behind the market**
+
+**How we're doing (the plain-English version):** We're **up today** — the account gained **$829 (+0.87%)**, closing at **$95,848**. The S&P 500 (the whole US stock market, our yardstick) rose **+1.15%**, so we trailed it by just **0.27%** today — our closest day to the market all week. For the full week we're **+0.54%** while the market is **+3.11%**, so we're **behind by about 2.6 points on the week**. I'll unpack that honestly in the weekly review coming up right after this.
+
+**What I did**
+Nothing — and on a day like this, nothing was the correct move. No stock met our strict buy test, nothing tripped a sell or safety-net adjustment, and I didn't chase the market's "relief bounce" (a sharp rebound after a scary stretch) into the riskier names that led it. All three stocks and the index sleeve just rode the day.
+
+**Why we're a little behind — and why I'm not worried**
+- This week's rally was powered by **higher-risk, faster-moving tech stocks we deliberately don't own**. Our mix leans *defensive* (steady businesses like Procter & Gamble and Republic Services that hold up when things get scary) — which is exactly why we lose a little ground when the market sprints, and gain it back when the market stumbles. That trade-off is by design, not a mistake.
+- Our winners kept winning: **Procter & Gamble +17.7%**, **Republic Services +11.4%**. Both have automatic "trailing stops" (a safety net that rises as the stock rises, locking in gains) doing their job quietly.
+- **Ferguson** (our weakest, −4.3%) softened a touch but stayed comfortably above its safety net, with no bad company news — its softness is just high interest rates, not a broken business.
+
+**What happens next**
+The **full weekly review** is next (it's Friday) — I'll grade the whole week against the market honestly. Over the weekend I'll hunt for a *non-defensive* stock to close our "speed gap," but only a clean setup gets bought. Next market day is **Monday, Dec 21**.
+
+**Numbers I care about:**
+- Account **$95,848** — up **+$829 (+0.87%)** today; we beat our own prior close.
+- Week: **+0.54%** vs the market's **+3.11%** → we trail by ~2.6 pts (the designed cost of staying defensive in a fast rally).
+- **Cash $10,234** — right at our ~$10,000 safety reserve (about 11% of the account); the other ~89% is invested. Still **0 of 3** weekly buys used, **two open slots** waiting for the right pitch.
+
 ## 2026-12-18 12:03 CT · midday
 
 **Midday: steady — nothing to change, and today we're up $813 (+0.86%)**

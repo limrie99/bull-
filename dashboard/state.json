@@ -1,45 +1,45 @@
 {
-  "last_update": "2026-12-18 12:03 CT",
-  "last_routine": "midday",
+  "last_update": "2026-12-18 15:01 CT",
+  "last_routine": "market-close",
   "mode": "paper",
-  "equity": 95832.51,
+  "equity": 95848.04,
   "cash": 10233.96,
-  "day_pl": 813.11,
-  "day_pl_pct": 0.86,
-  "week_pl_pct": 0.53,
-  "spy_week_pct": 2.92,
-  "alpha_week_pct": -2.39,
+  "day_pl": 828.64,
+  "day_pl_pct": 0.87,
+  "week_pl_pct": 0.54,
+  "spy_week_pct": 3.11,
+  "alpha_week_pct": -2.57,
   "positions": [
     {
       "symbol": "FERG",
       "qty": 44,
       "avg_cost": 250.12,
-      "current": 240.2,
-      "pl_pct": -3.97,
+      "current": 239.33,
+      "pl_pct": -4.31,
       "stop": 232.61
     },
     {
       "symbol": "PG",
       "qty": 65,
       "avg_cost": 148.06,
-      "current": 174.22,
-      "pl_pct": 17.67,
+      "current": 174.28,
+      "pl_pct": 17.71,
       "stop": 160.416
     },
     {
       "symbol": "RSG",
       "qty": 44,
       "avg_cost": 218.0,
-      "current": 243.44,
-      "pl_pct": 11.67,
+      "current": 242.76,
+      "pl_pct": 11.36,
       "stop": 231.111
     },
     {
       "symbol": "SPY",
       "qty": 73,
       "avg_cost": 749.5411,
-      "current": 725.95,
-      "pl_pct": -3.15,
+      "current": 727.30,
+      "pl_pct": -2.97,
       "stop": null
     }
   ],
@@ -103,6 +103,12 @@
   ],
   "latest_messages": [
     {
+      "ts": "2026-12-18 15:01 CT",
+      "routine": "market-close",
+      "headline": "Close · equity $95,848 · day +0.87% · SPY +1.15% · alpha −0.27%",
+      "body": "Solid green day (+$829) and our tightest tracking vs the market all week. No trades — nothing met the buy test, nothing tripped a sell, and I didn't chase the relief rally into the riskier tech that led it. PG +17.7% and RSG +11.4% keep winning; Ferguson (−4.3%) softened slightly but sits safely above its stop with no bad news. On the week we're +0.54% vs SPY +3.11% (−2.6 pts) — the designed cost of staying defensive in a fast rally. Full weekly review next. Still 0 of 3 weekly buys, two open slots. Next session Mon 12/21."
+    },
+    {
       "ts": "2026-12-18 12:03 CT",
       "routine": "midday",
       "headline": "Midday steady · day +$813 (+0.86%) · no trades · trailing SPY on the week",
@@ -143,12 +149,6 @@
       "routine": "pre-market",
       "headline": "Pre-market · calm research morning, plan to redeploy idle cash",
       "body": "Research-only. Market set to bounce; staying careful on high rates. PG got two upgrades, RSG one; Ferguson weak but no bad news. Main open job: put idle cash back to work in the index."
-    },
-    {
-      "ts": "2026-12-16 16:02 CT",
-      "routine": "market-close",
-      "headline": "Close · Northrop auto-sold on its trailing stop; quiet otherwise",
-      "body": "NOC hit its 10% trailing stop and sold at $535.02, locking a small gain and freeing ~$9.6k cash. Three stocks + index remain. Down day with the AI-data-center scare."
     }
   ]
 }

@@ -18306,3 +18306,22 @@ Conviction sleeve **4/5 — ONE open slot** (carried; 7+ weeks idle, no clean no
 - ★ SPY same-day sweep (standing): cash AT cushion → likely action:none unless a stop/trim frees cash.
 - ★ +5% convert check: only FERG carries a hard stop; convert only if it crosses ~$262.63 (far off). PG/RSG trailing ratchet server-side.
 - Positions held with stops — do NOT flatten. Re-verify exactly 3 open orders + SPY (73) unencumbered. Quad-witching → confirm any fill.
+
+### Day summary (2026-12-18 · market-close)
+- **Closing equity $95,848.04** · cash $10,233.96 (10.68%) · long_mv $85,614.08 (89.32%). last_equity (prior close 12/17) $95,019.40.
+- **Day P/L +$828.64 / +0.87%.** SPY day **+1.15%** (IEX close-to-close 719.07→727.31). **Alpha today −0.27%.**
+- **Week-to-date** (base Fri 12/11: portfolio $95,331.22, SPY 705.35 — both IEX): portfolio **+0.54%**, SPY **+3.11%**, **alpha −2.57%.**
+- **Trades placed today:** 0 (NO trades at any slot — pre-market research-only; open declined ETN on entry; midday steady; close steady). SPY sweep NOT run at the close (market already closed; cash at cushion anyway).
+- **Closing marks:** FERG 44 @ 250.12 → 239.33 (−4.31%, MV $10,530.52, hard stop 232.61, ~2.88% above); PG 65 @ 148.06 → 174.28 (+17.71%, MV $11,328.20, trailing 160.416); RSG 44 @ 218.00 → 242.76 (+11.36%, MV $10,681.44, trailing 231.111); SPY 73 @ 749.5411 → 727.30 (−2.97%, MV $53,092.90, no stop). Exactly 3 open orders verified (FERG hard, PG+RSG trailing); SPY unencumbered.
+- **What worked:**
+  - Being invested kept us green on an up-day (+$829, +0.87%); the large SPY sleeve (~55.4%) carried us close to the index even with zero exposure to the day's leaders. Day-alpha only −0.27% — tightest tracking day of the week.
+  - FERG softened slightly into the close (−4.31% vs midday −3.97%) but stayed ~2.9% clear of the hard stop; no need to touch it. PG (+17.71%) and RSG (+11.36%) held gains; all three stops intact and resting.
+  - Discipline held: declined ETN cleanly in the morning on a failed entry (below 50-day + fresh downgrade) and did NOT chase beta into the relief/quad-witching bounce. No manufactured signals.
+- **What didn't:**
+  - Full-week alpha −2.57% — the worst of the recent run on a relative basis. The relief/oversold bounce (SPY +3.11% WTD) was led by higher-beta growth we deliberately don't own; our defensive tilt (PG/RSG low-beta) + FERG's rate drag capped relative upside even with a big index sleeve.
+  - Two conviction slots sat open all week (0/3 buys) because no non-defensive name cleared the 2-signal + ≥70 gate on a clean entry. That's correct process, but it's also why the beta gap persists.
+- **Open questions for the weekly review (next slot, 5:00 PM ET) & Monday:**
+  - The structural A/B (diversified Option A vs more-SPY Option B) is still open with Lauren. An up-tape week where our defensive names lag is the *designed-in* cost of Option A, not a reason to flip. Frame honestly; recommend holding Option A.
+  - Beta gap: defensive count 2/3; next conviction buy MUST be non-defensive (beta ≥1.0). ETN is the lead idea but only buyable on a 50-day reclaim — watch Monday. Any other clean 2-signal setup?
+  - FERG into Monday: closest-to-stop (~2.9% above 232.61), weakness is purely macro/rate (10Y ~4.9%, Jan-hike odds ~87%). If rates re-tighten and it breaks, LET the hard stop work.
+  - Next session Mon 12/21 (Alpaca next_open 09:30 ET); holiday-shortened week ahead — confirm the clock each slot.
