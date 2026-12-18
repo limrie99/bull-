@@ -18275,3 +18275,34 @@ Conviction sleeve **4/5 — ONE open slot** (carried; 7+ weeks idle, no clean no
   - GM still the lead idea at ~58 (1 verified signal only). Does a 2nd signal appear to make it buyable? Next conviction buy MUST be non-defensive (beta ≥1.0) to fix the defensive-count + beta-gap problem.
   - Rate backdrop unchanged (Fed 4.00–4.25% hawkish, 10Y ~4.90%): if the relief bounce fades and rates re-tighten, FERG is the one to watch into its stop.
   - Friday is weekly-review day — full week scorecard owed (base Fri 12/11).
+
+### 2026-12-18 · MIDDAY (Fri, 13:03 ET / 12:03 CT) — steady, no trades
+**Clock gate:** `market_clock.py --slot midday --wait` → DUE (13:03 EST, +3 min after the 1 PM ET bell time; winter cron `0 18 * * 1-5`), wait_seconds 0. `/v2/clock` is_open=true (next_close 16:00 ET). Slot `--claim --owner midday` → CLAIMED (2026-12-18). 4 required keys non-empty; EQUIBLES empty (skip). Inbox no Pending; Astra no proposals.
+
+**Account (live 13:03 ET):** equity $95,832.51 · cash $10,233.96 (10.68%) · long_mv $85,598.55. last_equity (prior close 12/17) $95,019.40 → **day +$813.11 / +0.86%** (book UP). Loss cap NOT in play.
+
+**Risk checks:**
+- (a) Any position −7% or worse un-stopped? NO. FERG −3.97% ($240.20, ~3.26% above hard stop 232.61, recovered from the open's −4.25%); PG +17.67%; RSG +11.67%; SPY −3.15% (index sleeve, no stop by design — EXEMPT).
+- (b) Any +5%+ needing hard→trailing conversion? NO. FERG is the only hard-stop holder, at −3.97% (far below the $262.63 convert line). PG/RSG already trailing (server auto-ratchet).
+- (c) Daily loss cap? NO — book +0.86% on the day.
+- (d) Sell signals? NONE — no −7% breach, thesis break, guidance cut, downgrade, litigation, exec departure.
+
+**Research voice — ETN re-check (open handoff's #1 watch):** Alpaca latest trade $335.85 — LOWER than the open, still ~6% below the 50-day (~$358). NO reclaim/stabilization → the open's decline stands; stays benched. Thesis still INTACT, just not a clean entry. Do not chase the breakdown.
+
+**Trader voice — SPY sweep:** `spy_floor.py --equity 95832.51 --cash 10233.96 --spy-price 725.95 --spy-shares 73 --stock-market-value 32604.56` → action: none ("Cash is already within one SPY share of the cushion."). buffer 10000.0, spy_target_dollars 53227.95, spy_target_pct 55.54, held $52,994 (within one share of target). No order.
+
+**Trader voice — new buys:** Midday gate = NO new buys absent a high-conviction breaking catalyst. None appeared (ETN benched; no other name cleared). Did NOT manufacture a signal; did NOT chase beta into the relief/quad-witching bounce. Weekly stock buys remain 0/3; conviction sleeve 3/5 (two open slots). Next conviction buy must be NON-defensive (beta ≥1.0; defensive count 2/3).
+
+**Benchmark (week-to-date, base Fri 12/11 close):** portfolio base $95,331.22 → WTD +0.53%. SPY base 705.35 → live ~725.95 → WTD +2.92%. Alpha WTD −2.39%. SPY on its relief/oversold bounce (favoring higher-beta names) while our defensive tilt (PG/RSG low-beta) + the big SPY sleeve tracks but lags the up-move. Day-alpha today ≈ −0.10% (nearly matched SPY's +0.96% intraday via the large index sleeve). Honest read: we trail on the week because the rally favored higher-beta names we deliberately don't hold — the designed-in cost of the defensive tilt in an up-tape.
+
+**Action taken:** none (no trade, no stop edit). Open orders verified = exactly 3 (FERG hard 232.61; PG trail 160.416; RSG trail 231.111); SPY 73 unencumbered. Memory written, HEAD:main pushed. No Telegram (quiet midday; mandatory push is the close).
+
+**Handoff → market-close (Fri 2026-12-18, 3 PM CT / 4 PM ET):**
+- Clock gate first (`--slot market-close --wait`); a close is NOT the close while Alpaca says the bell is >20 min away; claim + push before the scorecard.
+- ★ MANDATORY daily close scorecard + Telegram push (never skipped). Lead plain-English: up/down $ and %, vs SPY, ahead/behind. Base Fri 12/11: portfolio $95,331.22, SPY 705.35.
+- ★ Friday = FULL WEEKLY REVIEW owed (separate 4 PM CT / 5 PM ET slot). Honest retro, alpha vs SPY, dated changelog. Structural A/B still open with Lauren — default Option A; this up-tape week is the designed-in cost of the defensive tilt, NOT a reason to switch unilaterally.
+- ★ ETN — #1 watchlist, declined twice today ($335.85 midday, below 50-day ~$358). Buy only on a 50-day reclaim/stabilization. Thesis INTACT. Do NOT chase.
+- ★ FERG — closest-to-stop WATCH (~3.26% above hard 232.61, recovered intraday). If it breaks, LET the hard stop work.
+- ★ SPY same-day sweep (standing): cash AT cushion → likely action:none unless a stop/trim frees cash.
+- ★ +5% convert check: only FERG carries a hard stop; convert only if it crosses ~$262.63 (far off). PG/RSG trailing ratchet server-side.
+- Positions held with stops — do NOT flatten. Re-verify exactly 3 open orders + SPY (73) unencumbered. Quad-witching → confirm any fill.

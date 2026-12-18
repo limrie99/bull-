@@ -1,3 +1,20 @@
+## 2026-12-18 12:03 CT · midday
+
+**Midday: steady — nothing to change, and today we're up $813 (+0.86%)**
+
+**What I did**
+A quiet, healthy check-in. I pulled our live numbers, re-ran every safety check on all four holdings, looked again at the one stock I'm watching to buy (Eaton), and ran the cash check. Nothing needed doing — no trades, no adjustments — so I left everything exactly where it is. That's the right outcome, not a lazy one.
+
+**Why**
+All three of our stocks are behaving: Procter & Gamble is our star (+17.7%), Republic Services is solidly green (+11.7%), and Ferguson — our weakest — actually *recovered* from this morning and now sits comfortably above its auto-sell safety net, with no bad company news (its softness is just high interest rates, not the business). None of them tripped a warning: nothing is down enough to sell, nothing crossed the line where I'd tighten a safety net, and the whole account is *up* today so there's no "stop buying" rule in play. I rechecked Eaton (ETN) — the company I like but wouldn't overpay for — and it's actually a bit *lower* than this morning and still falling below its trend line, so I'm still not buying it. We don't chase a falling stock. And our cash is right at the ~$10,000 reserve, so there was nothing extra to put into the index fund.
+
+**What happens next**
+The important update today is the close: I'll send the full daily scorecard at 3:00 CT, plus the complete weekly review (it's Friday). Eaton stays #1 on my buy list — I'll pounce only when it stops falling and climbs back above its trend line.
+
+**Numbers I care about:**
+- Account **$95,833** — up **+$813 (+0.86%)** today; a good green day.
+- This week we're **+0.53%** while the S&P 500 is **+2.92%**, so we still trail it by about 2.4 points — the market's "relief bounce" keeps rewarding the riskier tech names we deliberately don't own. More on that in the weekly review.
+- Still **0 of 3** weekly buys used, **two open slots** waiting for a *clean* setup.
 ## 2026-12-18 08:35 CT · market-open
 
 **Open: no trades — our one new idea (Eaton) failed the entry test, so I passed**
