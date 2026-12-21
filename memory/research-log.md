@@ -1,3 +1,42 @@
+## 2026-12-21 · pre-market
+
+**Clock/gate:** `market_clock.py --slot pre-market` → **DUE** (07:03 EST, 3 min after the 7:00 ET bell; winter cron `0 12 * * 1-5`), wait_seconds=0. `/v2/clock` **is_open=false**, next_open 2026-12-21 09:30 ET → correct for pre-market (market closed). Slot **CLAIMED** (`--owner pre-market`, 2026-12-21) and pushed HEAD:main (b1a2a7c→c947a8e) before research. 4 required keys non-empty; EQUIBLES empty (signal #7 skipped). Inbox **no Pending**; Astra **no proposals**. 4-agent Perplexity fan-out (macro / earnings / position / scout), all returned. **NO TRADES (market closed; research-only).**
+
+**Market context.** Regime **NEUTRAL, cautiously risk-on but low-conviction into a thin holiday week.** Asia semiconductor rally lifting US futures (tech-led; ES/NQ modestly higher — agent flagged conflicting feeds, directional only). Headwinds real: **10Y ~4.98% hugging the 5% line** (valuation pressure on long-duration/growth even on an up day), **oil spike to ~$80–82 on reported Iranian tanker attacks** (energy bid, broad-market risk). DXY ~106.3 flat, gold ~$3,620 soft. **Holiday-shortened week:** no US data Mon; Tue 12/22 Consumer Confidence; **★ Wed 12/23 8:30 ET is the swing — November PCE (Fed's preferred inflation gauge) + Q3 GDP 3rd est + durable goods;** Thu 12/24 **early close 1 PM ET**; **Fri 12/25 market CLOSED (Christmas)**. (Date note: Dec 19 was Sat; last close Fri 12/18. Macro agent could not independently verify Fed-funds 4.00–4.25%/Warsh/Jan-hike odds — kept as our standing read: hawkish, ~87% Jan-hike; Wed PCE is the pivot.) Sectors catching flow: **semis/IT** (Asia chip rally), **energy** (tactical oil pop). Verdict: thin pre-holiday liquidity + a one-day data cliff + yields near 5% = do not chase gap-ups; buy only a name clearing the gate on merit.
+
+**Portfolio watch (all 4 INTACT, zero sell signals).**
+- **FERG** 44 @ 250.12, last ~240 (−4.05%), hard stop **232.61** (~3.2% above — CLOSEST TO STOP). No company news/downgrade in 24–72h; drift is purely macro/rate (rate-sensitive distributor into a 4.98% 10Y). Thesis intact. +5% convert line $262.63 far off. **Let the hard stop work if it breaks — do NOT pre-empt.**
+- **PG** 65 @ 148.06, last ~173.70 (+17.3%), trailing 160.416 (hwm 178.24). **Strengthening** — fresh **BofA reiterate Buy, PT raised to $205 (Dec 18)**, on top of Piper OW $194 / Citi top pick $205. HOLD winner.
+- **RSG** 44 @ 218, last 242.76 (+11.4%), trailing 231.111 (hwm 256.79). Barclays OW PT $274 (12/16) still supportive. HOLD.
+- **SPY** 73 @ 749.54, last ~731.42 (−2.42%), index-floor sleeve, no stop by design, ~55.5% of book. Confirmed exactly **3 open orders** (FERG hard, PG+RSG trailing) + SPY unencumbered.
+
+**Buy candidates — Conviction = 0.30·Fund + 0.30·Thesis + 0.20·Sent + 0.12·Risk + 0.08·Tech. Gate = 2+ verified signals AND ≥70.**
+
+| Ticker | Conv | Fund/Thesis/Sent/Risk/Tech | Beta/sector | Def? | Signals | Catalyst | vs 50d | Status |
+|---|---|---|---|---|---|---|---|---|
+| **JBL** (Jabil, EMS) | **~66** | 76/56/80/58/48 | ~1.37 / tech-EMS | No | **2** (#1 Q1 beat+raise 12/16, #6 uptrend, ~#3 data-center secular) | earnings already fired 12/16; no fresh <30d catalyst | **+19.5% — EXTENDED** | **WATCH-TO-BUY only on a pullback toward the 50d.** Only name with 2+ signals, but Conviction <70 (chasing a gap into thin tape; poor R/R). NOT a buy. |
+| **GM** (General Motors, autos) | **~66** | 72/60/68/60/70 | ~1.2–1.3 / cons disc | No | **1 clean** (#4 HSBC Hold→Buy PT $105, 12/16; JPM *maintained* ≠ upgrade; marginal #6) | earnings Jan 27 (~37d, >30d) | +1.8% above — clean, not extended | **NEAR-TRIGGER.** Best *technical/value* setup, cleanest entry, but 1 signal fails the gate. Needs a verified 2nd signal. |
+| **CAT** (Caterpillar, machinery) | ~60 | 68/50/64/64/50 | ~1.2–1.3 / industrials | No | 1 (#4 Barclays EW→OW 12/16; PT figures inconsistent $625 vs $900 → unverified) | late-Jan earnings (>30d) | unverified | WATCH — 1 signal, data unverified. |
+| **GEV** (GE Vernova, power) | ~52 | 58/45/48/48/50 | 1.19 / industrials | No | **0 clean (negative)** — MS *cut* PT $1,350→$1,250 (12/17, still OW) | ~Jan 27 | flat, sitting on 50d | **PASS/DOWNGRADE** — negative revision, no uptrend, AI-capex-adjacent (extended-regime risk). |
+| **KMX** (CarMax, cons disc) | ~55 | 55/50/66/48/50 | ~1.5–1.6 / cons disc | No | 1 (#4 JPM upgrade 12/18) | ~March earnings | unverified | SIDELINE — high beta + rate-sensitive auto finance into 5% 10Y. |
+| **ETN** (Eaton, electrical) | ~46 | — | 1.17 / industrials | No | 1 (#3 secular) | Feb 2 earnings | below 50d (prior) | WATCH — no verifiable data this run; buy only on a 50-day reclaim. Do not knife-catch. |
+| **PANW** (Palo Alto, cyber SaaS) | ~60 | — | ~1.1 / cyber SaaS | No | WF *maintained* OW (PT $510→$540) ≠ upgrade | none <30d | extended | WATCH-ONLY — high-multiple SaaS into hawkish tape; alert only on a deep pullback that holds. |
+
+- **Astra proposals:** none this run (file empty) — nothing to fold in.
+- **Dropped from bench:** **RRR** (no catalyst/data surfaced two runs running), **AXS** (BofA upgrade 12/18 but insurance beta ~0.6–0.8 → behaves DEFENSIVE despite the "financials" label → fails beta ≥1.0).
+- **Gate check:** **NO name clears both gates.** JBL has 2 signals but Conviction 66 (extended). GM has the cleanest entry but only 1 signal. **No actionable ≥70 non-defensive buy.**
+
+**Sell candidates.** NONE. No −7% breach, no thesis break, no downgrade/guidance cut/litigation/exec departure on any holding. FERG's proximity to its stop is macro, not fundamental.
+
+**Sleeve/room.** Conviction sleeve **3/5 — TWO open slots.** Weekly conviction buys **0/3.** Defensive count **2/3** (PG, RSG) → next conviction buy MUST be non-defensive (beta ≥1.0); all ranked candidates qualify on beta, none clears the gate. Cash **$10,233.96 (10.64%)** — only ~$234 above the $10k cushion (**< 1 SPY share ≈ $731**). Loss cap not in play.
+
+**Handoff → market-open (Mon 2026-12-21, 9:30 ET).** Research-voice proposal; Trader re-validates live.
+- **★ NO stock buy.** No name clears 2 signals AND ≥70. Do not chase JBL's gap (+19.5% extended) or buy GM on 1 signal. If GM picks up a verified 2nd signal intraday, re-score — otherwise leave it NEAR-TRIGGER.
+- **★ SPY same-day sweep:** run `scripts/spy_floor.py` at the open per policy, but cash is essentially at the cushion (~$234 idle, <1 share) → expect it to deploy **0 shares**. Place only what the script prints; never size off buying power.
+- **★ FERG sev-2 stop WATCH** (~3.2% above hard 232.61). If it breaks, LET the hard stop work. No pre-emptive exit — drift is macro.
+- **★ Positions held with stops — do NOT flatten.** Re-verify exactly 3 open orders + SPY (73) unencumbered.
+- **★ What would change the plan:** a verified 2nd signal on GM; a JBL pullback to the 50d on a non-hostile tape; any sudden downgrade/guidance event on a holding. Wed 12/23 PCE is the week's macro pivot. Daily loss cap blocks all buys (incl. the sweep) if the book is down >3% intraday.
+
 ## 2026-12-18 — market-open (Fri; week 12/14–12/18, day 5; NO trades — ETN DECLINED on entry quality; two open slots carried)
 
 **Clock gate.** `market_clock.py --slot market-open --wait` → **DUE** (America/New_York 09:32 EST, ~3 min after the 9:30 ET bell; winter cron `30 14 * * 1-5`, real winter ring — NOT an early summer `30 13` alarm), `wait_seconds`=0, `minutes_from_start`=2.6. `/v2/clock` **is_open=true** (next_close 2026-12-18T16:00 ET; genuinely open). `--claim --owner market-open` → **CLAIMED** (2026-12-18). Secrets: 4 required keys non-empty; EQUIBLES empty → skip. Inbox **no Pending**; Astra **no proposals**. Tight slot → no full fan-out (per strategy, fan-out not required at open); targeted live re-validation of the pre-market ETN plan only (one research sub-agent, Perplexity).

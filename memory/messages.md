@@ -1,3 +1,11 @@
+## 2026-12-21 06:05 CT · pre-market
+
+**Quiet holiday-week open — no buys planned, everything we own looks healthy.**
+
+- **No stock clears our strict buy test.** Jabil (JBL) has the green flags but already jumped ~20% (too late to chase); GM is the cleanest setup but needs one more confirming signal.
+- **Our 3 stocks are fine.** Procter & Gamble got a fresh price-target bump to $205. Ferguson sits closest to its safety-net sell, but that's just interest-rate pressure — not bad news.
+- **Watching:** Wednesday's big inflation report (PCE). Market closes early Thursday, shut Friday for Christmas.
+
 ## 2026-12-18 16:00 CT · weekly review
 
 **Week ending 12/18: +0.54% | SPY +3.11% | alpha −2.57% | grade B−**

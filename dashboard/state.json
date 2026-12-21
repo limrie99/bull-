@@ -1,35 +1,35 @@
 {
-  "last_update": "2026-12-18 16:00 CT",
-  "last_routine": "weekly-review",
+  "last_update": "2026-12-21 06:05 CT",
+  "last_routine": "pre-market",
   "mode": "paper",
-  "equity": 95848.04,
+  "equity": 96159.56,
   "cash": 10233.96,
-  "day_pl": 828.64,
-  "day_pl_pct": 0.87,
-  "week_pl_pct": 0.54,
-  "spy_week_pct": 3.11,
-  "alpha_week_pct": -2.57,
+  "day_pl": null,
+  "day_pl_pct": null,
+  "week_pl_pct": null,
+  "spy_week_pct": null,
+  "alpha_week_pct": null,
   "positions": [
     {
       "symbol": "FERG",
       "qty": 44,
       "avg_cost": 250.12,
-      "current": 239.33,
-      "pl_pct": -4.31,
+      "current": 240.00,
+      "pl_pct": -4.05,
       "stop": 232.61
     },
     {
       "symbol": "PG",
       "qty": 65,
       "avg_cost": 148.06,
-      "current": 174.28,
-      "pl_pct": 17.71,
+      "current": 173.70,
+      "pl_pct": 17.32,
       "stop": 160.416
     },
     {
       "symbol": "RSG",
       "qty": 44,
-      "avg_cost": 218.0,
+      "avg_cost": 218.00,
       "current": 242.76,
       "pl_pct": 11.36,
       "stop": 231.111
@@ -37,9 +37,9 @@
     {
       "symbol": "SPY",
       "qty": 73,
-      "avg_cost": 749.5411,
-      "current": 727.30,
-      "pl_pct": -2.97,
+      "avg_cost": 749.541096,
+      "current": 731.42,
+      "pl_pct": -2.42,
       "stop": null
     }
   ],
@@ -103,6 +103,12 @@
   ],
   "latest_messages": [
     {
+      "ts": "2026-12-21 06:05 CT",
+      "routine": "pre-market",
+      "headline": "Pre-market · quiet holiday week · no buys planned · book healthy",
+      "body": "Research only. No stock clears our strict buy test: Jabil (JBL) has the green flags but already jumped ~20% (too late to chase), and GM has the cleanest setup but needs one more confirming signal. All 3 stocks are fine — Procter & Gamble got a fresh price-target bump to $205; Ferguson sits closest to its auto-sell net but that is just rate pressure, no bad news. Regime neutral/cautious: 10Y near 5%, oil spiked on Mideast tensions, thin pre-holiday liquidity. Watching Wednesday Dec 23 inflation report (PCE); market closes early Thu 12/24, shut Fri 12/25 for Christmas. Still 0 of 3 weekly buys, two open slots; cash ~$10.2k at the reserve so any index sweep at the open is ~0."
+    },
+    {
       "ts": "2026-12-18 16:00 CT",
       "routine": "weekly-review",
       "headline": "Week ending 12/18: +0.54% | SPY +3.11% | alpha −2.57% | grade B−",
@@ -143,12 +149,6 @@
       "routine": "midday",
       "headline": "Midday steady · day +$1,387 (+1.5%) · no trades · trailing SPY on the week",
       "body": "Nothing to change — all holdings healthy, no stop edits, no buys. Ferguson bounced and has no bad company news (just high rates); I let its safety net stand. Cash is at the ~$10k reserve so no index sweep. We're up nicely today but the market's up more, so we trail it ~2 pts on the week."
-    },
-    {
-      "ts": "2026-12-17 08:35 CT",
-      "routine": "market-open",
-      "headline": "Open · swept idle cash into SPY (14 sh) · no stock cleared the bar",
-      "body": "No stock met the 2-signal + 70-score rule, so I redeployed the NOC-exit cash into the S&P 500 index (14 sh @ ~$706.53), back to the ~$10k reserve. All three stocks healthy; Ferguson bounced off the open."
     }
   ]
 }
