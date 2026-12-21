@@ -1,3 +1,29 @@
+## 2026-12-21 — market-close (Mon; week 12/21–12/24, day 1; NO trades — book finished green, trailed SPY on an up-day)
+
+**Clock gate.** `market_clock.py --slot market-close --claim --owner bull` → **DUE** (America/New_York 16:02 EST, 2.01 min after the 4:00 PM ET bell; winter cron `0 21 * * 1-5`, real winter ring — fired 21:01 UTC, NOT an early summer `0 20` alarm), `wait_seconds`=0. `/v2/clock` **is_open=false** (next_open 2026-12-22 09:30 ET) → the regular-session bell has rung; this is genuinely the close. `--claim --owner bull` → **CLAIMED** (2026-12-21). Secrets: 4 required keys non-empty; EQUIBLES empty → skip. Inbox **no Pending**; Astra **no proposals**.
+
+**Account (closing, 16:02 ET):** equity **$96,105.00** · cash **$10,233.96 (10.65%)** · long_mv $85,871.04 (89.35%) · last_equity (prior close Fri 12/18) $95,873.59 → **day +$231.41 / +0.24%**. status ACTIVE, trading_blocked false. Loss cap NOT in play (book UP on the day). **Positions (closing marks):** FERG 44 (−4.50%, $10,509.84, last 238.86), PG 65 (+16.89%, $11,248.90, last 173.06), RSG 44 (+11.29%, $10,674.84, last 242.61), SPY **73** (−2.34%, $53,437.46, avg 749.5411, last 732.02). Weights: FERG 10.94% · PG 11.70% · RSG 11.11% · SPY 55.60% · cash 10.65%. Conviction sleeve **3/5 — two open slots**. Weekly conviction buys **0/3**. Defensive count **2/3** → next buy must be NON-defensive (beta ≥1.0).
+
+**Benchmark.** SPY prior close (Fri 12/18, IEX daily bar) **727.31** → today close/latest trade **731.55** = **+0.583%**. Book day **+0.24%** → **day-alpha −0.34%**. Week-to-date (Monday = day 1, base Fri 12/18 close $95,873.59): WTD book +0.24% · WTD SPY +0.58% · **WTD alpha −0.34%**.
+
+**Trades today.** NONE — closed-orders after 2026-12-21T00:00Z = **0**. No buy (no name cleared 2+ signals AND Conviction ≥70 at open/midday; GM still 1 signal + Dec-18 soft-guidance flag; JBL +19.5% extended), no sell, no stop conversion. SPY same-day sweep NOT run — the regular-session bell had already rung (`is_open=false`) and cash was at the $10k cushion all day (`spy_floor.py` returned `none` at open and midday).
+
+**Stop state (re-verified live at close — exactly 3 open orders).** FERG −7% HARD `ea91d0f9` @ 232.61 (GTC, resting; last 238.86 → ~2.69% above the stop, still closest-to-stop). PG 10% TRAILING `272e2864` floor 160.416 (hwm 178.24). RSG 10% TRAILING `135c200e` floor 231.111 (hwm 256.79). SPY 73 unencumbered (index-floor sleeve, no stop by design).
+
+### Day summary
+- **Closing equity:** $96,105.00. **Day P/L:** +$231.41 (+0.24%). **SPY day:** +0.58%. **Alpha today:** −0.34%. **Trades placed:** 0.
+- **What worked:** (1) The book finished **green** (+$231) on a calm holiday-week session — PG (+16.89%) and RSG (+11.29%) held firm and the large SPY sleeve tracked the +0.58% up-tape. (2) Discipline held: no forced single-signal GM entry, no chasing JBL's +19.5% gap — the right call into thin pre-holiday liquidity.
+- **What didn't:** (1) We **trailed SPY by 0.34%** on an up-day — the stock sleeve lagged the index, mostly FERG slipping (−4.50%) on rate pressure (10Y ~4.98%) while the market rallied. (2) Two empty stock slots keep ~55.6% parked in the index floor that only *matches* SPY — on up-days that caps our ability to beat it. This is the recurring week's theme (per the 12/18 weekly review).
+- **Open questions for tomorrow:** (1) **★ Wed 12/23 8:30 ET PCE** (Fed's preferred inflation gauge) + Q3 GDP 3rd est + durable goods = the week's pivot — a hot print pressures FERG/rate-sensitives further; a cool one could unlock a cleaner non-defensive entry. (2) Does GM get a verified **2nd** bullish signal AND clarity on the Dec-18 soft-guidance flag? (3) Does JBL pull back toward its 50d for a non-chase entry? (4) FERG closest-to-stop watch (~2.69% above 232.61) — let the hard stop work if it breaks; do NOT pre-empt.
+
+**Handoff → pre-market (Tue 2026-12-22, 6:00 AM CT / 7:00 AM ET):**
+- **Clock gate first:** `market_clock.py --slot pre-market` (winter cron `0 12 * * 1-5`); `/v2/clock` should be is_open=false pre-bell.
+- Thin holiday week continues. Tue 12/22 Consumer Confidence; **★ Wed 12/23 PCE = the pivot;** Thu 12/24 early close 1 PM ET; **Fri 12/25 CLOSED (Christmas).**
+- **★ Two open conviction slots** — hunt a NON-defensive (beta ≥1.0) name that clears 2+ verified signals AND Conviction ≥70 on a clean (non-extended) entry. GM/JBL are the bench leaders but neither qualifies yet.
+- **★ FERG closest-to-stop watch** (~2.69% above hard 232.61) — macro/rate weakness, thesis intact. Let the stop work; do NOT pre-empt.
+- **★ SPY same-day sweep (standing):** cash at the $10k cushion → `spy_floor.py` returns `none` unless a stop/trim frees cash above the cushion. Not a weekly stock buy.
+- **Positions held with stops — do NOT flatten.** Re-verify exactly 3 open orders + SPY (73) unencumbered.
+
 ## 2026-12-21 — market-open (Mon; week 12/21–12/24, day 1; NO trades — no name clears the gate; two open slots carried)
 
 **Clock gate.** `market_clock.py --slot market-open --claim` → **DUE** (America/New_York 09:32 EST, 2.57 min after the 9:30 ET bell; winter cron `30 14 * * 1-5`, real winter ring — fired 14:32 UTC, NOT an early summer `30 13` alarm), `wait_seconds`=0. `/v2/clock` **is_open=true** (next_close 2026-12-21T16:00 ET; genuinely open). `--claim --owner bull` → **CLAIMED** (2026-12-21). Secrets: 4 required keys non-empty; EQUIBLES empty → skip. Inbox **no Pending**; Astra **no proposals**. Tight slot → no full fan-out; targeted live re-validation of the pre-market plan (one Perplexity check on GM for a 2nd signal).

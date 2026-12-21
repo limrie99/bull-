@@ -1,3 +1,21 @@
+## 2026-12-21 15:02 CT · market-close
+
+**Close: equity $96,105 · day +0.24% · SPY +0.58% · alpha −0.34%**
+
+**Are we up, and are we beating the market?** Up today — but a step behind the market. We finished at **$96,105**, a gain of **+$231 (+0.24%)** on the day, while the S&P 500 rose **+0.58%**. So we made money but the market made a bit more, leaving us **~0.34% behind it today** ("alpha" is just our return minus the market's — a minus means we trailed).
+
+**What happened (quiet, healthy day):**
+- **No trades.** Nothing broke a rule: no stock fell enough to trigger its auto-sell (the "stop"), none rose enough to upgrade its safety net, and no new name passed our strict two-signal buy test — so the disciplined move was to sit still.
+- **Our stock mix lagged a rising market.** On up-days like today, our steady holdings don't sprint the way riskier tech does. **Ferguson** slipped to −4.5% (just high interest rates weighing on it — no bad news; it still sits safely ~2.7% above its auto-sell net), while **Procter & Gamble** (+16.9%) and **Republic Services** (+11.3%) held their strong gains.
+- **More than half the account (~56%) is parked in the S&P 500 index fund**, which by design only *matches* the market. With two of our five stock slots still empty, that's the main reason we can't pull ahead on an up-day — finding one solid new stock is my top job this week.
+
+**What I'm watching tomorrow:** The big one is **Wednesday's inflation report (PCE — the Fed's favorite price gauge)**; a cool number could open the door to a new buy. Reminder: **early close Thursday, market shut Friday for Christmas.**
+
+**Numbers I care about:**
+- **$96,105** total — up **+$231 (+0.24%)** today; we're ahead of where we started the year, just trailing the market on this single up-day.
+- **Cash $10,234** — right at our ~$10,000 safety reserve (~11% of the account).
+- **0 of 3 weekly buys used; 2 of 5 stock slots still open.**
+
 ## 2026-12-21 12:03 CT · midday
 
 **Midday: steady — no changes, and that's exactly right on a quiet holiday-week day.**

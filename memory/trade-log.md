@@ -513,3 +513,12 @@ Buys: NONE — no breaking midday catalyst; GM still 1 signal + Dec-18 soft-guid
 SPY sweep: NOT run — spy_floor.py action:none (cash $10,233.96 at the $10k cushion, within one SPY share; spy_target 55.83% vs ~55.6% held).
 Open orders after = exactly 3 (FERG hard 232.61; PG trail 160.416; RSG trail 231.111); SPY 73 unencumbered.
 Telegram: NOT pushed (quiet midday no-trade is not a push event; the mandatory daily push is the close).
+
+## 2026-12-21 15:02 CT (16:02 ET) | NO TRADE (market-close scorecard) | — | — | —
+Action: End-of-day close routine, regular-session bell rung (/v2/clock is_open:false, next_open 2026-12-22 09:30 ET). No order placed. Closed-orders for the day = 0.
+Risk checks: (a) none −7%+ un-stopped (FERG −4.50% @238.86, ~2.69% above hard 232.61; SPY −2.34% exempt); (b) no +5% hard→trailing conversion due (FERG only hard-stop name, at −4.50%, far below +5% line; PG/RSG already trailing); (c) loss cap NOT in play (book +0.24% on the day); (d) no sell signals — all 3 theses intact.
+Close scorecard: equity $96,105.00; day +$231.41 / +0.24%; SPY day +0.58% (727.31→731.55); alpha today −0.34%. WTD (Mon day 1) = day figures.
+Buys: NONE — no name cleared 2+ signals AND Conviction ≥70 (GM 1 signal + soft-guidance flag; JBL +19.5% extended). Weekly conviction buys 0 of 3. Sleeve 3/5 (two open slots).
+SPY sweep: NOT run — bell already rung (is_open:false) and cash $10,233.96 at the $10k cushion.
+Open orders after = exactly 3 (FERG hard 232.61; PG trail 160.416; RSG trail 231.111); SPY 73 unencumbered.
+Telegram: PUSHED (mandatory daily close scorecard — never skipped, even on a no-trade day).
