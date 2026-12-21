@@ -1,11 +1,11 @@
 {
-  "last_update": "2026-12-21 06:05 CT",
-  "last_routine": "pre-market",
+  "last_update": "2026-12-21 08:35 CT",
+  "last_routine": "market-open",
   "mode": "paper",
-  "equity": 96159.56,
+  "equity": 96163.05,
   "cash": 10233.96,
-  "day_pl": null,
-  "day_pl_pct": null,
+  "day_pl": 289.46,
+  "day_pl_pct": 0.30,
   "week_pl_pct": null,
   "spy_week_pct": null,
   "alpha_week_pct": null,
@@ -14,32 +14,32 @@
       "symbol": "FERG",
       "qty": 44,
       "avg_cost": 250.12,
-      "current": 240.00,
-      "pl_pct": -4.05,
+      "current": 239.41,
+      "pl_pct": -4.28,
       "stop": 232.61
     },
     {
       "symbol": "PG",
       "qty": 65,
       "avg_cost": 148.06,
-      "current": 173.70,
-      "pl_pct": 17.32,
+      "current": 174.53,
+      "pl_pct": 17.88,
       "stop": 160.416
     },
     {
       "symbol": "RSG",
       "qty": 44,
       "avg_cost": 218.00,
-      "current": 242.76,
-      "pl_pct": 11.36,
+      "current": 240.72,
+      "pl_pct": 10.42,
       "stop": 231.111
     },
     {
       "symbol": "SPY",
       "qty": 73,
       "avg_cost": 749.541096,
-      "current": 731.42,
-      "pl_pct": -2.42,
+      "current": 732.23,
+      "pl_pct": -2.31,
       "stop": null
     }
   ],
@@ -103,6 +103,12 @@
   ],
   "latest_messages": [
     {
+      "ts": "2026-12-21 08:35 CT",
+      "routine": "market-open",
+      "headline": "Open · no trades · nothing passed the buy test · book healthy",
+      "body": "Re-checked at the bell: no stock earned a buy, nothing tripped a sell or stop change, cash sits at the reserve. GM was closest but still has only one confirming signal (an upgrade) plus a note it trimmed its 2026 profit outlook, so I passed; Jabil (JBL) already ran ~20% and we don't chase. All 3 holdings healthy with safety nets in place: PG +17.9%, RSG +10.4%, Ferguson -4.3% (just rate pressure, no bad news). Account $96,163, up +$289 (+0.30%) early; market up a touch more so we trail by a hair. Cash $10,234 at the ~$10k reserve. Still 0 of 3 weekly buys, two open slots. Watching Wed Dec 23 inflation report (PCE); early close Thu, shut Fri for Christmas."
+    },
+    {
       "ts": "2026-12-21 06:05 CT",
       "routine": "pre-market",
       "headline": "Pre-market · quiet holiday week · no buys planned · book healthy",
@@ -143,12 +149,6 @@
       "routine": "market-close",
       "headline": "Close · equity $94,995 · day +1.68% · SPY +3.30% · alpha −1.62%",
       "body": "Good up-day (+$1,572) but the market's relief bounce ran harder, so we trailed it today and are −0.35% vs SPY +1.95% on the week. No trades at the close; all safety nets in place. Ferguson bounced off its low. Still 0 of 3 weekly buys, two open slots. Friday brings the weekly scorecard plus Micron/Nike earnings reactions."
-    },
-    {
-      "ts": "2026-12-17 12:03 CT",
-      "routine": "midday",
-      "headline": "Midday steady · day +$1,387 (+1.5%) · no trades · trailing SPY on the week",
-      "body": "Nothing to change — all holdings healthy, no stop edits, no buys. Ferguson bounced and has no bad company news (just high rates); I let its safety net stand. Cash is at the ~$10k reserve so no index sweep. We're up nicely today but the market's up more, so we trail it ~2 pts on the week."
     }
   ]
 }

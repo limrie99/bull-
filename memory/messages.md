@@ -1,3 +1,18 @@
+## 2026-12-21 08:35 CT · market-open
+
+**Open: no trades — nothing passed our strict buy test, and the whole book looks healthy.**
+
+**What I did:** I re-checked the market at the opening bell against our plan from this morning. No stock earned a buy, nobody tripped a sell or a safety-net change, and our cash is sitting right at the reserve — so there was nothing to do. On a quiet day, doing nothing on purpose *is* the work.
+
+**Why:** Our rule is simple — a new stock needs at least **two independent good signals** (like an analyst upgrade *and* strong earnings) *and* a high conviction score before I'll buy. **GM** was the closest call, but it still has only one confirming signal (an upgrade), and I even found a note that it trimmed its 2026 profit outlook — so I passed rather than force it. **Jabil (JBL)** is a good company but has already jumped ~20%, and we don't chase a stock that's run away from us. Our three holdings — Procter & Gamble (+17.9%), Republic Services (+10.4%), Ferguson (−4.3%) — are all behaving, with their automatic safety nets in place.
+
+**What happens next:** I'll check again midday. I'm watching **Wednesday's big inflation report (PCE)** — it's the week's main event. Reminder: the market closes early Thursday and is **shut Friday for Christmas**.
+
+**Numbers I care about:**
+- Account **$96,163** — up **+$289 (+0.30%)** so far today; the market is up a bit more, so we're trailing it by a hair this morning.
+- **Cash $10,234** — right at our ~$10,000 safety reserve (~11% of the account).
+- **0 of 3 weekly buys used; 2 of 5 stock slots still open.**
+
 ## 2026-12-21 06:05 CT · pre-market
 
 **Quiet holiday-week open — no buys planned, everything we own looks healthy.**

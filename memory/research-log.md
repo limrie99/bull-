@@ -1,3 +1,34 @@
+## 2026-12-21 — market-open (Mon; week 12/21–12/24, day 1; NO trades — no name clears the gate; two open slots carried)
+
+**Clock gate.** `market_clock.py --slot market-open --claim` → **DUE** (America/New_York 09:32 EST, 2.57 min after the 9:30 ET bell; winter cron `30 14 * * 1-5`, real winter ring — fired 14:32 UTC, NOT an early summer `30 13` alarm), `wait_seconds`=0. `/v2/clock` **is_open=true** (next_close 2026-12-21T16:00 ET; genuinely open). `--claim --owner bull` → **CLAIMED** (2026-12-21). Secrets: 4 required keys non-empty; EQUIBLES empty → skip. Inbox **no Pending**; Astra **no proposals**. Tight slot → no full fan-out; targeted live re-validation of the pre-market plan (one Perplexity check on GM for a 2nd signal).
+
+**Account (live, ~09:35 ET):** equity **$96,163.05** · cash **$10,233.96 (10.64%)** · long_mv $85,929.09 (89.36%) · last_equity (prior close Fri 12/18) $95,873.59 → **day +$289.46 / +0.30%** (early marks; loss cap nowhere near −3%). Positions (live): FERG 44 (−4.28%, $10,533.82, last 239.41), PG 65 (+17.88%, $11,344.45, last 174.53), RSG 44 (+10.42%, $10,591.46, last 240.72), SPY **73** (−2.31%, $53,452.79, avg 749.5411, last 732.23 = ~55.6% of book). **Exactly 3 open orders re-verified live** (FERG hard 232.61 `ea91d0f9`; PG trail 160.416 `272e2864`; RSG trail 231.111 `135c200e`) + SPY 73 unencumbered. Conviction sleeve **3/5 — two open slots**. Weekly conviction buys **0/3**. Defensive count **2/3** → next buy must be NON-defensive (beta ≥1.0). SPY day ~+0.68% (727.31→732.23) vs book +0.30% → **day-alpha ~−0.38%** (the stock sleeve lagged a modest up-open; large SPY sleeve kept us close).
+
+### Open-slot decision — NO conviction buy (re-validated the pre-market scores live)
+- **GM (General Motors, autos, beta ~1.2–1.3)** was the pre-market NEAR-TRIGGER name (1 verified signal: HSBC Hold→Buy PT $105, Dec 16). Live Perplexity check for a 2nd distinct bullish signal in the Dec 16–21 window → **none found**: HSBC remains the only new analyst action; no in-window earnings beat, guidance raise, or insider buying surfaced. Worse, a **Dec 18 update reports LOWER 2026 net-income/diluted-EPS guidance ranges** (a potential negative). → GM stays **below the gate** (1 signal, and a fresh soft-guidance flag). **PASS.**
+- **JBL (Jabil)** — 2 signals but Conviction ~66 and **+19.5% extended** above the 50-day; chasing a gap into thin holiday tape = poor R/R. **PASS** (watch-to-buy only on a pullback toward the 50d).
+- No other candidate close: CAT (1 signal, PT data inconsistent/unverified), GEV (negative revision — MS cut PT), KMX/PANW/ETN all WATCH-only. **Gate check: NO name clears both 2+ verified signals AND Conviction ≥70.** Per the anti-manufacturing rule I do not invent a 2nd signal; two open slots carry into their ~10th week. Parking idle cash in the SPY floor is the disciplined alternative — but cash is at the cushion (below), so nothing to deploy.
+
+### Sells / conversions — NONE
+- No −7% breach: FERG −4.28% (last 239.41, ~2.9% above its 232.61 hard stop); PG +17.88% & RSG +10.42% green on server-managed trailing stops; SPY −2.31% (index-floor sleeve, exempt by design). No thesis break, guidance cut, downgrade, litigation, or exec departure on FERG/PG/RSG — all INTACT. FERG weakness = macro/rate (10Y ~4.98%), not company-specific (it raised its outlook on the Q1 call). No position at the +5% hard→trailing convert line except PG/RSG already on trailing stops.
+
+### SPY same-day sweep — action: NONE
+- `spy_floor.py --equity 96163.05 --cash 10233.96 --spy-price 732.23 --spy-shares 73 --stock-market-value 32469.73 --stock-buy-dollars 0` → **`action: none`** (cash_after $10,233.96, buffer $10,000; "already within one SPY share of the cushion"). spy_target 55.84% / $53,693.32 vs 73 sh held ($53,452.79) — essentially on target. Nothing idle to sweep; the two open stock slots are intentionally still-SPY until a name clears the gate on a clean entry.
+
+### Net: 0 conviction buys, 0 sells, 0 conversions, 0 SPY sweep
+- 0/3 weekly stock buys (unchanged), two open slots carried. Exactly 3 open orders + SPY (73) unencumbered, all intact. **No Telegram** (no conviction trade or stop event; the mandatory daily push is the close routine).
+
+**Handoff → midday (Mon 2026-12-21, 1:00 PM ET / 12:00 PM CT):**
+- **Clock gate first:** `market_clock.py --slot midday --claim` (winter cron `0 18 * * 1-5`); verify `/v2/clock` is_open=true; claim + push before any order.
+- **★ GM — NEAR-TRIGGER but still 1 signal + a soft-guidance flag.** Re-check only if a verified 2nd bullish signal appears intraday AND the soft-guidance item is clarified/benign. Otherwise it stays benched. Do NOT force a single-signal entry.
+- **★ JBL — watch for a pullback toward the 50d on a non-hostile tape; do NOT chase the +19.5% gap.**
+- **★ FERG (closest-to-stop WATCH).** ~2.9% above hard 232.61; weakness is macro/rate, thesis intact. If it breaks intraday, LET the hard stop work — do NOT pre-empt.
+- **★ SPY same-day sweep (standing):** cash AT the $10k cushion → `spy_floor.py` returns `none` unless a stop/trim frees cash above the cushion. Re-run live; SPY market order ONLY if it says buy. Not a weekly stock buy.
+- **★ +5% convert check:** only FERG carries a hard stop; convert to trailing only if it crosses ~$262.63 (far off). PG/RSG trailing floors ratchet server-side on new highs — re-read live.
+- **Positions held with stops — do NOT flatten.** Re-verify exactly 3 open orders + SPY (73) unencumbered.
+- **Daily loss cap** blocks all new buys (incl. SPY sweep) if the book turns down >3% intraday (currently +0.30%).
+- **Macro:** thin holiday week; no US data today. **★ Wed 12/23 8:30 ET PCE** is the week's pivot. Thu 12/24 early close 1 PM ET; Fri 12/25 CLOSED.
+
 ## 2026-12-21 · pre-market
 
 **Clock/gate:** `market_clock.py --slot pre-market` → **DUE** (07:03 EST, 3 min after the 7:00 ET bell; winter cron `0 12 * * 1-5`), wait_seconds=0. `/v2/clock` **is_open=false**, next_open 2026-12-21 09:30 ET → correct for pre-market (market closed). Slot **CLAIMED** (`--owner pre-market`, 2026-12-21) and pushed HEAD:main (b1a2a7c→c947a8e) before research. 4 required keys non-empty; EQUIBLES empty (signal #7 skipped). Inbox **no Pending**; Astra **no proposals**. 4-agent Perplexity fan-out (macro / earnings / position / scout), all returned. **NO TRADES (market closed; research-only).**

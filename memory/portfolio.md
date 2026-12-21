@@ -1,46 +1,44 @@
 # Portfolio
 
-**Last updated:** 2026-12-18 16:01 ET (**MARKET-CLOSE routine**, Fri · week 12/14–12/18 day 5 — **no trades all day**: all theses intact; no sells, no stop edits, no SPY sweep (market closed), no buys). Clock gate: `market_clock.py --slot market-close --wait` → **DUE** (16:01 EST, 2 min after the 4:00 PM ET bell; winter cron `0 21 * * 1-5`), `wait_seconds`=0. `/v2/clock` **is_open=false** (bell rang 16:00; next_open Mon 12/21 09:30 ET) → close is genuinely due. Slot-stamp: market-close `--claim --owner market-close` **CLAIMED** (2026-12-18). 4 required keys non-empty; EQUIBLES empty (skip). Inbox **no Pending**; Astra **no proposals**. **Mandatory daily close scorecard + Telegram push sent.**
+**Last updated:** 2026-12-21 09:35 ET (**MARKET-OPEN routine**, Mon · week 12/21–12/24 day 1 — **no trades**: no name clears the buy-gate, no sells, no stop edits, no SPY sweep). Clock gate: `market_clock.py --slot market-open --claim` → **DUE** (09:32 EST, 2.57 min after the 9:30 ET bell; winter cron `30 14 * * 1-5`; fired 14:32 UTC — real winter ring, not an early summer alarm), `wait_seconds`=0. `/v2/clock` **is_open=true** (next_close 2026-12-21T16:00 ET) → open genuinely due. Slot `--claim --owner bull` **CLAIMED** (2026-12-21). 4 required keys non-empty; EQUIBLES empty (skip). Inbox **no Pending**; Astra **no proposals**.
 
-**Account (closing, 16:01 ET):** equity **$95,848.04** · cash **$10,233.96 (10.68%)** · long_mv $85,614.08 (89.32%) · last_equity (prior close Thu 12/17) $95,019.40 → **day +$828.64 / +0.87%**. status ACTIVE, trading_blocked false. Loss cap NOT in play (book UP on the day). **Week-to-date** (vs Fri 12/11 close base $95,331.22): **+0.54%**; SPY week (vs 705.35 → close 727.31) **+3.11%** → **alpha week −2.57%** (relief/oversold-bounce tape favored higher-beta names we don't hold; our defensive tilt + big SPY sleeve tracked but lagged the up-move). **Day-alpha today −0.27%** (portfolio +0.87% vs SPY +1.15% — the large index sleeve kept us close).
+**Account (live, 09:35 ET):** equity **$96,163.05** · cash **$10,233.96 (10.64%)** · long_mv $85,929.09 (89.36%) · last_equity (prior close Fri 12/18) $95,873.59 → **day +$289.46 / +0.30%**. status ACTIVE, trading_blocked false. Loss cap NOT in play (book UP on the day). **Day-alpha ~−0.38%** (SPY ~+0.68% [727.31→732.23] vs book +0.30% — the stock sleeve lagged a modest up-open; the large SPY sleeve kept us close). Week-to-date base = Fri 12/18 close $95,848.04.
 
-## Positions (3 conviction stocks + 1 index-floor sleeve) — CLOSING marks 16:01 ET
+## Positions (3 conviction stocks + 1 index-floor sleeve) — LIVE marks 09:35 ET
 | Symbol | Shares | Avg Cost | Last | P/L % | MV | Stop | Entry Date | Thesis (1 line) |
 |---|---|---|---|---|---|---|---|---|
-| FERG | 44 | 250.12 | 239.33 | −4.31% | $10,530.52 | **−7% HARD (GTC)** `232.61` | 2026-11-18 | Ferguson — plumbing/HVAC/industrial distributor. Q1 FY27 beat+raise + onshoring/data-center demand; raised outlook on the call. Beta ~1.11. **Closest-to-stop (~2.88% above 232.61).** Weakness purely macro/rate (10Y ~4.9%), thesis INTACT. +5% convert line $262.63 (far off). |
-| PG | 65 | 148.06 | 174.28 | +17.71% | $11,328.20 | **10% TRAILING (GTC)** floor `160.416` (hwm 178.24) | 2026-10-08 | Procter & Gamble — staples diversifier. Dec 15–16 upgrades (Piper OW $194; Citi top pick $205); Dec 16 Wells Fargo trim $196→$188 kept Buy; Jefferies Buy $196. Biggest winner. HOLD. |
-| RSG | 44 | 218.00 | 242.76 | +11.36% | $10,681.44 | **10% TRAILING (GTC)** floor `231.111` (hwm 256.79) | 2026-09-18 | Republic Services — defensive waste. Dec 16 Barclays Overweight PT $274. HOLD. |
-| SPY | 73 | 749.5411 | 727.30 | −2.97% | $53,092.90 | **NONE — index-floor sleeve, deliberate no-stop carve-out** | 2026-08-10→12-17 | S&P 500 market floor (Lauren-approved Option B + same-day sweeps). Own sleeve, EXEMPT from ≤20%/max-5/max-3-per-week; NO stop. ~55.4% of book, on target. It IS the benchmark. |
+| FERG | 44 | 250.12 | 239.41 | −4.28% | $10,533.82 | **−7% HARD (GTC)** `232.61` | 2026-11-18 | Ferguson — plumbing/HVAC/industrial distributor. Q1 FY27 beat+raise + onshoring/data-center demand; raised outlook on the call. Beta ~1.11. **Closest-to-stop (~2.9% above 232.61).** Weakness purely macro/rate (10Y ~4.98%), thesis INTACT. +5% convert line $262.63 (far off). |
+| PG | 65 | 148.06 | 174.53 | +17.88% | $11,344.45 | **10% TRAILING (GTC)** floor `160.416` (hwm 178.24) | 2026-10-08 | Procter & Gamble — staples diversifier. Dec 15–18 upgrades (Piper OW $194; Citi top pick $205; BofA Buy PT raised to $205 on Dec 18). Biggest winner. HOLD. |
+| RSG | 44 | 218.00 | 240.72 | +10.42% | $10,591.46 | **10% TRAILING (GTC)** floor `231.111` (hwm 256.79) | 2026-09-18 | Republic Services — defensive waste. Dec 16 Barclays Overweight PT $274. HOLD. |
+| SPY | 73 | 749.5411 | 732.23 | −2.31% | $53,452.79 | **NONE — index-floor sleeve, deliberate no-stop carve-out** | 2026-08-10→12-17 | S&P 500 market floor (Lauren-approved Option B + same-day sweeps). Own sleeve, EXEMPT from ≤20%/max-5/max-3-per-week; NO stop. ~55.6% of book, on target. It IS the benchmark. |
 
-**Conviction sleeve: 3 of 5 — TWO open slots carried** (NOC exit + long-carried). **Conviction buys used this week (12/14–12/18): 0 of 3.** **Cash buffer: 10.68%** ($10,233.96 — at the $10k cushion; nothing to sweep). Largest non-index single name PG $11,328.20 (~11.82% of equity — well under the 20% cap). **Defensive count: 2 of 3** (PG, RSG) — next conviction buy must be NON-defensive (beta ≥1.0). SPY ~55.4% of book.
+**Conviction sleeve: 3 of 5 — TWO open slots carried** (NOC exit + long-carried). **Conviction buys used this week (12/21–12/24): 0 of 3.** **Cash buffer: 10.64%** ($10,233.96 — at the $10k cushion; nothing to sweep). Largest non-index single name PG $11,344.45 (~11.80% of equity — well under the 20% cap). **Defensive count: 2 of 3** (PG, RSG) — next conviction buy must be NON-defensive (beta ≥1.0). SPY ~55.6% of book.
 
 ## Today's realized trades
-- **(close) NO trades.** NO trades at any slot today (pre-market research-only; open declined ETN on entry; midday steady; close steady). No sells, no +5% conversions, no new buys. **SPY sweep NOT run at the close — market already closed** (is_open=false; sweep only runs while the market is open), and cash was at the $10k cushion anyway.
+- **(market-open) NO trades.** No conviction buy (no name clears 2+ verified signals AND Conviction ≥70 — GM only 1 signal + a soft-guidance flag; JBL +19.5% extended). No sells, no +5% conversions. **SPY sweep NOT placed** — `spy_floor.py` returned `action: none` (cash at the $10k cushion, within one SPY share; SPY ~on target at ~55.6% vs 55.84% target).
 
-## Risk checks (MARKET-CLOSE 2026-12-18)
-- **(a) Any position −7% or worse un-stopped?** NO. FERG −4.31% (last 239.33, ~2.88% above hard stop 232.61), PG +17.71%, RSG +11.36%; SPY −2.97% (index-floor sleeve, no stop by design — EXEMPT).
-- **(b) Any position +5%+ needing hard→trailing conversion?** NO. Only FERG carries a hard stop; at −4.31% it is far below the +5% convert line $262.63 → hard stop 232.61 stands. PG/RSG already on trailing stops (server-managed auto-ratchet).
-- **(c) Daily loss cap:** NOT triggered (book +0.87% on the day — up, not down).
-- **(d) Sell signals?** NONE. All three theses INTACT — no −7% breach, thesis break, guidance cut, downgrade, litigation, or exec departure.
+## Risk checks (MARKET-OPEN 2026-12-21)
+- **(a) Any position −7% or worse un-stopped?** NO. FERG −4.28% (last 239.41, ~2.9% above hard stop 232.61), PG +17.88%, RSG +10.42%; SPY −2.31% (index-floor sleeve, no stop by design — EXEMPT).
+- **(b) Any position +5%+ needing hard→trailing conversion?** NO. Only FERG carries a hard stop; at −4.28% it is far below the +5% convert line $262.63 → hard stop 232.61 stands. PG/RSG already on trailing stops (server-managed auto-ratchet).
+- **(c) Daily loss cap:** NOT triggered (book +0.30% on the day — up, not down).
+- **(d) Sell signals?** NONE. All three theses INTACT — no −7% breach, thesis break, guidance cut, downgrade, litigation, or exec departure. FERG's proximity to its stop is macro, not fundamental.
 
-## Stop-management state (open-orders — RE-VERIFIED live 2026-12-18 close, exactly 3)
-- **FERG −7% HARD** `ea91d0f9-6f6d-46c1-a665-b77c6efdc0ec` — stop **232.61**, GTC, resting. qty 44. Closest-to-stop (~2.88% above). Convert at +5% (~$262.63).
+## Stop-management state (open-orders — RE-VERIFIED live 2026-12-21 open, exactly 3)
+- **FERG −7% HARD** `ea91d0f9-6f6d-46c1-a665-b77c6efdc0ec` — stop **232.61**, GTC, resting. qty 44. Closest-to-stop (~2.9% above). Convert at +5% (~$262.63).
 - **PG 10% TRAILING** `272e2864-58a7-471f-93ad-acf3914e5a18` — floor **160.416**, trail 10%, GTC, resting (hwm 178.24). qty 65.
 - **RSG 10% TRAILING** `135c200e-fc09-4a37-95c1-f940b57ae0e3` — floor **231.111**, trail 10%, GTC, resting (hwm 256.79). qty 44.
 - **SPY — NO STOP by design** (index-floor sleeve carve-out). qty 73 unencumbered.
 - Confirmed **exactly 3 open orders total** — 1 hard stop (FERG) + 2 trailing (PG, RSG). SPY unencumbered.
 
-## Strategy status (MARKET-CLOSE 2026-12-18)
-- **Two open slots carried. NO conviction buy (0/3 this week).** ETN (the open's declined lead) stayed benched all day — below the 50-day, no reclaim. No other high-conviction breaking catalyst → NO new buy, correct per discipline.
-- **SPY sweep: not run (market closed at the close slot).** Cash at the $10k cushion; SPY ~on target (~55.4% of book).
-- **Events runway:** Fed funds 4.00–4.25% (chair Warsh), hawkish; **Jan-hike odds ~87%**. 10Y ~4.9% keeps rate pressure on FERG. Today was a risk-on relief bounce + **quad-witching** (quarterly options expiry). MU/NKE reported AMC Thu → today's reaction was elsewhere (neither a holding). Market closed Mon 12/21 next session.
+## Strategy status (MARKET-OPEN 2026-12-21)
+- **Two open slots carried. NO conviction buy (0/3 this week).** Gate check: no name clears 2+ verified signals AND Conviction ≥70. GM (NEAR-TRIGGER) has only the HSBC Dec 16 upgrade (1 signal) and a fresh Dec 18 soft-guidance flag → PASS. JBL has 2 signals but is +19.5% extended (chase risk) → PASS. No forced entry; parking stays in SPY.
+- **SPY sweep: not run (cash at the $10k cushion, within one SPY share).** SPY ~on target (~55.6% of book).
+- **Events runway:** thin holiday week; no US data Mon. **★ Wed 12/23 8:30 ET PCE (Fed's preferred inflation gauge) + Q3 GDP 3rd est + durable goods = the week's pivot.** Thu 12/24 early close 1 PM ET; **Fri 12/25 market CLOSED (Christmas).** 10Y ~4.98% keeps rate pressure on FERG; oil spiked to ~$80–82 on Mideast tensions. Standing read: Fed funds 4.00–4.25%, hawkish, ~87% Jan-hike odds (Wed PCE is the swing).
 
-## Handoff → weekly-review (Fri 2026-12-18, 4:00 PM CT / 5:00 PM ET — SEPARATE SLOT)
-- **★ FULL WEEKLY REVIEW owed at the weekly-review slot** — honest retro, alpha vs SPY week, dated changelog. Base Fri 12/11: portfolio $95,331.22, SPY 705.35. This week: portfolio **+0.54%** vs SPY **+3.11%**, **alpha −2.57%**. The relief rally favored higher-beta names we don't hold — the designed-in cost of the defensive tilt. Structural A/B still open with Lauren — **default Option A**; an up-tape week like this is NOT a reason to switch unilaterally.
-- **★ Beta gap is the week's open question:** defensive count 2/3 (PG, RSG); next conviction buy must be NON-defensive (beta ≥1.0) to close the gap. Two open slots. ETN is the lead non-defensive idea but only buyable on a 50-day reclaim — don't chase.
-- **★ FERG — closest-to-stop WATCH** (~2.88% above hard 232.61). Macro/rate weakness, thesis intact. If it breaks, LET the hard stop work — do NOT pre-empt.
-
-## Handoff → pre-market (Mon 2026-12-21, 6:00 AM CT / 7:00 AM ET)
-- **Clock gate first:** `market_clock.py --slot pre-market --wait` (winter cron `0 12 * * 1-5`). Mon 12/21 is a normal trading session (Alpaca next_open 2026-12-21 09:30 ET). Research-only; no trades at pre-market.
-- **★ ETN — #1 watchlist.** Buy only on a 50-day reclaim/stabilization. Thesis INTACT. Do NOT chase the breakdown.
+## Handoff → midday (Mon 2026-12-21, 12:00 PM CT / 1:00 PM ET)
+- **Clock gate first:** `market_clock.py --slot midday --claim` (winter cron `0 18 * * 1-5`); verify `/v2/clock` is_open=true; claim + push before any order.
+- **★ GM — NEAR-TRIGGER but still 1 signal + soft-guidance flag.** Re-score only on a verified 2nd bullish signal AND clarification of the Dec 18 guidance item. Do NOT force a single-signal entry.
+- **★ JBL — watch for a pullback toward the 50d; do NOT chase the +19.5% gap.**
+- **★ FERG — closest-to-stop WATCH** (~2.9% above hard 232.61). Macro/rate weakness, thesis intact. If it breaks, LET the hard stop work — do NOT pre-empt.
+- **★ SPY same-day sweep (standing):** cash at the cushion → `spy_floor.py` returns `none` unless a stop/trim frees cash above the cushion. Re-run live; SPY market order ONLY if it says buy. Not a weekly stock buy.
 - **★ Positions held with stops — do NOT flatten.** Re-verify exactly 3 open orders + SPY (73) unencumbered.
