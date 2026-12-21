@@ -1,11 +1,11 @@
 {
-  "last_update": "2026-12-21 08:35 CT",
-  "last_routine": "market-open",
+  "last_update": "2026-12-21 12:03 CT",
+  "last_routine": "midday",
   "mode": "paper",
-  "equity": 96163.05,
+  "equity": 95952.19,
   "cash": 10233.96,
-  "day_pl": 289.46,
-  "day_pl_pct": 0.30,
+  "day_pl": 78.60,
+  "day_pl_pct": 0.08,
   "week_pl_pct": null,
   "spy_week_pct": null,
   "alpha_week_pct": null,
@@ -14,32 +14,32 @@
       "symbol": "FERG",
       "qty": 44,
       "avg_cost": 250.12,
-      "current": 239.41,
-      "pl_pct": -4.28,
+      "current": 238.185,
+      "pl_pct": -4.77,
       "stop": 232.61
     },
     {
       "symbol": "PG",
       "qty": 65,
       "avg_cost": 148.06,
-      "current": 174.53,
-      "pl_pct": 17.88,
+      "current": 173.1522,
+      "pl_pct": 16.95,
       "stop": 160.416
     },
     {
       "symbol": "RSG",
       "qty": 44,
       "avg_cost": 218.00,
-      "current": 240.72,
-      "pl_pct": 10.42,
+      "current": 242.07,
+      "pl_pct": 11.04,
       "stop": 231.111
     },
     {
       "symbol": "SPY",
       "qty": 73,
       "avg_cost": 749.541096,
-      "current": 732.23,
-      "pl_pct": -2.31,
+      "current": 730.66,
+      "pl_pct": -2.52,
       "stop": null
     }
   ],
@@ -103,6 +103,12 @@
   ],
   "latest_messages": [
     {
+      "ts": "2026-12-21 12:03 CT",
+      "routine": "midday",
+      "headline": "Midday steady · day +$79 (+0.08%) · no trades · book healthy",
+      "body": "Quiet, healthy check-in on a holiday-week day — nothing to change. Nobody needed a safety-net adjustment, nothing tripped a sell, no new stock earned a buy, cash at the reserve. Ferguson -4.8% sits ~2% above its auto-sell net (just high rates, no bad news); PG +17% and RSG +11% ride trailing stops. GM still has only one confirming signal, so no buy. We're up a hair today (+$79, +0.08%) while the market's up a bit more, so we trail it ~0.4% so far. Cash $10,234 at the ~$10k reserve. Still 0 of 3 weekly buys, two open slots. Watching Wed Dec 23 inflation report (PCE); full scorecard at the close."
+    },
+    {
       "ts": "2026-12-21 08:35 CT",
       "routine": "market-open",
       "headline": "Open · no trades · nothing passed the buy test · book healthy",
@@ -143,12 +149,6 @@
       "routine": "pre-market",
       "headline": "Pre-market · calm, defensive mix well-placed for a jittery high-rate day",
       "body": "Research only. Thursday's bounce is cooling — futures soft, led down by tech after Micron disappointed; rates high (10Y ~4.97%) and Jan-hike odds up to ~87%. The weakness is in chips/tech we don't own; our steady holdings hold up better. All 3 stocks healthy — Ferguson even raised its forecast. At the open I'll vet one new non-defensive idea, Eaton (ETN), against our strict buy test. Still 0 of 3 weekly buys, two open slots."
-    },
-    {
-      "ts": "2026-12-17 15:02 CT",
-      "routine": "market-close",
-      "headline": "Close · equity $94,995 · day +1.68% · SPY +3.30% · alpha −1.62%",
-      "body": "Good up-day (+$1,572) but the market's relief bounce ran harder, so we trailed it today and are −0.35% vs SPY +1.95% on the week. No trades at the close; all safety nets in place. Ferguson bounced off its low. Still 0 of 3 weekly buys, two open slots. Friday brings the weekly scorecard plus Micron/Nike earnings reactions."
     }
   ]
 }

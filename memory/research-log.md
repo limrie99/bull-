@@ -18395,3 +18395,29 @@ Conviction sleeve **4/5 — ONE open slot** (carried; 7+ weeks idle, no clean no
   - Beta gap: defensive count 2/3; next conviction buy MUST be non-defensive (beta ≥1.0). ETN is the lead idea but only buyable on a 50-day reclaim — watch Monday. Any other clean 2-signal setup?
   - FERG into Monday: closest-to-stop (~2.9% above 232.61), weakness is purely macro/rate (10Y ~4.9%, Jan-hike odds ~87%). If rates re-tighten and it breaks, LET the hard stop work.
   - Next session Mon 12/21 (Alpaca next_open 09:30 ET); holiday-shortened week ahead — confirm the clock each slot.
+
+## 2026-12-21 · MIDDAY (13:03 ET / 12:03 CT) — steady, no changes
+**Clock gate:** `market_clock.py --slot midday --claim` → DUE (13:03 EST, +3.17 min into the 1:00 PM ET slot; winter cron `0 18 * * 1-5`; fired 18:03 UTC — real winter ring). `/v2/clock` is_open=true (next_close 16:00 ET). Slot CLAIMED (owner bull). 4 required keys present; EQUIBLES empty (skip). Inbox no Pending; Astra no proposals.
+
+**Live account 13:03 ET:** equity $95,952.19 · cash $10,233.96 (10.67%) · long_mv $85,718.23 · last_equity (Fri 12/18 close) $95,873.59 → day +$78.60 / +0.08%. Book faded ~$211 off the 09:35 open snapshot ($96,163) as the morning bid cooled, still green on the day.
+**Day-alpha ≈ −0.36%:** SPY 727.39 (Fri close) → 730.595 = +0.44% vs book +0.08%. The large SPY sleeve (~55.6%) keeps us tracking; the stock sleeve lagged a modest up-tape (the same defensive up-day underparticipation characteristic, noise-level here).
+
+**Positions (live):** FERG 44 @250.12, last 238.185, −4.77%, ~2.3% above hard 232.61 — closest-to-stop, macro/rate weakness, thesis INTACT. PG 65 @148.06, last 173.1522, +16.95%, trailing floor 160.416. RSG 44 @218.00, last 242.07, +11.04%, trailing floor 231.111. SPY 73 @749.5411, last 730.66, −2.52%, no stop (index sleeve).
+
+**Risk (Research/Risk/Trader):**
+- **Risk:** (a) nothing at −7%+ un-stopped → no 4-hour news check triggered. (b) No +5% hard→trailing conversion due (FERG is the only hard-stop name and is negative; PG/RSG already trailing). (c) Loss cap not in play (book up +0.08%). (d) No sell signals — all theses intact.
+- **Research:** No breaking midday catalyst. GM still single-signal (HSBC Dec 16 upgrade) + unresolved Dec-18 soft-guidance flag; JBL 2 signals but +19.5% extended (chase risk). Neither clears 2 signals + Conviction ≥70 on a clean entry.
+- **Trader:** No order. `spy_floor.py` (equity 95952.19, cash 10233.96, spy_price 730.595, spy_shares 73, stock_mv 32386.11) → action:none, "cash within one SPY share of the cushion; nothing to sweep"; spy_target_dollars 53566.08 / 55.83% vs 73 sh held ($53,338). Confirmed exactly 3 open orders + SPY unencumbered.
+
+**Weekly/sleeve state:** conviction buys 0/3 this week; sleeve 3/5 (two open slots); defensive count 2/3 (PG, RSG) → next conviction buy must be non-defensive (beta ≥1.0). PG largest non-index single name at ~11.73% of equity (<20% cap).
+
+**Macro:** thin holiday week. ★ Wed 12/23 8:30 ET PCE + Q3 GDP 3rd est + durable goods = the pivot. Thu 12/24 early close 1 PM ET; Fri 12/25 CLOSED. 10Y ~4.98%; oil ~$80–82 (Mideast). Fed funds 4.00–4.25%, ~87% Jan-hike odds.
+
+**Handoff → market-close (Mon 2026-12-21, 15:00 CT / 16:00 ET):**
+- Clock gate first (`--slot market-close --claim`); confirm the bell is not >20 min away before the scorecard.
+- ★ MANDATORY daily close scorecard + Telegram push — plain-English up/down vs SPY in the first two lines; never skipped.
+- ★ FERG closest-to-stop WATCH (~2.3% above hard 232.61) — macro, thesis intact; let the hard stop work if it breaks.
+- ★ GM near-trigger but still 1 signal + soft-guidance flag — re-score only on a verified 2nd signal; do NOT force a single-signal entry.
+- ★ JBL — do NOT chase the +19.5% gap.
+- ★ SPY same-day sweep standing: spy_floor.py returns `none` at the cushion unless a stop/trim frees cash; the close bell usually rings before a fresh sweep — carry freed cash to the next open.
+- ★ Positions held with stops — do NOT flatten; re-verify exactly 3 open orders + SPY (73) unencumbered.

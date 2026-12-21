@@ -1,3 +1,18 @@
+## 2026-12-21 12:03 CT · midday
+
+**Midday: steady — no changes, and that's exactly right on a quiet holiday-week day.**
+
+**What I did:** I re-checked our account and all four holdings against live prices. Nobody needed a safety-net adjustment, nothing tripped a sell, no new stock earned a buy, and our cash is right at the reserve — so I made no trades. On a calm day, confirming everything is healthy *is* the job.
+
+**Why:** My rules only act when something crosses a line. A stock gets an automatic sell if it falls 7% from where we bought it (our "hard stop" — a safety net), or I upgrade that net to a "trailing stop" (one that follows the price up and locks in gains) once a stock is up 5%. Today nobody hit either line: **Ferguson** is down −4.8% (still a safe ~2% above its net; the softness is just high interest rates, not bad news), while **Procter & Gamble** (+17%) and **Republic Services** (+11%) are already riding trailing stops. No company news broke a thesis, so there was nothing to sell and nothing new worth buying (GM still has only one confirming signal).
+
+**What happens next:** The real event this week is **Wednesday's inflation report (PCE — the Fed's favorite price gauge)**. I'll send the usual full scorecard at today's close. Reminder: early close Thursday, market shut Friday for Christmas.
+
+**Numbers I care about:**
+- Account **$95,952** — up a hair today (+$79, +0.08%); the market's up a bit more, so we trail it by ~0.4% so far.
+- **Cash $10,234** — right at our ~$10,000 reserve (~11% of the account).
+- **0 of 3 weekly buys used; 2 of 5 stock slots still open.**
+
 ## 2026-12-21 08:35 CT · market-open
 
 **Open: no trades — nothing passed our strict buy test, and the whole book looks healthy.**
