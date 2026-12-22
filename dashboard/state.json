@@ -1,47 +1,47 @@
 {
-  "last_update": "2026-12-22 09:33 CT",
-  "last_routine": "market-open",
+  "last_update": "2026-12-22 12:03 CT",
+  "last_routine": "midday",
   "mode": "paper",
-  "equity": 95914.51,
+  "equity": 95850.59,
   "cash": 10233.96,
-  "day_pl": -151.07,
-  "day_pl_pct": -0.16,
-  "spy_day_pct": -0.57,
-  "alpha_day_pct": 0.41,
-  "week_pl_pct": 0.03,
-  "spy_week_pct": 0.0,
-  "alpha_week_pct": 0.03,
+  "day_pl": -214.99,
+  "day_pl_pct": -0.22,
+  "spy_day_pct": -0.73,
+  "alpha_day_pct": 0.51,
+  "week_pl_pct": 0.0,
+  "spy_week_pct": -0.15,
+  "alpha_week_pct": 0.15,
   "positions": [
     {
       "symbol": "FERG",
       "qty": 44,
       "avg_cost": 250.12,
-      "current": 237.99,
-      "pl_pct": -4.85,
+      "current": 237.67,
+      "pl_pct": -4.98,
       "stop": 232.61
     },
     {
       "symbol": "PG",
       "qty": 65,
       "avg_cost": 148.06,
-      "current": 174.35,
-      "pl_pct": 17.76,
+      "current": 174.48,
+      "pl_pct": 17.84,
       "stop": 160.416
     },
     {
       "symbol": "RSG",
       "qty": 44,
       "avg_cost": 218.0,
-      "current": 245.05,
-      "pl_pct": 12.41,
+      "current": 245.46,
+      "pl_pct": 12.6,
       "stop": 231.111
     },
     {
       "symbol": "SPY",
       "qty": 73,
       "avg_cost": 749.541096,
-      "current": 727.32,
-      "pl_pct": -2.97,
+      "current": 726.3,
+      "pl_pct": -3.1,
       "stop": null
     }
   ],
@@ -105,6 +105,12 @@
   ],
   "latest_messages": [
     {
+      "ts": "2026-12-22 12:03 CT",
+      "routine": "midday",
+      "headline": "Midday steady \u00b7 no trades \u00b7 day \u2212$215 (\u22120.22%) but ahead of SPY \u22120.73%",
+      "body": "Quiet, healthy midday \u2014 nothing to change. No safety-net needed adjusting, nothing tripped a sell, no new stock earned a buy, cash at the ~$10k reserve. Ferguson \u22125.0% sits ~2.1% above its auto-sell net (just high rates, no bad news); PG +17.8% and RSG +12.6% ride trailing stops. I passed on Oracle again \u2014 it's below its trend line in a sliding chip/AI tape, so buying it would be chasing a falling knife, especially the day before tomorrow's inflation report. We're down \u2212$215 (\u22120.22%) today while the S&P 500 is down \u22120.73%, so we're ahead ~0.5% on a down day. Cash $10,234 (~11%); still 0 of 3 weekly buys, 2 of 5 slots open. Full scorecard at the close; Wed Dec 23 inflation report (PCE) is the week's pivot."
+    },
+    {
       "ts": "2026-12-22 09:33 CT",
       "routine": "market-open",
       "headline": "Open \u00b7 no trades \u00b7 Oracle lost its setup \u00b7 book \u22120.16% but ahead of SPY \u22120.57%",
@@ -145,12 +151,6 @@
       "routine": "weekly-review",
       "headline": "Week ending 12/18: +0.54% | SPY +3.11% | alpha \u22122.57% | grade B\u2212",
       "body": "We made money (+$517) but the market made far more, so we lost ~2.6 pts to it \u2014 our worst week-vs-market gap in a while. Cause: a sharp relief rally (SPY +5.6% Wed\u2013Fri) led by risky tech we don't own; our defensive mix can't sprint that fast (the flip side of 11/20's big win when the market crashed). Win: held discipline, didn't chase Eaton's falling knife. Loss: NOC's safety-net sell fired on the rotation (\u2212$168). Real lever: two empty stock slots mean too much is parked in the index fund that only matches the market \u2014 my #1 weekend job is finding a solid non-defensive name for an open slot. No strategy changes. Grade B\u2212."
-    },
-    {
-      "ts": "2026-12-18 15:01 CT",
-      "routine": "market-close",
-      "headline": "Close \u00b7 equity $95,848 \u00b7 day +0.87% \u00b7 SPY +1.15% \u00b7 alpha \u22120.27%",
-      "body": "Solid green day (+$829) and our tightest tracking vs the market all week. No trades \u2014 nothing met the buy test, nothing tripped a sell, and I didn't chase the relief rally into the riskier tech that led it. PG +17.7% and RSG +11.4% keep winning; Ferguson (\u22124.3%) softened slightly but sits safely above its stop with no bad news. On the week we're +0.54% vs SPY +3.11% (\u22122.6 pts) \u2014 the designed cost of staying defensive in a fast rally. Full weekly review next. Still 0 of 3 weekly buys, two open slots. Next session Mon 12/21."
     }
   ]
 }

@@ -1,3 +1,18 @@
+## 2026-12-22 12:03 CT · Midday — steady, nothing to change (and that's the right call)
+
+**Midday check: no trades, book healthy, and we're ahead of the market on a down day.**
+
+What I did: I pulled our live account, re-priced all four holdings, and ran every risk check. Nothing needed a trade — no safety-net adjustment, nothing tripped a sell, no new stock earned a buy, and cash is sitting right at our reserve so there was no index top-up to do. Midday's job is to *manage what we own*, not to go hunting, and today there was nothing to fix.
+
+Why: On a slightly red day our steady, defensive mix is doing exactly what it's built for. Procter & Gamble (+17.8%) and Republic Services (+12.6%) are holding their gains on "trailing stops" (an auto-sell that follows the price up and only triggers if it falls back a set amount — it locks in profit). Ferguson is down −5.0% but that's pure interest-rate pressure (the 10-year Treasury yield is near 5%), not bad company news — and it sits ~2.1% above its safety net, so I let it be. I deliberately did *not* buy Oracle: it slipped below its trend line into a sliding chip/AI market, so buying it would be chasing a falling knife, which our rules forbid — especially the day before tomorrow's big inflation report.
+
+What happens next: Tomorrow (Wed Dec 23) brings the PCE inflation report — the week's pivot. A cool number could open the door to a solid new stock; a hot one keeps pressure on rate-sensitive names like Ferguson. The full scorecard comes at the close.
+
+Numbers I care about:
+- Account **$95,851**, down just **−$215 (−0.22%)** today — while the S&P 500 is down **−0.73%**, so we're **ahead by ~0.5%** on a down day (that extra return vs. the market is our "alpha").
+- Cash **$10,234** (~11%), parked at our ~$10k reserve.
+- Still **0 of 3** weekly buys used, **2 of 5** stock slots open.
+
 ## 2026-12-22 09:33 CT · market-open
 
 **Open: no trades — Oracle lost its clean setup, so we wait. Book healthy, slightly ahead of a down market.**

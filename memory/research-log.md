@@ -18520,3 +18520,29 @@ Conviction sleeve **4/5 — ONE open slot** (carried; 7+ weeks idle, no clean no
 - ★ JBL — do NOT chase the +19.5% gap.
 - ★ SPY same-day sweep standing: spy_floor.py returns `none` at the cushion unless a stop/trim frees cash; the close bell usually rings before a fresh sweep — carry freed cash to the next open.
 - ★ Positions held with stops — do NOT flatten; re-verify exactly 3 open orders + SPY (73) unencumbered.
+
+---
+
+## 2026-12-22 13:03 ET · MIDDAY (Tue, week 12/21–12/24 day 2) — steady hold, NO trades / NO risk actions / NO sweep
+
+**Clock gate:** `market_clock.py --slot midday --wait --claim --owner midday` → **DUE** (now 13:03 EST, 3.0 min after the 1:00 PM slot bell; winter cron `0 18 * * 1-5`, fired 18:03 UTC = real winter ring, NOT an early summer `0 17` alarm) and **CLAIMED** (2026-12-22, pushed before any order). `/v2/clock` `is_open:true`, next_close 16:00 ET. Keys: 4 required non-empty, EQUIBLES empty (skip). Inbox no Pending; Astra no proposals (`astra-proposals.md` still "No proposals yet").
+
+**Live account (~13:03 ET):** equity $95,850.59 · cash $10,233.96 (10.68%) · long_mv $85,616.63 · last_equity (prior close Mon 12/21) $96,065.58 → intraday −$214.99 (−0.224%). status ACTIVE, trading_blocked false. SPY 726.23 vs prev close 731.55 → −0.73%. **Book −0.224% vs SPY −0.73% → +~0.51 pt intraday alpha** (defensive sleeve out-defending a down-tape; the close owns the official scorecard).
+
+**Positions (live marks):** FERG 44 @ 250.12 → 237.67, −4.98%, mv $10,457.48 (hard stop 232.61, ~2.1% above — closest-to-stop). PG 65 @ 148.06 → 174.48, +17.84%, mv $11,341.20 (trailing floor 160.416, hwm 178.24). RSG 44 @ 218.00 → 245.46, +12.60%, mv $10,800.24 (trailing floor 231.111, hwm 256.79). SPY 73 @ 749.5411 → 726.30, −3.10%, mv $53,019.94 (index-floor sleeve, NO stop). Open orders re-verified: exactly 3 (FERG hard, PG+RSG trailing); SPY 73 unencumbered.
+
+**Risk (priority order):**
+- **Research:** No new thesis, no high-conviction breaking catalyst at midday. ORCL stays broken (slipped below 50-day at the open into a melting semis/AI tape pre-PCE, Conviction <70) → WAIT through Wed 12/23 PCE; do not chase. JBL extended (PASS); GM 1 signal (PASS).
+- **Risk:** (a) none at −7% or worse → no mandatory 4-hour news check (FERG −4.98% is the closest, ~2.1% above the 232.61 hard stop; macro/rate weakness, thesis intact). (b) FERG is the only hard-stop name, at −4.98%, far below the +5% convert line $262.63 → no hard→trailing conversion. PG/RSG lasts below hwms → trailing floors unchanged. (c) daily loss cap: −0.224% intraday, not breached. (d) no sell signals — all three theses intact (no −7% breach, thesis break, guidance cut, downgrade, litigation, exec departure).
+- **Trader:** nothing to execute. No buy (midday = manage, not originate; nothing cleared the gate). No sell. No stop edit. SPY sweep: `spy_floor.py --equity 95850.59 --cash 10233.96 --spy-price 726.30 --spy-shares 73 --stock-market-value 32598.92` → action `none`, "Cash is already within one SPY share of the cushion" (buffer $10,000; spy_target $53,251.67 / 55.56% vs held $53,019.94 — gap ~$232, <1 share). Not a weekly stock buy.
+
+**Weekly budget:** 0 of 3 conviction buys used; sleeve 3 of 5 (2 open slots); defensive count 2 of 3 (PG, RSG) → next conviction buy must be NON-defensive (beta ≥1.0). Cash cushion 10.68% (~$234 above the $10k floor).
+
+**Handoff → market-close (Tue 2026-12-22, 16:00 ET / 15:00 CT):**
+- Clock gate first: `market_clock.py --slot market-close --wait --claim` (winter cron `0 21 * * 1-5`); a close is NOT the close while `/v2/clock` says the bell is >20 min away.
+- **★ MANDATORY plain-English scorecard vs SPY + Telegram push** — never skipped, trade or no trade. Midday mark: book −0.224% vs SPY −0.73% → +~0.51 pt alpha; re-verify at the bell.
+- **★ FERG closest-to-stop WATCH** (~2.1% above hard 232.61) — macro/rate, thesis intact; if it breaks into the close LET the hard stop work, do not pre-empt.
+- **★ SPY same-day sweep (standing):** cash at the cushion → likely `none` unless a stop/trim frees cash.
+- **★ Positions held with stops — do NOT flatten.** Re-verify exactly 3 open orders + SPY (73) unencumbered.
+- Daily loss cap blocks all new buys (incl. SPY) if the book turns down >3% intraday.
+- **★ Wed 12/23 8:30 ET PCE = week pivot** (+ Q3 GDP 3rd est, durable goods). Thu 12/24 early close 1 PM ET; Fri 12/25 CLOSED (Christmas). Hot PCE pressures FERG/rate-sensitives + ORCL; cool PCE could unlock a cleaner non-defensive entry for an open slot.
