@@ -522,3 +522,12 @@ Buys: NONE — no name cleared 2+ signals AND Conviction ≥70 (GM 1 signal + so
 SPY sweep: NOT run — bell already rung (is_open:false) and cash $10,233.96 at the $10k cushion.
 Open orders after = exactly 3 (FERG hard 232.61; PG trail 160.416; RSG trail 231.111); SPY 73 unencumbered.
 Telegram: PUSHED (mandatory daily close scorecard — never skipped, even on a no-trade day).
+
+## 2026-12-22 06:05 CT (07:05 ET) | NO TRADE (pre-market research) | — | — | —
+Action: Pre-market research routine, market CLOSED (clock `--slot pre-market --claim --owner bull` DUE+CLAIMED, real winter ring 07:02 EST, cron `0 12`; next_open 09:30 ET). No orders by design. 4-agent Perplexity fan-out (all 4 returned).
+Account (pre-mkt ~07:05 ET): equity $96,060.32; cash $10,233.96 (10.65%); ~flat overnight vs Mon close $96,065.58. Positions: FERG 44 (−4.50% @238.86), PG 65 (+18.66% @175.68), RSG 44 (+11.29% @242.61), SPY 73 (−2.73% @729.04). Exactly 3 open orders re-verified (FERG hard 232.61; PG trail 160.416; RSG trail 231.111) + SPY 73 unencumbered.
+Macro: RISK-OFF into Wed PCE — US chip-export bill vs China pressuring semis (ES −0.28%, NQ −1.0%); 10Y ~5.02% back above 5%; oil bid; gold soft. Tue Consumer Confidence; ★ Wed 12/23 PCE+GDP+durables = pivot; Thu early close; Fri CLOSED.
+Buy candidates: ★ ORCL NEW LEAD (Conviction ~69–70, AT gate; #1 Dec-15 beat+raise [verify EPS leg] + #3 AI/cloud + #6 uptrend; ★ Alpaca $121.01 vs 50d $117.96 = +2.59% CLEAN) — WATCH-TO-BUY, re-score live at open, do NOT chase into a melting tech tape pre-PCE. JBL extended +18.9% (PASS). GM still 1 signal, Dec-18 guidance flag unverified (PASS).
+Sells: NONE — all 3 theses INTACT (FERG weakness = macro/rate, no company news/downgrade; no −7% breach; no +5% conversion due). Loss cap N/A (market closed).
+Weekly conviction buys 0/3; sleeve 3/5 (two open slots); defensive 2/3 (next buy must be non-defensive, beta ≥1.0).
+Telegram: NOT pushed (pre-market scan with no trades is not a push event).

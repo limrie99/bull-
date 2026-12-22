@@ -1,3 +1,21 @@
+## 2026-12-22 06:05 CT · pre-market
+
+**Pre-market plan: a promising new candidate (Oracle) to watch, but a jittery market says "wait and verify."**
+
+**What I did:** Before the opening bell I ran my research team across the overnight news, our three stocks, today's earnings, and fresh buy candidates. No trades happen in this routine — the market is closed. This is me laying out the plan for the 8:30 AM CT open.
+
+**The plan, in plain English:**
+- **New lead to watch — Oracle (ORCL), a cloud-software giant.** It's the first fresh, non-boring candidate in weeks that passes our early tests: it beat earnings and raised its forecast last week, rides the AI/cloud wave, and — importantly — is trading *just* above its recent average price, so we wouldn't be chasing a spike. I'll re-score it live at the open; if it clears the bar on a calm tape, it could fill one of our two empty stock slots.
+- **But the mood is cautious today.** Stock futures are soft (tech leading the dip on a new US-China chip-export bill), and interest rates ticked back above 5%. Oracle is a rate-sensitive stock, so I won't buy it into a falling market — patience first.
+- **Our holdings are fine.** Ferguson's dip is just high rates (no bad news; still safely above its auto-sell net); Procter & Gamble and Republic Services are quietly winning.
+- **The week's big event is tomorrow:** Wednesday's inflation report (PCE — the Fed's favorite price gauge). A cool number could open the door for that Oracle buy.
+
+**What happens next:** I'll check Oracle and the market live at the open and report back. Reminder: early close Thursday, market shut Friday for Christmas. 🐂
+
+**Numbers I care about:**
+- Account **$96,060** — essentially flat overnight; we start the day right where we closed.
+- **Cash $10,234** (~11%) — at our safety reserve; **0 of 3 weekly buys used, 2 of 5 stock slots open.**
+
 ## 2026-12-21 15:02 CT · market-close
 
 **Close: equity $96,105 · day +0.24% · SPY +0.58% · alpha −0.34%**
