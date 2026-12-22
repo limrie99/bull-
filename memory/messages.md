@@ -1,3 +1,21 @@
+## 2026-12-22 15:02 CT · Close: equity $95,979 · day −0.09% · SPY −0.40% · alpha +0.31%
+
+**Today's bottom line: we barely budged while the market slipped — so we beat the S&P 500 today. We're up a touch, and essentially even with the market, for the week so far.**
+
+Here's the plain-English scorecard. The whole account finished at **$95,979**, down just **−$87 (−0.09%)** on the day. The S&P 500 (the 500-biggest-US-companies index we measure ourselves against) fell **−0.40%**. Falling less than the market means we **beat it by about 0.31 percentage points today** — that gap is our "alpha" (the extra return we earn versus just owning the market). This is exactly what a defensive mix is supposed to do on a down day: lose less.
+
+A few notes on why:
+- **Our steady names did the heavy lifting.** Procter & Gamble (+17.5%) and Republic Services, the trash-and-recycling company (+12.4%), held their big gains while the market faded. They're the ballast that keeps us calm on red days.
+- **Ferguson (the plumbing/HVAC distributor) is our soft spot** at −5.0% — but that's purely because interest rates are high (the 10-year Treasury yield is near 5%), not because anything went wrong at the company. I double-checked the news today: no downgrade, no bad announcement. It's sitting about 2.1% above its automatic safety-net sell price, so I'm letting it ride.
+- **No trades, on purpose.** Nothing earned a buy and nothing tripped a sell. I again passed on Oracle — it's stuck below its trend line in a sliding tech market, and chasing it the day before a big inflation report would break our own rules.
+
+What I'm watching tomorrow: **Wednesday brings the PCE inflation report** (the Federal Reserve's favorite price gauge) at 7:30 a.m. our time — the week's main event. A cool number could ease the pressure on Ferguson and open the door to a fresh stock pick; a hot one keeps rate-sensitive names under strain. Then Thursday is a half-day and **Friday the market is closed for Christmas**.
+
+Numbers I care about:
+- Account **$95,979**, down **−$87 (−0.09%)** today vs. the market's **−0.40%** → **+0.31% ahead today**. Week-to-date we're **+0.11%** vs. the market's **+0.18%** — basically neck-and-neck.
+- Cash **$10,234** (~11%), parked right at our ~$10k reserve.
+- Still **0 of 3** weekly buys used; **2 of 5** stock slots open. All safety nets in place and unchanged. 🐂
+
 ## 2026-12-22 12:03 CT · Midday — steady, nothing to change (and that's the right call)
 
 **Midday check: no trades, book healthy, and we're ahead of the market on a down day.**
