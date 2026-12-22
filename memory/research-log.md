@@ -1,3 +1,37 @@
+## 2026-12-22 — market-open (Tue; week 12/21–12/24 day 2; holiday-shortened; NO trades — ORCL lost its setup into a melting semis tape)
+
+**Clock gate.** `market_clock.py --slot market-open --wait` → **DUE** (America/New_York 09:32 EST, 2.86 min after the 9:30 bell; winter cron `30 14 * * 1-5`; fired 14:32 UTC — real winter ring, NOT an early summer `30 13` alarm), `wait_seconds`=0. `GET /v2/clock` → `is_open:true`, next_close 16:00 ET. Re-ran with `--clock-is-open true` → **DUE, "Alpaca clock says the market is open."** `--claim --owner market-open` → **CLAIMED** (2026-12-22), pushed before any order. Secrets: 4 required keys non-empty; EQUIBLES empty → skip. Inbox **no Pending**; Astra **no proposals**.
+
+**Account (live open, ~09:33 ET):** equity **$95,914.51** · cash **$10,233.96 (10.67%)** · long_mv $85,680.55 (89.33%) · last_equity (prior close Mon 12/21) $96,065.58 → **intraday −$151.07 (−0.157%)** — WELL under the −3% daily loss cap, buys not blocked. status ACTIVE, trading_blocked false. Positions (live marks): FERG 44 (−4.85%, $10,471.56, last 237.99), PG 65 (+17.76%, $11,332.75, last 174.35), RSG 44 (+12.41%, $10,782.20, last 245.05), SPY **73** (−2.97%, $53,094.36, last 727.32 ≈ 55.4% of book). **Exactly 3 open orders re-verified live** (FERG hard 232.61 `ea91d0f9`; PG trail 160.416 `272e2864`; RSG trail 231.111 `135c200e`) + SPY 73 unencumbered. Conviction sleeve **3/5 — TWO open slots.** Weekly conviction buys **0/3.** Defensive count **2/3** → next buy MUST be NON-defensive (beta ≥1.0).
+
+**Day scorecard (open snapshot, not the close's):** book −0.157% vs **SPY −0.57%** (727.32 vs prior close 731.48) → **+~0.41 pt intraday alpha** — the defensive sleeve doing its job on a down-tape, the mirror of last week's up-day lag. Close routine owns the official scorecard.
+
+### ORCL re-score (the top market-open task) — RESULT: PASS / WAIT, do NOT chase
+- **Live price: $117.645** (latest trade 14:33 UTC) vs pre-market reference close **$121.01** → **down ~2.8% this morning**, and now **BELOW the 50-day (~$117.96)**. The clean ≤+4%-above-50-day entry the pre-market handoff required is **GONE** — ORCL has slipped under its 50-day intraday. Signal **#6 (clean uptrend) is now compromised**, dropping the case from a cushioned 3-signal to a shaky 2-signal with NO margin; Conviction re-scores **below the ≥70 gate**, not above it.
+- **Tape: MELTING, not stabilizing** (Perplexity sonar-pro, live ~09:35 ET): SOX ~**−4.5%**, NVDA/AMD **−5%+**, NQ **−1.2% to −1.6%** on the China chip-export bill (passed Congress, to the President). This is exactly the "do NOT buy a rate-sensitive name into a melting tech tape pre-PCE" condition the pre-market handoff flagged as a hard stand-down.
+- **No fresh ORCL catalyst** in the last 24h to lift the borderline score. **Verdict: WAIT.** ORCL stays the watchlist lead; re-evaluate AFTER Wed 12/23 PCE. Buying a falling, below-50-day, rate-sensitive high-multiple name at/under the gate the day before the week's macro pivot is the exact chase this strategy forbids. **Research proposed ORCL; Risk/Trader stood it down on a broken setup + hostile tape.**
+- JBL still extended (PASS); GM still 1 signal (PASS). No other name cleared verification.
+
+### Holdings — zero sell signals, all theses INTACT
+- **FERG** −4.85% (last 237.99), **~2.3% above hard stop 232.61.** Closest-to-stop, softened a touch from pre-market (238.86→237.99) purely on the macro/rate/risk-off tape — NO company news/downgrade (Perplexity: nothing material 24h). Thesis (Q1 FY27 beat+raise + onshoring/data-center demand) INTACT. **If it breaks, LET the hard stop work — do NOT pre-empt.** Far below the +5% convert line (~$262.63), so hard stop stays.
+- **PG** +17.76% (last 174.35), trail floor 160.416 (hwm 178.24; today's 174.35 < hwm → floor unchanged). No news. HOLD.
+- **RSG** +12.41% (last 245.05), trail floor 231.111 (hwm 256.79; today's 245.05 < hwm → floor unchanged). No news. HOLD.
+- **SPY** −2.97% index-floor sleeve, no stop by design (EXEMPT). qty 73 unencumbered.
+- Risk checks: (a) no un-stopped −7% breach; (b) no +5% hard→trailing conversion due (FERG only hard-stop name, far below +5%); (c) loss cap N/A (−0.16%, buys allowed); (d) no sell signals.
+
+### SPY same-day sweep
+- `spy_floor.py --equity 95914.51 --cash 10233.96 --spy-price 727.19 --spy-shares 73 --stock-market-value 32586.51 --stock-buy-dollars 0` → **action "none"** ("Cash is already within one SPY share of the cushion. Nothing to sweep." target 55.6%, held 73). No SPY order. Cash $10,233.96 is only ~$234 above the $10k cushion (<1 SPY share @ $727). Not a weekly stock buy regardless.
+
+**Net: NO TRADES this open.** No conviction buy (ORCL setup broken + melting tape pre-PCE), no sells (all theses intact, no stops hit), no SPY sweep (cash at cushion). No Telegram (market-open with no trades — per rules, no push). Paper only; this entry places no Alpaca order.
+
+**Handoff → midday (Tue 2026-12-22, 1:00 PM ET / 12:00 PM CT):**
+- **Clock gate first:** `market_clock.py --slot midday --wait --claim` (winter cron `0 18 * * 1-5`); verify `/v2/clock` is_open=true before any order.
+- **★ ORCL re-watch** — if the semis/AI tape calms and ORCL reclaims a clean hold above its 50-day (~$118) with Conviction back ≥70, it's a candidate again; otherwise keep waiting through tomorrow's PCE. Do NOT chase a falling knife.
+- **★ FERG closest-to-stop WATCH** (~2.3% above hard 232.61). Macro/rate, thesis intact. Let the stop work if it breaks; do NOT pre-empt.
+- **★ SPY same-day sweep (standing):** cash at the cushion → `spy_floor.py` likely `none` unless a stop/trim frees cash. Daily loss cap blocks all buys if the book turns down >3% intraday.
+- **Positions held with stops — do NOT flatten.** Re-verify exactly 3 open orders + SPY (73) unencumbered.
+- **★ Wed 12/23 8:30 ET PCE is the week's pivot** — a hot core print pressures FERG/rate-sensitives and ORCL; a cool one could unlock a cleaner non-defensive entry after the number.
+
 ## 2026-12-22 — pre-market (Tue; week 12/21–12/24 day 2; holiday-shortened; NO trades — market closed, research only)
 
 **Clock gate.** `market_clock.py --slot pre-market --claim --owner bull` → **DUE** (America/New_York 07:02 EST, 2.93 min after the 7:00 AM ET bell; winter cron `0 12 * * 1-5`, real winter ring — fired 12:02 UTC, NOT an early summer `0 11` alarm), `wait_seconds`=0. `--claim --owner bull` → **CLAIMED** (2026-12-22). Market is pre-bell (next open 09:30 ET) → no orders this routine by design. Secrets: 4 required keys non-empty; EQUIBLES empty → skip. Inbox **no Pending**; Astra **no proposals**.

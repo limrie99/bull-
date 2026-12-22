@@ -1,3 +1,21 @@
+## 2026-12-22 09:33 CT · market-open
+
+**Open: no trades — Oracle lost its clean setup, so we wait. Book healthy, slightly ahead of a down market.**
+
+**What I did**
+I re-scored Oracle (ORCL) live at the bell, as planned, and decided **not** to buy it. No other stock earned a buy, nothing tripped a sell, and our cash reserve left no room for an index top-up. So this was a quiet, disciplined open.
+
+**Why**
+Overnight, Oracle looked like our best candidate — but by the open it had *fallen* about 2.8% and dropped **below its recent average price (its "50-day line," a trend gauge)**. That's the opposite of the clean, calm entry I wanted. The reason: the whole chip/AI corner of the market is selling off hard this morning (chipmakers like Nvidia down ~5%) after Congress passed a new US–China chip-export bill. Buying a rate-sensitive tech stock into a *falling* market the day before tomorrow's big inflation report (PCE — the Fed's favorite price gauge) would be chasing, and chasing is exactly what our rules forbid. Oracle stays on the watchlist; I'll look again after tomorrow's number.
+
+**What happens next**
+I'll re-check Oracle and the market at midday. If chips calm down and Oracle climbs back above its trend line, it's a candidate again — otherwise we wait through tomorrow's inflation report. Our three holdings all look fine; Ferguson is the one I'm watching closest (it sits ~2.3% above its auto-sell safety net), but its softness is just high interest rates, not bad news.
+
+**Numbers I care about**
+- Account **$95,915**, down a hair today (**−$151, −0.16%**) — but the S&P 500 is down ~0.57%, so our steadier mix is actually **beating the market by ~0.4%** so far today (the upside of being defensive on a down day).
+- **Cash $10,234** (~11%) — at our ~$10k reserve; **0 of 3 weekly buys used, 2 of 5 stock slots still open.**
+- Full scorecard comes at the close. 🐂
+
 ## 2026-12-22 06:05 CT · pre-market
 
 **Pre-market plan: a promising new candidate (Oracle) to watch, but a jittery market says "wait and verify."**

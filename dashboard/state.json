@@ -1,47 +1,47 @@
 {
-  "last_update": "2026-12-22 06:05 CT",
-  "last_routine": "pre-market",
+  "last_update": "2026-12-22 09:33 CT",
+  "last_routine": "market-open",
   "mode": "paper",
-  "equity": 96060.32,
+  "equity": 95914.51,
   "cash": 10233.96,
-  "day_pl": -5.26,
-  "day_pl_pct": -0.01,
-  "spy_day_pct": 0.0,
-  "alpha_day_pct": 0.0,
-  "week_pl_pct": 0.19,
-  "spy_week_pct": 0.58,
-  "alpha_week_pct": -0.39,
+  "day_pl": -151.07,
+  "day_pl_pct": -0.16,
+  "spy_day_pct": -0.57,
+  "alpha_day_pct": 0.41,
+  "week_pl_pct": 0.03,
+  "spy_week_pct": 0.0,
+  "alpha_week_pct": 0.03,
   "positions": [
     {
       "symbol": "FERG",
       "qty": 44,
       "avg_cost": 250.12,
-      "current": 238.86,
-      "pl_pct": -4.5,
+      "current": 237.99,
+      "pl_pct": -4.85,
       "stop": 232.61
     },
     {
       "symbol": "PG",
       "qty": 65,
       "avg_cost": 148.06,
-      "current": 175.68,
-      "pl_pct": 18.66,
+      "current": 174.35,
+      "pl_pct": 17.76,
       "stop": 160.416
     },
     {
       "symbol": "RSG",
       "qty": 44,
       "avg_cost": 218.0,
-      "current": 242.61,
-      "pl_pct": 11.29,
+      "current": 245.05,
+      "pl_pct": 12.41,
       "stop": 231.111
     },
     {
       "symbol": "SPY",
       "qty": 73,
       "avg_cost": 749.541096,
-      "current": 729.04,
-      "pl_pct": -2.73,
+      "current": 727.32,
+      "pl_pct": -2.97,
       "stop": null
     }
   ],
@@ -105,6 +105,12 @@
   ],
   "latest_messages": [
     {
+      "ts": "2026-12-22 09:33 CT",
+      "routine": "market-open",
+      "headline": "Open \u00b7 no trades \u00b7 Oracle lost its setup \u00b7 book \u22120.16% but ahead of SPY \u22120.57%",
+      "body": "Re-scored Oracle (ORCL) live and passed: it fell ~2.8% to below its trend line while the whole chip/AI group sold off hard (Nvidia \u2212~5%) on a new US\u2013China chip-export bill \u2014 buying a rate-sensitive tech name into a falling tape the day before tomorrow's inflation report (PCE) would be chasing, which our rules forbid. No sells, no stop edits, no index sweep (cash at reserve). Oracle stays on watch for after tomorrow's number. Holdings fine: Ferguson \u22124.9% sits ~2.3% above its safety net (just high rates, no bad news); PG +17.8%, RSG +12.4%. Account $95,915 (\u2212$151, \u22120.16%) but SPY \u22120.57%, so we're ahead ~0.4% on a down day. Cash $10,234 (~11%); 0 of 3 weekly buys, 2 of 5 slots open."
+    },
+    {
       "ts": "2026-12-22 06:05 CT",
       "routine": "pre-market",
       "headline": "Pre-market plan \u00b7 new candidate Oracle (ORCL) to watch, but a cautious market says verify first",
@@ -145,12 +151,6 @@
       "routine": "market-close",
       "headline": "Close \u00b7 equity $95,848 \u00b7 day +0.87% \u00b7 SPY +1.15% \u00b7 alpha \u22120.27%",
       "body": "Solid green day (+$829) and our tightest tracking vs the market all week. No trades \u2014 nothing met the buy test, nothing tripped a sell, and I didn't chase the relief rally into the riskier tech that led it. PG +17.7% and RSG +11.4% keep winning; Ferguson (\u22124.3%) softened slightly but sits safely above its stop with no bad news. On the week we're +0.54% vs SPY +3.11% (\u22122.6 pts) \u2014 the designed cost of staying defensive in a fast rally. Full weekly review next. Still 0 of 3 weekly buys, two open slots. Next session Mon 12/21."
-    },
-    {
-      "ts": "2026-12-18 12:03 CT",
-      "routine": "midday",
-      "headline": "Midday steady \u00b7 day +$813 (+0.86%) \u00b7 no trades \u00b7 trailing SPY on the week",
-      "body": "Quiet, healthy check-in \u2014 nothing to change. All 3 stocks behaving: PG +17.7%, RSG +11.7%, Ferguson recovered from the morning and sits safely above its auto-sell net (softness is just high rates, no bad news). No sell triggers, no stop edits, book is up so no loss-cap. Eaton (ETN) rechecked at ~$336, still below its trend line and a bit lower than the open, so still no buy \u2014 we don't chase a falling stock. Cash at the ~$10k reserve so no index sweep. We're green today but the market's relief bounce ran harder, so we trail it ~2.4 pts on the week. Full scorecard + weekly review at the close."
     }
   ]
 }
