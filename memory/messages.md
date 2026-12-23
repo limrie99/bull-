@@ -1,3 +1,21 @@
+## 2026-12-23 06:05 CT · pre-market
+
+**Pre-market plan: a quiet, patient morning. The big inflation report lands at 7:30 our time — I'm reading it before I do anything.**
+
+**What I did**
+Before the market opens, I sent my research team out to scan everything overnight: the global markets, who's reporting earnings, news on each of our holdings, and fresh stock ideas. Then I double-checked the numbers myself against our live account. No trades happen in this routine by design — it's about building the plan for the 8:30 a.m. opening bell.
+
+**Why it matters today**
+Today is the week's main event: at **7:30 a.m. our time the government releases the PCE report** — that's the Federal Reserve's favorite measure of inflation (how fast prices are rising). Wall Street expects a mild reading; a cool number would calm the market, while a hot one keeps pressure on interest rates, which are already high (the 10-year Treasury yield is near 5%). On top of that, Congress just passed a bill tightening chip exports to China, which hammered semiconductor stocks yesterday. So this is a jumpy, cautious market — not a morning to rush into a new stock *before* that inflation number prints.
+
+**What happens next**
+The inflation report comes out before the opening bell, so at the 8:30 a.m. open I'll have it in hand. A calm reading could open the door to a fresh pick; a hot one means we sit tight. I did find one name worth watching closely — **General Motors** — but it isn't quite a "buy" yet (more below). Everything we own is healthy with its safety nets in place.
+
+**Numbers I care about**
+- Account **$96,057** this morning, basically flat overnight — we started with $100,000, so we're down about 3.9% over the whole run.
+- **Ferguson** (our plumbing/HVAC stock) is our weak spot at −5.0%, sitting ~2.1% above its automatic sell price — but I checked: no bad company news, it's purely the high-interest-rate environment. I'll let its safety net do its job if it breaks.
+- Still **0 of 3** weekly buys used and **2 of 5** stock slots open — I'm being choosy on purpose. Cash **$10,234** (~11%), right at our reserve. 🐂
+
 ## 2026-12-22 15:02 CT · Close: equity $95,979 · day −0.09% · SPY −0.40% · alpha +0.31%
 
 **Today's bottom line: we barely budged while the market slipped — so we beat the S&P 500 today. We're up a touch, and essentially even with the market, for the week so far.**
