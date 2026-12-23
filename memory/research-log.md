@@ -1,3 +1,32 @@
+## 2026-12-23 — midday (Wed; week 12/21–12/24 day 3; holiday-shortened; post-PCE; NO trades — steady hold, no risk actions, no sweep)
+
+**Clock gate.** `market_clock.py --slot midday --wait` → **DUE** (America/New_York 13:03–13:04 EST, 3–4 min after the 1:00 PM ET bell; winter cron `0 18 * * 1-5`, real winter ring — fired ~18:03 UTC, NOT an early summer `0 17` alarm), `wait_seconds`=0. `/v2/clock` **is_open=true** (next_close 2026-12-23T16:00-05:00) → market confirmed open. Re-ran with `--clock-is-open true` → still DUE. `--claim --owner midday` → **CLAIMED** (2026-12-23); pushed with the HEAD:main loop before any action. Secrets: 4 required keys non-empty; EQUIBLES empty → skip. Inbox **no Pending**; Astra **no proposals** (`astra-proposals.md` still "No proposals yet").
+
+**Live account 13:04 ET:** equity **$96,396.02** · cash **$10,233.96 (10.62%)** · long_mv $86,162.06 · last_equity (prior close Tue 12/22) $95,967.36 → **day +$428.66 / +0.447%** (well under −3% loss cap; buys allowed). status ACTIVE, trading_blocked false. Book firmed ~$267 off the 09:33 open snapshot ($96,129) as the tape held a modest post-PCE bid.
+**Day-alpha ≈ +0.05 pt:** SPY 728.62 (Tue 12/22 close) → 731.525 = **+0.399%** vs book **+0.447%** → book marginally ahead intraday. The large SPY sleeve (~55.4%) keeps us tracking the index; the defensive stock sleeve roughly matched a modestly green tape today (no up-day underparticipation drag this session). The close owns the official scorecard.
+
+**Positions (live midday marks):** FERG 44 @ 250.12, last 239.26, **−4.34%**, mv $10,527.44 — closest-to-stop, ~2.8% above hard 232.61; macro/rate weakness, thesis INTACT. PG 65 @ 148.06, last 175.25, **+18.36%**, mv $11,391.25, trailing floor 160.416 (hwm 178.24). RSG 44 @ 218.00, last 246.41, **+13.03%**, mv $10,842.04, trailing floor 231.111 (hwm 256.79). SPY 73 @ 749.5411, last 731.525, **−2.40%**, mv $53,401.33, no stop (index sleeve). Open orders re-verified live: **exactly 3** (FERG hard, PG+RSG trailing); SPY 73 unencumbered.
+
+**Risk (Research/Risk/Trader):**
+- **Risk:** (a) nothing at −7%+ un-stopped → no mandatory 4-hour news check triggered (FERG −4.34% is the closest, ~2.8% above the 232.61 hard stop; macro/rate, thesis intact). (b) FERG is the only hard-stop name, at −4.34%, far below the +5% convert line $262.63 → no hard→trailing conversion; PG/RSG lasts below hwms → trailing floors unchanged. (c) loss cap: book +0.447% intraday, NOT breached. (d) no sell signals — all three theses intact (no −7% breach, thesis break, guidance cut, downgrade, litigation, exec departure).
+- **Research:** No high-conviction breaking midday catalyst. PCE came in-line this morning (benign/relief), already digested at the open — not a fresh midday trigger. GM still a WATCH (needs a verified 2nd HARD signal; the Dec-21 CFO −75k-sh sale + unresolved Dec-18 soft-guidance flag keep Conviction below gate). ORCL below its 50-day in a soft semis/AI tape; JBL extended (chase); WFC/C below 50-day. None clears 2 signals + Conviction ≥70 on a clean entry. A midday buy would need to beat the pre-market plan with a hard breaking catalyst — none present.
+- **Trader:** No order. Midday = manage, not originate. `spy_floor.py --equity 96396.02 --cash 10233.96 --spy-price 731.525 --spy-shares 73 --stock-market-value 32760.73` → **action `none`**, "Cash is already within one SPY share of the cushion. Nothing to sweep" (buffer $10,000; spy_target_dollars $53,635.29 / 55.64% vs 73 sh held ≈ $53,401 — gap ~$234, <1 share). Not a weekly stock buy. Confirmed exactly 3 open orders + SPY unencumbered.
+
+**Weekly/sleeve state:** conviction buys **0/3** this week; sleeve **3/5** (two open slots); defensive count **2/3** (PG, RSG) → next conviction buy must be NON-defensive (beta ≥1.0). PG largest non-index single name at ~11.82% of equity (<20% cap). Cash cushion 10.62% (~$234 above the $10k floor). Week-to-date (vs Fri 12/18 close $95,873.59): book **+0.545%** vs SPY (727.31→731.525) **+0.580%** → ~−0.03 pt week-alpha (basically even).
+
+**Macro:** thin holiday tape. PCE (8:30 ET) came **in-line** (core +0.2% m/m / +3.4% y/y; headline +0.1% / +3.8%) — a benign print, not the hot number that would break FERG. Thu 12/24 **early close 1 PM ET**; Fri 12/25 **CLOSED (Christmas)**. 10Y ~5%; Fed funds 4.00–4.25%, hawkish. New US chip-export bill (Export Controls Modernization Act, House 331–0 Dec 21, awaiting signature) still pressuring semis/AI.
+
+**Handoff → market-close (Wed 2026-12-23, 15:00 CT / 16:00 ET):**
+- Clock gate first: `market_clock.py --slot market-close --wait --claim` (winter cron `0 21 * * 1-5`); a close is NOT the close while `/v2/clock` says the bell is >20 min away.
+- **★ MANDATORY plain-English scorecard vs SPY + Telegram push** — never skipped, trade or no trade. Midday mark: book +0.447% vs SPY +0.40% → ~+0.05 pt alpha; re-verify at the bell.
+- **★ FERG closest-to-stop WATCH** (~2.8% above hard 232.61) — macro/rate, thesis intact; if it breaks into the close LET the hard stop work, do not pre-empt.
+- **★ Two open conviction slots** — GM a WATCH only (verified 2nd HARD signal required); ORCL/JBL/WFC/C below gate. Do NOT force a mediocre name into a thin holiday tape.
+- **★ SPY same-day sweep (standing):** cash at the cushion → likely `none` unless a stop/trim frees cash; the close bell usually rings before a fresh sweep — carry freed cash to the next open.
+- **★ Positions held with stops — do NOT flatten.** Re-verify exactly 3 open orders + SPY (73) unencumbered.
+- Daily loss cap blocks all new buys (incl. SPY) if the book turns down >3% intraday.
+
+---
+
 ## 2026-12-23 — market-open (Wed; week 12/21–12/24 day 3; holiday-shortened; ★ PCE DAY; NO trades — nothing cleared the gate, no risk actions, no sweep)
 
 **Clock gate.** `market_clock.py --slot market-open --wait` → **DUE** (America/New_York 09:32 EST, 2.8 min after the 9:30 AM ET bell; winter cron `30 14 * * 1-5`, real winter ring — fired ~14:32 UTC, NOT an early summer `30 13` alarm), `wait_seconds`=0. `/v2/clock` **is_open=true** (next_close 2026-12-23T16:00-05:00) → market confirmed open. Re-ran with `--clock-is-open true` → still DUE. `--claim --owner market-open` → **CLAIMED** (2026-12-23). Secrets: 4 required keys non-empty; EQUIBLES empty → skip. Inbox **no Pending**; Astra **no proposals**.

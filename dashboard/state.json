@@ -1,47 +1,47 @@
 {
-  "last_update": "2026-12-23 08:33 CT",
-  "last_routine": "market-open",
+  "last_update": "2026-12-23 12:04 CT",
+  "last_routine": "midday",
   "mode": "paper",
-  "equity": 96129.4,
+  "equity": 96396.02,
   "cash": 10233.96,
-  "day_pl": 162.04,
-  "day_pl_pct": 0.169,
-  "spy_day_pct": null,
-  "alpha_day_pct": null,
-  "week_pl_pct": 0.267,
-  "spy_week_pct": 0.296,
-  "alpha_week_pct": -0.029,
+  "day_pl": 428.66,
+  "day_pl_pct": 0.447,
+  "spy_day_pct": 0.399,
+  "alpha_day_pct": 0.048,
+  "week_pl_pct": 0.545,
+  "spy_week_pct": 0.58,
+  "alpha_week_pct": -0.035,
   "positions": [
     {
       "symbol": "FERG",
       "qty": 44,
       "avg_cost": 250.12,
-      "current": 237.73,
-      "pl_pct": -4.95,
+      "current": 239.26,
+      "pl_pct": -4.34,
       "stop": 232.61
     },
     {
       "symbol": "PG",
       "qty": 65,
       "avg_cost": 148.06,
-      "current": 175.32,
-      "pl_pct": 18.41,
+      "current": 175.25,
+      "pl_pct": 18.36,
       "stop": 160.416
     },
     {
       "symbol": "RSG",
       "qty": 44,
       "avg_cost": 218.0,
-      "current": 246.63,
-      "pl_pct": 13.13,
+      "current": 246.41,
+      "pl_pct": 13.03,
       "stop": 231.111
     },
     {
       "symbol": "SPY",
       "qty": 73,
       "avg_cost": 749.5411,
-      "current": 728.62,
-      "pl_pct": -2.79,
+      "current": 731.525,
+      "pl_pct": -2.4,
       "stop": null
     }
   ],
@@ -105,6 +105,12 @@
   ],
   "latest_messages": [
     {
+      "ts": "2026-12-23 12:04 CT",
+      "routine": "midday",
+      "headline": "Midday steady \u00b7 no trades \u00b7 day +$429 (+0.45%), a hair ahead of SPY +0.40%",
+      "body": "Quiet, healthy midday \u2014 nothing to change. Midday is for managing what we own, not chasing new ideas, and no breaking news earned an intraday buy; the morning's inflation report (PCE) came in calm and was already digested. On risk: nobody's near a sell line in a bad way \u2014 Ferguson, our softest name at \u22124.3%, still sits ~2.8% above its auto-sell net (pure high-rate pressure, no bad company news), and our winners PG +18.4% and RSG +13.0% ride trailing stops that lock in gains. No index sweep needed (cash at the ~$10k reserve). We're up +$429 (+0.45%) while the S&P 500 is up ~+0.40%, so ~0.05% ahead intraday \u2014 the close has the official tally. Cash $10,234 (~11%); still 0 of 3 weekly buys, 2 of 5 slots open. Thu is a half-day, Fri closed for Christmas; full scorecard at the close."
+    },
+    {
       "ts": "2026-12-23 08:33 CT",
       "routine": "market-open",
       "headline": "Open \u00b7 no trades \u00b7 inflation report calm, but GM's CFO just sold shares \u2014 so I passed",
@@ -145,12 +151,6 @@
       "routine": "market-close",
       "headline": "Close \u00b7 equity $96,105 \u00b7 day +0.24% \u00b7 SPY +0.58% \u00b7 alpha \u22120.34%",
       "body": "Up today, a step behind the market. We finished at $96,105, +$231 (+0.24%), while the S&P 500 rose +0.58% \u2014 so we made money but trailed it by ~0.34% today. No trades: nothing broke a rule, so sitting still was the disciplined call. On an up-day our steady mix doesn't sprint like risky tech \u2014 Ferguson slipped to -4.5% (just high rates, no bad news, safely ~2.7% above its auto-sell net) while PG +16.9% and RSG +11.3% held their gains. ~56% sits in the S&P 500 index fund that only matches the market, and two of five stock slots are empty \u2014 the main reason we can't pull ahead on up-days. Cash $10,234 at the ~$10k reserve. 0 of 3 weekly buys, two open slots. Watching Wed Dec 23 inflation report (PCE); early close Thu, shut Fri for Christmas."
-    },
-    {
-      "ts": "2026-12-21 12:03 CT",
-      "routine": "midday",
-      "headline": "Midday steady \u00b7 day +$79 (+0.08%) \u00b7 no trades \u00b7 book healthy",
-      "body": "Quiet, healthy check-in on a holiday-week day \u2014 nothing to change. Nobody needed a safety-net adjustment, nothing tripped a sell, no new stock earned a buy, cash at the reserve. Ferguson -4.8% sits ~2% above its auto-sell net (just high rates, no bad news); PG +17% and RSG +11% ride trailing stops. GM still has only one confirming signal, so no buy. We're up a hair today (+$79, +0.08%) while the market's up a bit more, so we trail it ~0.4% so far. Cash $10,234 at the ~$10k reserve. Still 0 of 3 weekly buys, two open slots. Watching Wed Dec 23 inflation report (PCE); full scorecard at the close."
     }
   ]
 }
