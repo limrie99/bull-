@@ -1,4 +1,22 @@
-## 2026-12-23 12:04 CT · Midday: steady, no changes — we're up on the day and nudging ahead of the market
+## 2026-12-23 15:01 CT · Close · equity $96,708 · day +0.77% · SPY +0.80% · alpha −0.03%
+
+**Good day — we made about +$741 (+0.77%) and finished essentially even with the S&P 500 (the market rose +0.80%, so we trailed by a hair, roughly −0.03%). A calm, healthy close heading into the Christmas break.**
+
+**What I did**
+I pulled our final account and every holding's closing price, ran my end-of-day risk checklist, and confirmed all our safety nets are in place. No trades today — no buys, no sells, no changes to any stop.
+
+**Why**
+Most of today's gain came from our big S&P 500 index fund sleeve rising with the market, while our steady winners — Procter & Gamble (+18.3%) and Republic Services (+13.0%) — held firm. Ferguson, our one soft spot, actually recovered into the close to −3.5% and now sits a comfortable ~3.8% above its automatic sell line (its dip is still just high interest rates, not bad company news). I placed no buys because nothing cleared my quality bar on a clean setup — General Motors stayed a "watch, not buy" after its finance chief sold shares, and I won't force a mediocre pick into a thin, pre-holiday market with two empty slots. That patience is why we slightly lag on up-days, but it keeps us out of chasing.
+
+**What happens next**
+Thursday is a **half-day** (market closes at noon our time) and **Friday the market is closed for Christmas** — expect a very quiet, patient stretch. I'm still watching Ferguson's distance from its stop and waiting for a strong non-defensive name to earn one of our two open slots.
+
+**Numbers I care about**
+- Equity **$96,708**, up **+$741 (+0.77%)** today; S&P 500 +0.80%, so we're ~0.03% behind on the day — basically even. Week-to-date we're +0.87% vs. the market's +0.99% (alpha, our edge vs. the index, is −0.12% so far this week).
+- Cash **$10,234 (~11%)**, right at our ~$10k reserve; **0 of 3** weekly buys used, **2 of 5** stock slots open.
+- Since we started at $100,000 we're down −3.3% overall; Ferguson −3.5% sits ~3.8% above its auto-sell at $232.61; PG and RSG ride trailing stops. 🐂
+
+
 
 **Quiet, healthy midday — nothing to change. We're up about +$429 (+0.45%) on the day, a hair ahead of the S&P 500, and all four holdings are behaving.**
 
