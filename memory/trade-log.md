@@ -531,3 +531,12 @@ Buy candidates: ★ ORCL NEW LEAD (Conviction ~69–70, AT gate; #1 Dec-15 beat+
 Sells: NONE — all 3 theses INTACT (FERG weakness = macro/rate, no company news/downgrade; no −7% breach; no +5% conversion due). Loss cap N/A (market closed).
 Weekly conviction buys 0/3; sleeve 3/5 (two open slots); defensive 2/3 (next buy must be non-defensive, beta ≥1.0).
 Telegram: NOT pushed (pre-market scan with no trades is not a push event).
+
+## 2026-12-23 08:33 CT (09:33 ET) | NO TRADE (market-open) | — | — | —
+Action: Market-open routine, market CONFIRMED open (/v2/clock is_open:true, 09:33 ET; next_close 16:00 ET). Clock DUE+CLAIMED (winter ring 09:32 EST, cron `30 14`). No order placed.
+★ PCE (8:30 ET): core +0.2% m/m (IN-LINE, not hot), +3.4% y/y; headline +0.1% m/m / +3.8% y/y — benign/relief print, NOT the hot number that would break FERG.
+Buys: NONE — no bench name cleared 2+ verified signals AND Conviction ≥70. GM (lead watch) got NO fresh hard 2nd signal; the only "fresh" items were a modest GM Defense subcontract (Dec 22, soft color) + a Google Cloud OnStar announcement (Dec 22-23, color), and critically CFO Paul Jacobson SOLD 75,000 sh on Dec 21 @ ~$87.69 (insider SELLING = Sentiment negative) with the Dec-18 soft-guidance overhang still unresolved → GM stays ~62-66, BELOW the ≥70 gate (Research declined; Trader did not execute). ORCL still only #1 (no verified 2nd signal, no 30-day catalyst); JBL +14% chase; WFC/C below their 50-days. Weekly conviction buys unchanged (0 of 3). Sleeve 3/5 (two open slots). Defensive 2/3.
+Risk checks: (a) none −7%+ un-stopped (FERG −4.95% @237.73, ~2.2% above hard 232.61; SPY −2.79% exempt); (b) no +5% hard→trailing conversion due (FERG only hard-stop name, far below +5% line $262.63; PG/RSG already trailing, lasts below hwm → floors unchanged); (c) loss cap NOT in play (book +0.169% on the day); (d) no sell signals — all 3 theses intact.
+SPY sweep: NOT run — `spy_floor.py` action:none (cash $10,233.96 within one SPY share of the $10k cushion; spy_target 55.57% ≈ 55.3% held).
+Open orders after = exactly 3 (FERG hard 232.61; PG trail 160.416; RSG trail 231.111); SPY 73 unencumbered.
+Telegram: NOT pushed (market-open with no trade is not a push event; the mandatory daily push is the close).

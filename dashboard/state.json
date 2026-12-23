@@ -1,47 +1,47 @@
 {
-  "last_update": "2026-12-23 06:05 CT",
-  "last_routine": "pre-market",
+  "last_update": "2026-12-23 08:33 CT",
+  "last_routine": "market-open",
   "mode": "paper",
-  "equity": 96056.95,
+  "equity": 96129.4,
   "cash": 10233.96,
-  "day_pl": 89.59,
-  "day_pl_pct": 0.093,
+  "day_pl": 162.04,
+  "day_pl_pct": 0.169,
   "spy_day_pct": null,
   "alpha_day_pct": null,
-  "week_pl_pct": 0.191,
+  "week_pl_pct": 0.267,
   "spy_week_pct": 0.296,
-  "alpha_week_pct": -0.105,
+  "alpha_week_pct": -0.029,
   "positions": [
     {
       "symbol": "FERG",
       "qty": 44,
       "avg_cost": 250.12,
-      "current": 237.61,
-      "pl_pct": -5.0,
+      "current": 237.73,
+      "pl_pct": -4.95,
       "stop": 232.61
     },
     {
       "symbol": "PG",
       "qty": 65,
       "avg_cost": 148.06,
-      "current": 174.47,
-      "pl_pct": 17.84,
+      "current": 175.32,
+      "pl_pct": 18.41,
       "stop": 160.416
     },
     {
       "symbol": "RSG",
       "qty": 44,
       "avg_cost": 218.0,
-      "current": 244.94,
-      "pl_pct": 12.36,
+      "current": 246.63,
+      "pl_pct": 13.13,
       "stop": 231.111
     },
     {
       "symbol": "SPY",
       "qty": 73,
       "avg_cost": 749.5411,
-      "current": 729.46,
-      "pl_pct": -2.68,
+      "current": 728.62,
+      "pl_pct": -2.79,
       "stop": null
     }
   ],
@@ -105,6 +105,12 @@
   ],
   "latest_messages": [
     {
+      "ts": "2026-12-23 08:33 CT",
+      "routine": "market-open",
+      "headline": "Open \u00b7 no trades \u00b7 inflation report calm, but GM's CFO just sold shares \u2014 so I passed",
+      "body": "At the bell the PCE inflation report was mild \u2014 core prices rose just 0.2% for the month, exactly as expected, not the \"hot\" number that would spook the market. Still placed no trades. The one stock I was watching, General Motors, needed one more solid piece of good news to clear my bar; instead its chief financial officer sold 75,000 of his own shares two days ago (an \"insider sale\" \u2014 a small caution sign, the opposite of a buy signal), and an unresolved worry about GM's 2026 outlook remains. So GM stays on watch, not in the portfolio \u2014 I won't force a mediocre pick in a thin, pre-holiday market. No sells, no index sweep (cash at reserve). Holdings healthy: Ferguson \u22124.9% sits ~2.2% above its auto-sell net (just high rates, no bad news); PG +18.4%, RSG +13.1%. Account $96,129, up +$162 (+0.17%). Cash $10,234 (~11%); 0 of 3 weekly buys, 2 of 5 slots open. Thu half-day, Fri closed for Christmas."
+    },
+    {
       "ts": "2026-12-23 06:05 CT",
       "routine": "pre-market",
       "headline": "Pre-market plan \u2014 quiet & patient; PCE inflation report at 7:30 CT is the pivot",
@@ -145,12 +151,6 @@
       "routine": "midday",
       "headline": "Midday steady \u00b7 day +$79 (+0.08%) \u00b7 no trades \u00b7 book healthy",
       "body": "Quiet, healthy check-in on a holiday-week day \u2014 nothing to change. Nobody needed a safety-net adjustment, nothing tripped a sell, no new stock earned a buy, cash at the reserve. Ferguson -4.8% sits ~2% above its auto-sell net (just high rates, no bad news); PG +17% and RSG +11% ride trailing stops. GM still has only one confirming signal, so no buy. We're up a hair today (+$79, +0.08%) while the market's up a bit more, so we trail it ~0.4% so far. Cash $10,234 at the ~$10k reserve. Still 0 of 3 weekly buys, two open slots. Watching Wed Dec 23 inflation report (PCE); full scorecard at the close."
-    },
-    {
-      "ts": "2026-12-21 08:35 CT",
-      "routine": "market-open",
-      "headline": "Open \u00b7 no trades \u00b7 nothing passed the buy test \u00b7 book healthy",
-      "body": "Re-checked at the bell: no stock earned a buy, nothing tripped a sell or stop change, cash sits at the reserve. GM was closest but still has only one confirming signal (an upgrade) plus a note it trimmed its 2026 profit outlook, so I passed; Jabil (JBL) already ran ~20% and we don't chase. All 3 holdings healthy with safety nets in place: PG +17.9%, RSG +10.4%, Ferguson -4.3% (just rate pressure, no bad news). Account $96,163, up +$289 (+0.30%) early; market up a touch more so we trail by a hair. Cash $10,234 at the ~$10k reserve. Still 0 of 3 weekly buys, two open slots. Watching Wed Dec 23 inflation report (PCE); early close Thu, shut Fri for Christmas."
     }
   ]
 }
