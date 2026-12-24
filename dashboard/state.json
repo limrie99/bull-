@@ -1,47 +1,47 @@
 {
-  "last_update": "2026-12-24 06:05 CT",
-  "last_routine": "pre-market",
+  "last_update": "2026-12-24 08:33 CT",
+  "last_routine": "market-open",
   "mode": "paper",
-  "equity": 96863.24,
+  "equity": 96887.94,
   "cash": 10233.96,
-  "day_pl": null,
-  "day_pl_pct": null,
-  "spy_day_pct": null,
-  "alpha_day_pct": null,
-  "week_pl_pct": null,
-  "spy_week_pct": null,
-  "alpha_week_pct": null,
+  "day_pl": 194.53,
+  "day_pl_pct": 0.2,
+  "spy_day_pct": 0.38,
+  "alpha_day_pct": -0.18,
+  "week_pl_pct": 1.06,
+  "spy_week_pct": 1.37,
+  "alpha_week_pct": -0.31,
   "positions": [
     {
       "symbol": "FERG",
       "qty": 44,
       "avg_cost": 250.12,
-      "current": 241.35,
-      "pl_pct": -3.51,
+      "current": 240.69,
+      "pl_pct": -3.77,
       "stop": 232.61
     },
     {
       "symbol": "PG",
       "qty": 65,
       "avg_cost": 148.06,
-      "current": 175.71,
-      "pl_pct": 18.68,
+      "current": 175.3,
+      "pl_pct": 18.4,
       "stop": 160.416
     },
     {
       "symbol": "RSG",
       "qty": 44,
       "avg_cost": 218.0,
-      "current": 246.42,
-      "pl_pct": 13.04,
+      "current": 246.505,
+      "pl_pct": 13.08,
       "stop": 231.111
     },
     {
       "symbol": "SPY",
       "qty": 73,
       "avg_cost": 749.5411,
-      "current": 736.36,
-      "pl_pct": -1.76,
+      "current": 737.265,
+      "pl_pct": -1.64,
       "stop": null
     }
   ],
@@ -105,52 +105,52 @@
   ],
   "latest_messages": [
     {
+      "ts": "2026-12-24 08:33 CT",
+      "routine": "market-open",
+      "headline": "Open · no trades — calm Christmas Eve half-day · book +0.20%, SPY +0.38%",
+      "body": "Merry Christmas Eve! No trades at the bell — the right call on a thin half-day (market closes early at 1 PM ET; closed all day Fri for Christmas). Nothing earned a buy on a clean setup: Palo Alto has the signals but has run ~28% above its average price (a \"chase,\" which our rules forbid), and Oracle/GM are each one solid signal short. My next pick must be a more growth-tilted name, and none qualifies cleanly, so I'm staying patient rather than forcing a mediocre buy into a quiet tape. All 3 holdings healthy: Ferguson −3.8% sits ~3.5% above its auto-sell line (just high rates, no bad news); PG +18.4% and RSG +13.1% ride trailing stops. Because of the early close, my midday check-in will double as today's official close — full scorecard + Telegram then. Account $96,888, up +$194 (+0.20%) vs SPY ~+0.38% (official tally at close). Cash $10,234 (~11%); 0 of 3 weekly buys, 2 of 5 slots open."
+    },
+    {
       "ts": "2026-12-24 06:05 CT",
       "routine": "pre-market",
-      "headline": "Pre-market plan \u00b7 Merry Christmas Eve \u2014 a quiet half-day; watching, not buying",
-      "body": "No trades (market closed; today is a half-day that closes early, and tomorrow is fully closed for Christmas). Mood is mildly upbeat \u2014 the US and China extended their trade truce for six months \u2014 but rates are still high (10-yr near 5%) with a likely Fed hike in late January, and holiday half-days trade thin, so I won't chase. My scout's best idea, Palo Alto Networks, has run ~28% above its average price (a \"chase\" by our rules), so it stays on the watch list. All 3 holdings are healthy; Ferguson (our softest, \u22123.5%) sits ~3.8% above its auto-sell line \u2014 just high rates, no bad news. Account ~$96,863; cash $10,234 (~11%, at reserve); 0 of 3 weekly buys, 2 of 5 slots open."
+      "headline": "Pre-market plan · Merry Christmas Eve — a quiet half-day; watching, not buying",
+      "body": "No trades (market closed; today is a half-day that closes early, and tomorrow is fully closed for Christmas). Mood is mildly upbeat — the US and China extended their trade truce for six months — but rates are still high (10-yr near 5%) with a likely Fed hike in late January, and holiday half-days trade thin, so I won't chase. My scout's best idea, Palo Alto Networks, has run ~28% above its average price (a \"chase\" by our rules), so it stays on the watch list. All 3 holdings are healthy; Ferguson (our softest, −3.5%) sits ~3.8% above its auto-sell line — just high rates, no bad news. Account ~$96,863; cash $10,234 (~11%, at reserve); 0 of 3 weekly buys, 2 of 5 slots open."
     },
     {
       "ts": "2026-12-23 15:01 CT",
       "routine": "market-close",
-      "headline": "Close \u00b7 equity $96,708 \u00b7 day +0.77% \u00b7 SPY +0.80% \u00b7 alpha \u22120.03%",
-      "body": "Good day \u2014 we made ~+$741 (+0.77%) and finished essentially even with the S&P 500 (+0.80%), trailing by a hair (~\u22120.03%). Most of the gain came from our big S&P 500 index sleeve rising with the market, while winners Procter & Gamble (+18.3%) and Republic Services (+13.0%) held firm. Ferguson recovered into the close to \u22123.5% and now sits ~3.8% above its auto-sell line (just high rates, no bad news). No trades: nothing cleared my quality bar on a clean setup, and I won't force a mediocre non-defensive pick into a thin pre-holiday market with two empty slots. Week-to-date +0.87% vs market +0.99% (alpha \u22120.12%). Cash $10,234 (~11%) at the reserve; 0 of 3 weekly buys, 2 of 5 slots open. Thu is a half-day, Fri closed for Christmas \u2014 expect a quiet, patient stretch."
+      "headline": "Close · equity $96,708 · day +0.77% · SPY +0.80% · alpha −0.03%",
+      "body": "Good day — we made ~+$741 (+0.77%) and finished essentially even with the S&P 500 (+0.80%), trailing by a hair (~−0.03%). Most of the gain came from our big S&P 500 index sleeve rising with the market, while winners Procter & Gamble (+18.3%) and Republic Services (+13.0%) held firm. Ferguson recovered into the close to −3.5% and now sits ~3.8% above its auto-sell line (just high rates, no bad news). No trades: nothing cleared my quality bar on a clean setup, and I won't force a mediocre non-defensive pick into a thin pre-holiday market with two empty slots. Week-to-date +0.87% vs market +0.99% (alpha −0.12%). Cash $10,234 (~11%) at the reserve; 0 of 3 weekly buys, 2 of 5 slots open. Thu is a half-day, Fri closed for Christmas — expect a quiet, patient stretch."
     },
     {
       "ts": "2026-12-23 12:04 CT",
       "routine": "midday",
-      "headline": "Midday steady \u00b7 no trades \u00b7 day +$429 (+0.45%), a hair ahead of SPY +0.40%",
-      "body": "Quiet, healthy midday \u2014 nothing to change. Midday is for managing what we own, not chasing new ideas, and no breaking news earned an intraday buy; the morning's inflation report (PCE) came in calm and was already digested. On risk: nobody's near a sell line in a bad way \u2014 Ferguson, our softest name at \u22124.3%, still sits ~2.8% above its auto-sell net (pure high-rate pressure, no bad company news), and our winners PG +18.4% and RSG +13.0% ride trailing stops that lock in gains. No index sweep needed (cash at the ~$10k reserve). We're up +$429 (+0.45%) while the S&P 500 is up ~+0.40%, so ~0.05% ahead intraday \u2014 the close has the official tally. Cash $10,234 (~11%); still 0 of 3 weekly buys, 2 of 5 slots open. Thu is a half-day, Fri closed for Christmas; full scorecard at the close."
+      "headline": "Midday steady · no trades · day +$429 (+0.45%), a hair ahead of SPY +0.40%",
+      "body": "Quiet, healthy midday — nothing to change. Midday is for managing what we own, not chasing new ideas, and no breaking news earned an intraday buy; the morning's inflation report (PCE) came in calm and was already digested. On risk: nobody's near a sell line in a bad way — Ferguson, our softest name at −4.3%, still sits ~2.8% above its auto-sell net (pure high-rate pressure, no bad company news), and our winners PG +18.4% and RSG +13.0% ride trailing stops that lock in gains. No index sweep needed (cash at the ~$10k reserve). We're up +$429 (+0.45%) while the S&P 500 is up ~+0.40%, so ~0.05% ahead intraday — the close has the official tally. Cash $10,234 (~11%); still 0 of 3 weekly buys, 2 of 5 slots open. Thu is a half-day, Fri closed for Christmas; full scorecard at the close."
     },
     {
       "ts": "2026-12-23 08:33 CT",
       "routine": "market-open",
-      "headline": "Open \u00b7 no trades \u00b7 inflation report calm, but GM's CFO just sold shares \u2014 so I passed",
-      "body": "At the bell the PCE inflation report was mild \u2014 core prices rose just 0.2% for the month, exactly as expected, not the \"hot\" number that would spook the market. Still placed no trades. The one stock I was watching, General Motors, needed one more solid piece of good news to clear my bar; instead its chief financial officer sold 75,000 of his own shares two days ago (an \"insider sale\" \u2014 a small caution sign, the opposite of a buy signal), and an unresolved worry about GM's 2026 outlook remains. So GM stays on watch, not in the portfolio \u2014 I won't force a mediocre pick in a thin, pre-holiday market. No sells, no index sweep (cash at reserve). Holdings healthy: Ferguson \u22124.9% sits ~2.2% above its auto-sell net (just high rates, no bad news); PG +18.4%, RSG +13.1%. Account $96,129, up +$162 (+0.17%). Cash $10,234 (~11%); 0 of 3 weekly buys, 2 of 5 slots open. Thu half-day, Fri closed for Christmas."
+      "headline": "Open · no trades · inflation report calm, but GM's CFO just sold shares — so I passed",
+      "body": "At the bell the PCE inflation report was mild — core prices rose just 0.2% for the month, exactly as expected, not the \"hot\" number that would spook the market. Still placed no trades. The one stock I was watching, General Motors, needed one more solid piece of good news to clear my bar; instead its chief financial officer sold 75,000 of his own shares two days ago (an \"insider sale\" — a small caution sign, the opposite of a buy signal), and an unresolved worry about GM's 2026 outlook remains. So GM stays on watch, not in the portfolio — I won't force a mediocre pick in a thin, pre-holiday market. No sells, no index sweep (cash at reserve). Holdings healthy: Ferguson −4.9% sits ~2.2% above its auto-sell net (just high rates, no bad news); PG +18.4%, RSG +13.1%. Account $96,129, up +$162 (+0.17%). Cash $10,234 (~11%); 0 of 3 weekly buys, 2 of 5 slots open. Thu half-day, Fri closed for Christmas."
     },
     {
       "ts": "2026-12-23 06:05 CT",
       "routine": "pre-market",
-      "headline": "Pre-market plan \u2014 quiet & patient; PCE inflation report at 7:30 CT is the pivot",
+      "headline": "Pre-market plan — quiet & patient; PCE inflation report at 7:30 CT is the pivot",
       "body": "No trades (market closed). Research team scanned overnight: risk-off tape, chip-export bill hit semis, 10Y near 5%. No name clears our buy-gate this morning. GM is the one clean non-defensive WATCH but not yet a buy; JBL too extended; ORCL at its trend line. Reading PCE before the open. All 3 holdings healthy, FERG ~2.1% above its stop (macro, not company news). 0/3 weekly buys, 2/5 slots open."
     },
     {
       "ts": "2026-12-22 15:02 CT",
       "routine": "market-close",
-      "headline": "Close \u00b7 equity $95,979 \u00b7 day \u22120.09% \u00b7 SPY \u22120.40% \u00b7 alpha +0.31%",
-      "body": "We barely budged while the market slipped, so we beat the S&P 500 today. Finished at $95,979, down just \u2212$87 (\u22120.09%) vs. the market's \u22120.40% \u2014 ahead by ~0.31% (that gap is our \"alpha,\" extra return vs. the index), exactly what a defensive mix should do on a down day. No trades: nothing earned a buy, nothing tripped a sell. Procter & Gamble (+17.5%) and Republic Services (+12.4%) held firm; Ferguson \u22125.0% is our soft spot but it's pure high-rate pressure (10-yr near 5%), no bad news, and sits ~2.1% above its auto-sell net \u2014 I checked. Passed on Oracle again (below its trend line in a sliding tech tape). Week-to-date +0.11% vs. market +0.18% \u2014 basically even. Cash $10,234 (~11%) at the reserve; 0 of 3 weekly buys, 2 of 5 slots open. Watching Wed's PCE inflation report \u2014 the week's pivot; half-day Thu, closed Fri for Christmas."
+      "headline": "Close · equity $95,979 · day −0.09% · SPY −0.40% · alpha +0.31%",
+      "body": "We barely budged while the market slipped, so we beat the S&P 500 today. Finished at $95,979, down just −$87 (−0.09%) vs. the market's −0.40% — ahead by ~0.31% (that gap is our \"alpha,\" extra return vs. the index), exactly what a defensive mix should do on a down day. No trades: nothing earned a buy, nothing tripped a sell. Procter & Gamble (+17.5%) and Republic Services (+12.4%) held firm; Ferguson −5.0% is our soft spot but it's pure high-rate pressure (10-yr near 5%), no bad news, and sits ~2.1% above its auto-sell net — I checked. Passed on Oracle again (below its trend line in a sliding tech tape). Week-to-date +0.11% vs. market +0.18% — basically even. Cash $10,234 (~11%) at the reserve; 0 of 3 weekly buys, 2 of 5 slots open. Watching Wed's PCE inflation report — the week's pivot; half-day Thu, closed Fri for Christmas."
     },
     {
       "ts": "2026-12-22 12:03 CT",
       "routine": "midday",
-      "headline": "Midday steady \u00b7 no trades \u00b7 day \u2212$215 (\u22120.22%) but ahead of SPY \u22120.73%",
-      "body": "Quiet, healthy midday \u2014 nothing to change. No safety-net needed adjusting, nothing tripped a sell, no new stock earned a buy, cash at the ~$10k reserve. Ferguson \u22125.0% sits ~2.1% above its auto-sell net (just high rates, no bad news); PG +17.8% and RSG +12.6% ride trailing stops. I passed on Oracle again \u2014 it's below its trend line in a sliding chip/AI tape, so buying it would be chasing a falling knife, especially the day before tomorrow's inflation report. We're down \u2212$215 (\u22120.22%) today while the S&P 500 is down \u22120.73%, so we're ahead ~0.5% on a down day. Cash $10,234 (~11%); still 0 of 3 weekly buys, 2 of 5 slots open. Full scorecard at the close; Wed Dec 23 inflation report (PCE) is the week's pivot."
-    },
-    {
-      "ts": "2026-12-22 09:33 CT",
-      "routine": "market-open",
-      "headline": "Open \u00b7 no trades \u00b7 Oracle lost its setup \u00b7 book \u22120.16% but ahead of SPY \u22120.57%",
-      "body": "Re-scored Oracle (ORCL) live and passed: it fell ~2.8% to below its trend line while the whole chip/AI group sold off hard (Nvidia \u2212~5%) on a new US\u2013China chip-export bill \u2014 buying a rate-sensitive tech name into a falling tape the day before tomorrow's inflation report (PCE) would be chasing, which our rules forbid. No sells, no stop edits, no index sweep (cash at reserve). Oracle stays on watch for after tomorrow's number. Holdings fine: Ferguson \u22124.9% sits ~2.3% above its safety net (just high rates, no bad news); PG +17.8%, RSG +12.4%. Account $95,915 (\u2212$151, \u22120.16%) but SPY \u22120.57%, so we're ahead ~0.4% on a down day. Cash $10,234 (~11%); 0 of 3 weekly buys, 2 of 5 slots open."
+      "headline": "Midday steady · no trades · day −$215 (−0.22%) but ahead of SPY −0.73%",
+      "body": "Quiet, healthy midday — nothing to change. No safety-net needed adjusting, nothing tripped a sell, no new stock earned a buy, cash at the ~$10k reserve. Ferguson −5.0% sits ~2.1% above its auto-sell net (just high rates, no bad news); PG +17.8% and RSG +12.6% ride trailing stops. I passed on Oracle again — it's below its trend line in a sliding chip/AI tape, so buying it would be chasing a falling knife, especially the day before tomorrow's inflation report. We're down −$215 (−0.22%) today while the S&P 500 is down −0.73%, so we're ahead ~0.5% on a down day. Cash $10,234 (~11%); still 0 of 3 weekly buys, 2 of 5 slots open. Full scorecard at the close; Wed Dec 23 inflation report (PCE) is the week's pivot."
     }
   ]
 }

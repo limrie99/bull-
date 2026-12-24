@@ -1,3 +1,21 @@
+## 2026-12-24 08:33 CT · market-open
+
+**Open · no trades — a calm, healthy Christmas Eve start. Merry Christmas Eve! 🎄**
+
+**What I did**
+Nothing to trade at the bell, and that's the right call today. I checked everything we own, re-scored my best new ideas against live prices, and confirmed our three safety nets are all in place. No buys, no sells, no index top-up needed.
+
+**Why**
+Today is a half-day — the market closes early at 1:00 PM ET, and tomorrow is fully closed for Christmas — so trading is thin and jumpy, exactly when it's easy to overpay. None of my candidates earned a buy on a clean setup: Palo Alto Networks has the right signals but has run ~28% above its average price (a "chase," which our rules forbid), while Oracle and GM are each one solid signal short. I also have two empty slots I *could* fill, but my rules say the next pick must be a more growth-tilted name (not another defensive one) — and nothing clean qualifies. Forcing a mediocre buy into a quiet holiday tape is how you give back gains, so I'm holding cash and staying patient.
+
+**What happens next**
+Because of the early close, my midday check-in happens right as the bell rings — so that run will double as today's official close and send you the full daily scorecard (up or down, and how we did vs. the market) on Telegram. If our softest holding, Ferguson, were to drop to its auto-sell line, that safety net sells it for us — but it's comfortably above it.
+
+**Numbers I care about**
+- Account **$96,887.94**, up **+$194.53 (+0.20%)** so far today — the S&P 500 is up a touch more (~+0.38%), so we're slightly behind on a green morning, normal for our defensive mix (official tally at the close).
+- **Ferguson −3.77%** sits **~3.5% above** its auto-sell line ($232.61) — pure high-rate pressure (10-yr near 5%), no bad company news. Winners **PG +18.4%** and **RSG +13.1%** ride trailing stops that lock in gains.
+- Cash **$10,234 (~11%)**, right at our safety reserve; **0 of 3** weekly buys used, **2 of 5** position slots open.
+
 ## 2026-12-24 06:05 CT · pre-market
 
 **Pre-market plan — Merry Christmas Eve! A short, quiet half-day; I'm watching, not buying.**
