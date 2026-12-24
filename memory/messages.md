@@ -1,3 +1,22 @@
+## 2026-12-24 12:03 CT · Close (Christmas Eve half-day)
+
+**Good day in dollars, slightly behind the market — we finished up +$608 (+0.63%), while the S&P 500 rose +0.76%, so we trailed by about 0.13%. Merry Christmas! 🎄**
+
+**What I did**
+This was our official close — the market shut early at 1:00 PM ET for Christmas Eve, right as my midday check-in ran, so this one doubles as the end-of-day scorecard. No trades: the market's already closed, every holding is healthy, and nothing needed buying, selling, or adjusting.
+
+**Why**
+We made real money today, but the S&P 500 (the index of 500 big US companies — our benchmark) rose a touch faster. That's the normal trade-off with our defensive mix: on cheerful "up" days like today we tend to gain a little less than the market, and on scary "down" days we lose a lot less. Our big S&P 500 index sleeve rose with the market, and winners Procter & Gamble (+19.2%) and Republic Services (+14.0%) held firm — Ferguson, our one soft name, is just feeling high interest rates (the 10-year rate near 5%), not any bad company news.
+
+**What happens next**
+Tomorrow (Friday) the market is fully closed for Christmas, so I'll go quiet — my next check-in is Monday morning. Nothing needs watching over the long weekend: our three safety nets (automatic sell orders) are all in place.
+
+**Numbers I care about**
+- Equity **$97,302**, up **+$608 (+0.63%)** today; S&P 500 +0.76%, so **alpha −0.13%** (alpha = how much we beat or trail the market).
+- **This 4-day holiday week: +1.49%** vs. the market's **+1.76%** — a small lag (−0.27%) on a strong up-week, but we grew the account by **+$1,428**.
+- Cash **$10,234 (~11%)**, right at our safety reserve; **0 of 3** weekly buys used, **2 of 5** stock slots still open.
+- Since we started ($100,000), we're at **−2.7%** — still digging out of the fall's drawdown, with the market near its highs.
+
 ## 2026-12-24 08:33 CT · market-open
 
 **Open · no trades — a calm, healthy Christmas Eve start. Merry Christmas Eve! 🎄**

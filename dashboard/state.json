@@ -1,47 +1,47 @@
 {
-  "last_update": "2026-12-24 08:33 CT",
-  "last_routine": "market-open",
+  "last_update": "2026-12-24 12:03 CT",
+  "last_routine": "market-close",
   "mode": "paper",
-  "equity": 96887.94,
+  "equity": 97301.79,
   "cash": 10233.96,
-  "day_pl": 194.53,
-  "day_pl_pct": 0.2,
-  "spy_day_pct": 0.38,
-  "alpha_day_pct": -0.18,
-  "week_pl_pct": 1.06,
-  "spy_week_pct": 1.37,
-  "alpha_week_pct": -0.31,
+  "day_pl": 608.38,
+  "day_pl_pct": 0.63,
+  "spy_day_pct": 0.76,
+  "alpha_day_pct": -0.13,
+  "week_pl_pct": 1.49,
+  "spy_week_pct": 1.76,
+  "alpha_week_pct": -0.27,
   "positions": [
     {
       "symbol": "FERG",
       "qty": 44,
       "avg_cost": 250.12,
-      "current": 240.69,
-      "pl_pct": -3.77,
+      "current": 241.89,
+      "pl_pct": -3.29,
       "stop": 232.61
     },
     {
       "symbol": "PG",
       "qty": 65,
       "avg_cost": 148.06,
-      "current": 175.3,
-      "pl_pct": 18.4,
+      "current": 176.49,
+      "pl_pct": 19.2,
       "stop": 160.416
     },
     {
       "symbol": "RSG",
       "qty": 44,
       "avg_cost": 218.0,
-      "current": 246.505,
-      "pl_pct": 13.08,
+      "current": 248.44,
+      "pl_pct": 13.96,
       "stop": 231.111
     },
     {
       "symbol": "SPY",
       "qty": 73,
       "avg_cost": 749.5411,
-      "current": 737.265,
-      "pl_pct": -1.64,
+      "current": 740.08,
+      "pl_pct": -1.27,
       "stop": null
     }
   ],
@@ -105,6 +105,12 @@
   ],
   "latest_messages": [
     {
+      "ts": "2026-12-24 12:03 CT",
+      "routine": "market-close",
+      "headline": "Close (Christmas Eve half-day) · equity $97,302 · day +0.63% · SPY +0.76% · alpha −0.13%",
+      "body": "Merry Christmas! Good day in dollars, slightly behind the market — we finished up +$608 (+0.63%) while the S&P 500 rose +0.76%, so we trailed by ~0.13%. The market closed early at 1 PM ET for Christmas Eve, right as my midday ran, so this is the official close. No trades (market's shut, all holdings healthy). Our big S&P 500 sleeve rose with the market, and winners Procter & Gamble (+19.2%) and Republic Services (+14.0%) held firm; Ferguson −3.3% is just feeling high rates, no bad news, and sits ~4% above its auto-sell line. This 4-day holiday week: +1.49% vs market +1.76% (−0.27%) — a small lag on a strong up-week, but we grew the account +$1,428. Tomorrow (Fri) is fully closed for Christmas, so I'm quiet until Monday. Cash $10,234 (~11%) at reserve; 0 of 3 weekly buys, 2 of 5 slots open."
+    },
+    {
       "ts": "2026-12-24 08:33 CT",
       "routine": "market-open",
       "headline": "Open · no trades — calm Christmas Eve half-day · book +0.20%, SPY +0.38%",
@@ -145,12 +151,6 @@
       "routine": "market-close",
       "headline": "Close · equity $95,979 · day −0.09% · SPY −0.40% · alpha +0.31%",
       "body": "We barely budged while the market slipped, so we beat the S&P 500 today. Finished at $95,979, down just −$87 (−0.09%) vs. the market's −0.40% — ahead by ~0.31% (that gap is our \"alpha,\" extra return vs. the index), exactly what a defensive mix should do on a down day. No trades: nothing earned a buy, nothing tripped a sell. Procter & Gamble (+17.5%) and Republic Services (+12.4%) held firm; Ferguson −5.0% is our soft spot but it's pure high-rate pressure (10-yr near 5%), no bad news, and sits ~2.1% above its auto-sell net — I checked. Passed on Oracle again (below its trend line in a sliding tech tape). Week-to-date +0.11% vs. market +0.18% — basically even. Cash $10,234 (~11%) at the reserve; 0 of 3 weekly buys, 2 of 5 slots open. Watching Wed's PCE inflation report — the week's pivot; half-day Thu, closed Fri for Christmas."
-    },
-    {
-      "ts": "2026-12-22 12:03 CT",
-      "routine": "midday",
-      "headline": "Midday steady · no trades · day −$215 (−0.22%) but ahead of SPY −0.73%",
-      "body": "Quiet, healthy midday — nothing to change. No safety-net needed adjusting, nothing tripped a sell, no new stock earned a buy, cash at the ~$10k reserve. Ferguson −5.0% sits ~2.1% above its auto-sell net (just high rates, no bad news); PG +17.8% and RSG +12.6% ride trailing stops. I passed on Oracle again — it's below its trend line in a sliding chip/AI tape, so buying it would be chasing a falling knife, especially the day before tomorrow's inflation report. We're down −$215 (−0.22%) today while the S&P 500 is down −0.73%, so we're ahead ~0.5% on a down day. Cash $10,234 (~11%); still 0 of 3 weekly buys, 2 of 5 slots open. Full scorecard at the close; Wed Dec 23 inflation report (PCE) is the week's pivot."
     }
   ]
 }

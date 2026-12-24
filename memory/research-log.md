@@ -18783,3 +18783,46 @@ Conviction sleeve **4/5 — ONE open slot** (carried; 7+ weeks idle, no clean no
 - **★ Positions held with stops — do NOT flatten.** Re-verify exactly 3 open orders + SPY (73) unencumbered.
 - Daily loss cap blocks all new buys (incl. SPY) if the book turns down >3% intraday.
 - **★ Wed 12/23 8:30 ET PCE = week pivot** (+ Q3 GDP 3rd est, durable goods). Thu 12/24 early close 1 PM ET; Fri 12/25 CLOSED (Christmas). Hot PCE pressures FERG/rate-sensitives + ORCL; cool PCE could unlock a cleaner non-defensive entry for an open slot.
+
+---
+
+### 2026-12-24 13:03 ET / 12:03 PM CT · MIDDAY-AS-CLOSE (★ Christmas Eve early close, 1 PM ET) · NO TRADES · mandatory daily + 4-day-week scorecard
+**Clock gate:** `market_clock.py --slot midday --wait` → **DUE** (13:03 EST, 3 min after the 1:00 PM ET slot time; winter cron `0 18 * * 1-5`; fired ~18:02 UTC — real winter ring). **Alpaca `/v2/clock` `is_open:false`, next_open Mon 12/28 09:30 ET** → the half-day 1 PM ET early close is DONE. Per the market-open handoff, this midday run straddles/owns the mandatory close scorecard + Telegram (never skipped) and the final 4-day-week tally. 4 required keys non-empty; EQUIBLES empty (skip). Inbox **no Pending**; Astra **no proposals**.
+
+**Account (live, 13:03 ET post-close marks):** equity **$97,301.79** · cash **$10,233.96 (10.52%)** · long_mv $87,067.83 · last_equity (Wed 12/23 close) $96,693.41 → **day +$608.38 / +0.629%**. status ACTIVE, trading_blocked false. Total since $100k inception **−2.698% (−$2,698.21)**.
+
+**Positions (post-close marks):**
+| Symbol | Shares | Avg | Last | P/L% | MV | Stop |
+|---|---|---|---|---|---|---|
+| FERG | 44 | 250.12 | 241.89 | −3.29% | $10,643.16 | −7% HARD 232.61 |
+| PG | 65 | 148.06 | 176.49 | +19.20% | $11,471.85 | 10% TRAIL 160.416 |
+| RSG | 44 | 218.00 | 248.44 | +13.96% | $10,931.36 | 10% TRAIL 231.111 |
+| SPY | 73 | 749.5411 | 740.08 | −1.27% | $54,021.46 | NONE (index sleeve) |
+
+**SCORECARD — TODAY (Wed 12/23 $96,693.41 → Thu 12/24 $97,301.79 close):**
+- Book **+$608.38 / +0.629%** · SPY **734.48 → 740.08 = +0.762%** → **alpha −0.13 pt** (lagged on a green up-day; defensive-sleeve + 10% cash underparticipation — the designed-in cost).
+
+**SCORECARD — 4-DAY WEEK (Fri 12/18 close $95,873.59 → Thu 12/24 close $97,301.79; SPY 727.31 → 740.08):**
+- Book **+$1,428.20 / +1.490%** · SPY **+1.756%** → **week alpha −0.27 pt** (NON-BEAT). Up-tape week (SPY ran +1.76% in 4 sessions); the defensive book made real money (+$1,428) but lagged the index's pace — the same regime-sensitivity characteristic (lag up-tapes, beat down-tapes). Fri 12/25 CLOSED → no weekly-review routine; this Thu close carries the week-to-date.
+
+**Risk checks (all clean — market closed, no actions):**
+- (a) Any −7%+ un-stopped? **NO** — FERG −3.29% (~4.0% above hard 232.61, macro/rate, thesis intact, no company news/downgrade 48h), PG +19.20%, RSG +13.96%; SPY −1.27% (index sleeve, exempt).
+- (b) Any +5%+ needing hard→trailing conversion? **NO** — FERG is the only hard-stop name and sits far below the +5% convert line ($262.63); PG/RSG already trailing, lasts below their hwms → floors unchanged.
+- (c) Daily loss cap: book **+0.629%** intraday — NOT breached.
+- (d) Sell signals? **NONE** — all three theses INTACT.
+
+**Trades:** NONE. No buy (market closed; nothing cleared the gate anyway — PANW extended-chase, ORCL/GM 1 verified signal each). No sell (all theses intact). No conversion. **SPY same-day sweep → NOT run** (market closed; and cash $10,233.96 is within <1 SPY share of the $10k cushion → `none` regardless). Astra: no proposals.
+
+**Stop-management state (re-verified live, exactly 3 open orders):** FERG −7% HARD `ea91d0f9` 232.61 (qty 44) · PG 10% TRAIL `272e2864` 160.416 (qty 65) · RSG 10% TRAIL `135c200e` 231.111 (qty 44). SPY 73 unencumbered.
+
+**Telegram:** PUSHED (mandatory daily close scorecard — the one push never skipped, even on a no-trade day).
+
+**Research voices:** *Research:* two open conviction slots, no buy-ready name on a clean, non-defensive entry; nothing to propose into a thin closed holiday tape. *Risk:* all stops intact, loss cap not in play, cash at cushion — no sizing/sweep action. *Trader:* no orders (market closed; nothing qualified). Clean, quiet close.
+
+**Handoff → Mon 2026-12-28 pre-market (next session; Fri 12/25 CLOSED for Christmas):**
+- **★ No routines fire Fri 12/25 (Christmas, market closed).** Next wake is Mon 12/28 pre-market; then regular full-day cadence resumes (close back at 4:00 PM ET).
+- **★ FERG closest-to-stop** (~4.0% above hard 232.61) — macro/rate (10Y ~5%), thesis intact; if it breaks LET the hard stop work, do not pre-empt. +5% convert line far off ($262.63).
+- **★ Two open conviction slots; next buy must be NON-defensive (beta ≥1.0).** Watch ORCL/GM/PANW for a clean, non-extended entry that clears 2+ verified signals AND Conviction ≥70 — do NOT force a mediocre name. PANW was +28% extended (chase); re-check if it bases.
+- **★ SPY same-day sweep (standing):** cash $10,233.96 at the cushion → `none` unless a stop/trim frees cash; sweep the same session if it does.
+- **★ Positions held with stops — do NOT flatten.** Re-verify exactly 3 open orders + SPY (73) unencumbered Monday.
+- **Macro runway:** 10Y ~5%, hawkish Fed (~85% Jan-27 hike priced); US–China trade truce extended 6 months; new US chip-export bill an overhang on semis/AI. Year-end/January-effect seasonality into the new week. Daily loss cap blocks all new buys (incl. SPY sweep) if the book turns down >3% intraday.
