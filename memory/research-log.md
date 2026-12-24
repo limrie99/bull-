@@ -18826,3 +18826,27 @@ Conviction sleeve **4/5 — ONE open slot** (carried; 7+ weeks idle, no clean no
 - **★ SPY same-day sweep (standing):** cash $10,233.96 at the cushion → `none` unless a stop/trim frees cash; sweep the same session if it does.
 - **★ Positions held with stops — do NOT flatten.** Re-verify exactly 3 open orders + SPY (73) unencumbered Monday.
 - **Macro runway:** 10Y ~5%, hawkish Fed (~85% Jan-27 hike priced); US–China trade truce extended 6 months; new US chip-export bill an overhang on semis/AI. Year-end/January-effect seasonality into the new week. Daily loss cap blocks all new buys (incl. SPY sweep) if the book turns down >3% intraday.
+
+---
+
+### Day summary — 2026-12-24 16:02 ET · MARKET-CLOSE (4 PM slot) — formal close reconciliation (no second scorecard/Telegram)
+Context: the 4 PM ET cron close slot fired on an early-close day. The mandatory daily + 4-day-week scorecard and the Telegram push were **already delivered at the true 1 PM ET close by the MIDDAY-AS-CLOSE run** (above). This run reconciles the final Alpaca marks, formally closes the day, and claims the market-close slot. **No second Telegram** — the daily push is a per-day obligation already met; a duplicate ping 3 hrs later on an unchanged, closed tape would be noise, not a skip.
+
+- **Clock gate:** `market_clock.py --slot market-close --wait` → **DUE** (16:02 EST, 2 min after the 4 PM bell slot; winter cron `0 21 * * 1-5` — real winter ring). `/v2/clock` **`is_open:false`, next_open/next_close Mon 12/28** → re-run with `--clock-is-open false --next-close 2026-12-28T16:00:00-05:00` → "The bell has rung or there is no session. The scorecard can run." **Slot CLAIMED + pushed** (owner market-close) before writing. No prior market-close claim for 12/24 existed (only pre-market + market-open).
+- **Final close (Alpaca `/v2/account`):** equity **$97,267.48** · cash $10,233.96 (10.52%) · long_mv $87,033.52. last_equity (12/23) $96,693.41 → **day +$574.07 / +0.594%**. Since inception **−2.733% (−$2,732.52)**.
+- **Day P/L:** +$574.07 / **+0.594%** · **SPY +0.762%** (734.48 → 740.08 close) · **alpha −0.17 pt**.
+- **4-day week:** +$1,393.89 / **+1.454%** vs SPY **+1.756%** → **week alpha −0.30 pt** (non-beat up-tape).
+- **Reconciliation vs midday-as-close:** midday caught equity $97,301.79 (+0.629%); final mark $97,267.48 (+0.594%). Δ ≈ $34 = post-close SPY mark settling 740.08 → 739.55 (73 sh × ~$0.53). Pure mark drift on a closed tape — not a real move; the two scorecards are the same day a few hours apart. SPY benchmark day return still computed off the official close print 740.08.
+- **Trades:** 0 (Alpaca `/v2/orders` after 12/24 00:00Z = empty). **Stops re-verified live: exactly 3 open** — FERG −7% HARD `ea91d0f9` 232.61 (qty 44) · PG 10% TRAIL `272e2864` 160.416 (qty 65) · RSG 10% TRAIL `135c200e` 231.111 (qty 44). SPY 73 unencumbered.
+
+**What worked:** real dollars on a green day (+$574); winners PG (+19.2%) and RSG (+14.0%) and the SPY sleeve carried the book; stops all intact; disciplined no-chase on a thin holiday tape (PANW extended, ORCL/GM 1 signal each). **What didn't:** lagged SPY again on an up-day (−0.17 pt day, −0.30 pt week) — the structural cost of the defensive sleeve + 10% cash underparticipation on up-tapes. FERG stayed the soft name (−3.29%, macro/rate, no company news).
+
+**Open questions for Mon 12/28:** (1) Does FERG hold above 232.61 after the long weekend, or does a rate move pressure it toward the stop? (2) Any clean, non-defensive entry (ORCL/GM/PANW) that bases into a 2+ verified-signal, Conviction ≥70 setup to use one of the two open slots — without chasing year-end strength? (3) Any gap in the 3 stops / SPY unencumbered status to re-verify at the Monday open.
+
+**Handoff → Mon 2026-12-28 pre-market (unchanged from midday-as-close; carried verbatim):**
+- **★ No routines fire Fri 12/25 (Christmas, market closed).** Next wake Mon 12/28 pre-market; regular full-day cadence resumes (close back at 4:00 PM ET).
+- **★ FERG closest-to-stop** (~4.0% above hard 232.61) — macro/rate (10Y ~5%), thesis intact; if it breaks LET the hard stop work, do not pre-empt. +5% convert line far off ($262.63).
+- **★ Two open conviction slots; next buy must be NON-defensive (beta ≥1.0).** Watch ORCL/GM/PANW for a clean, non-extended entry clearing 2+ verified signals AND Conviction ≥70 — do NOT force a mediocre name. PANW was +28% extended (chase); re-check if it bases.
+- **★ SPY same-day sweep (standing):** cash $10,233.96 at the cushion → `none` unless a stop/trim frees cash; sweep the same session if it does.
+- **★ Positions held with stops — do NOT flatten.** Re-verify exactly 3 open orders + SPY (73) unencumbered Monday.
+- Daily loss cap blocks all new buys (incl. SPY sweep) if the book turns down >3% intraday.
