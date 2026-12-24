@@ -135,6 +135,10 @@
     "market-open": {
       "at": "2026-12-24T14:32:49.874652+00:00",
       "owner": "market-open"
+    },
+    "market-close": {
+      "at": "2026-12-24T21:02:30.918256+00:00",
+      "owner": "market-close"
     }
   }
 }
