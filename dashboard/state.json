@@ -1,16 +1,16 @@
 {
-  "last_update": "2026-12-23 15:01 CT",
-  "last_routine": "market-close",
+  "last_update": "2026-12-24 06:05 CT",
+  "last_routine": "pre-market",
   "mode": "paper",
-  "equity": 96708.01,
+  "equity": 96863.24,
   "cash": 10233.96,
-  "day_pl": 740.65,
-  "day_pl_pct": 0.772,
-  "spy_day_pct": 0.804,
-  "alpha_day_pct": -0.032,
-  "week_pl_pct": 0.870,
-  "spy_week_pct": 0.986,
-  "alpha_week_pct": -0.115,
+  "day_pl": null,
+  "day_pl_pct": null,
+  "spy_day_pct": null,
+  "alpha_day_pct": null,
+  "week_pl_pct": null,
+  "spy_week_pct": null,
+  "alpha_week_pct": null,
   "positions": [
     {
       "symbol": "FERG",
@@ -24,8 +24,8 @@
       "symbol": "PG",
       "qty": 65,
       "avg_cost": 148.06,
-      "current": 175.13,
-      "pl_pct": 18.28,
+      "current": 175.71,
+      "pl_pct": 18.68,
       "stop": 160.416
     },
     {
@@ -40,8 +40,8 @@
       "symbol": "SPY",
       "qty": 73,
       "avg_cost": 749.5411,
-      "current": 734.48,
-      "pl_pct": -1.99,
+      "current": 736.36,
+      "pl_pct": -1.76,
       "stop": null
     }
   ],
@@ -105,6 +105,12 @@
   ],
   "latest_messages": [
     {
+      "ts": "2026-12-24 06:05 CT",
+      "routine": "pre-market",
+      "headline": "Pre-market plan \u00b7 Merry Christmas Eve \u2014 a quiet half-day; watching, not buying",
+      "body": "No trades (market closed; today is a half-day that closes early, and tomorrow is fully closed for Christmas). Mood is mildly upbeat \u2014 the US and China extended their trade truce for six months \u2014 but rates are still high (10-yr near 5%) with a likely Fed hike in late January, and holiday half-days trade thin, so I won't chase. My scout's best idea, Palo Alto Networks, has run ~28% above its average price (a \"chase\" by our rules), so it stays on the watch list. All 3 holdings are healthy; Ferguson (our softest, \u22123.5%) sits ~3.8% above its auto-sell line \u2014 just high rates, no bad news. Account ~$96,863; cash $10,234 (~11%, at reserve); 0 of 3 weekly buys, 2 of 5 slots open."
+    },
+    {
       "ts": "2026-12-23 15:01 CT",
       "routine": "market-close",
       "headline": "Close \u00b7 equity $96,708 \u00b7 day +0.77% \u00b7 SPY +0.80% \u00b7 alpha \u22120.03%",
@@ -145,12 +151,6 @@
       "routine": "market-open",
       "headline": "Open \u00b7 no trades \u00b7 Oracle lost its setup \u00b7 book \u22120.16% but ahead of SPY \u22120.57%",
       "body": "Re-scored Oracle (ORCL) live and passed: it fell ~2.8% to below its trend line while the whole chip/AI group sold off hard (Nvidia \u2212~5%) on a new US\u2013China chip-export bill \u2014 buying a rate-sensitive tech name into a falling tape the day before tomorrow's inflation report (PCE) would be chasing, which our rules forbid. No sells, no stop edits, no index sweep (cash at reserve). Oracle stays on watch for after tomorrow's number. Holdings fine: Ferguson \u22124.9% sits ~2.3% above its safety net (just high rates, no bad news); PG +17.8%, RSG +12.4%. Account $95,915 (\u2212$151, \u22120.16%) but SPY \u22120.57%, so we're ahead ~0.4% on a down day. Cash $10,234 (~11%); 0 of 3 weekly buys, 2 of 5 slots open."
-    },
-    {
-      "ts": "2026-12-22 06:05 CT",
-      "routine": "pre-market",
-      "headline": "Pre-market plan \u00b7 new candidate Oracle (ORCL) to watch, but a cautious market says verify first",
-      "body": "Before the bell I scanned overnight news, our stocks, earnings, and fresh candidates \u2014 no trades (market closed). New lead to watch: Oracle (ORCL), a cloud-software giant that beat earnings and raised its forecast last week and trades just above its recent average price (a clean, non-chased entry). I'll re-score it live at the open. But futures are soft (tech dipping on a new US\u2013China chip-export bill) and interest rates ticked back above 5%, so I won't buy a rate-sensitive name into a falling tape \u2014 patience first. Holdings are fine: Ferguson's dip is just high rates (no bad news, still above its safety net); PG and RSG are quietly winning. The week's pivot is tomorrow's inflation report (PCE). Account ~$96,060, flat overnight; cash $10,234 (~11%); 0 of 3 weekly buys used, 2 of 5 stock slots open."
     }
   ]
 }

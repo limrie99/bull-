@@ -1,3 +1,51 @@
+## 2026-12-24 — pre-market (Thu; week 12/21–12/24 day 4 / FINAL; ★ CHRISTMAS EVE HALF DAY, 1 PM ET close; research routine; NO trades — market closed)
+
+**Clock gate.** `market_clock.py --slot pre-market --claim` → **DUE** (America/New_York 07:03 EST, 3.2 min after the 7:00 AM ET slot; winter cron `0 12 * * 1-5`, real winter ring — fired 12:03 UTC, NOT an early summer `0 11` alarm), `wait_seconds`=0. `--claim --owner bull` → **CLAIMED** (2026-12-24). `/v2/clock` **is_open=false**, **next_close 2026-12-24T13:00-05:00** (early close confirmed), next_open 09:30 ET. Secrets: 4 required keys non-empty; EQUIBLES empty → skip. Inbox **no Pending**; Astra **no proposals** (file still "No proposals yet").
+
+**Account (live pre-market, 07:03 ET; market closed → indicative last-trade marks):** equity **$96,863.24** · cash **$10,233.96 (10.56%)** · long_mv **$86,629.28 (89.44%)** · last_equity (Alpaca prior close) $96,693.41. status ACTIVE, trading_blocked false. Positions (indicative marks): FERG 44 @ 250.12 → 241.35 (−3.51%, mv $10,619.40), PG 65 @ 148.06 → 175.71 (+18.68%, mv $11,421.15), RSG 44 @ 218.00 → 246.42 (+13.04%, mv $10,842.48), SPY 73 @ 749.5411 → 736.36 (−1.76%, mv $53,754.28 ≈ 55.5% of book). **Exactly 3 open orders re-verified live** (FERG hard 232.61 `ea91d0f9`; PG trail 160.416 `272e2864`; RSG trail 231.111 `135c200e`) + SPY 73 unencumbered. Sleeve **3/5 — TWO open slots.** Weekly conviction buys **0/3.** Defensive **2/3** → next buy must be NON-defensive (beta ≥1.0). Total since $100k inception ≈ **−3.14%** (indicative).
+
+### 4-agent fan-out (Perplexity sonar-pro; all 4 returned; thin-holiday data, several figures flagged approximate/unverified)
+
+**Market context (Macro).** Mildly RISK-ON into the half day. **Catalyst: US–China trade truce extended 6 months** (the main overnight relief); firm global tape (Nikkei +0.7%, Kospi +0.4%, Hang Seng +0.5%; Europe quiet, Germany closed). Futures ES ~+0.2%, NQ ~+0.1–0.15%; semis strong (NVDA +4.4% prior session). **BUT the backdrop stays hawkish:** 10Y ~5.02% (near cycle highs), 2Y ~4.85%, DXY ~106.3, WTI ~$81, gold ~$3,650–3,670. Fed funds 4.00–4.25% (after the Dec-9 hike); **next FOMC Jan 26–27, market pricing ~85–88% odds of ANOTHER 25bp HIKE**, essentially no cut priced. Note on PCE: the Nov print (released 12/23) — the macro agent frames the y/y as "hot" (headline 3.8% y/y, core 3.4% y/y, highest since Nov-2023) while our 12/23 live read flagged the m/m **core +0.2% as in-line/benign**; same print, already fully digested in Wed's green tape (book +0.77%). It is NOT fresh news — it simply keeps the Jan hike firmly in play. US data calendar today: **none/light (holiday)** — unverified but consistent across sources. **NET REGIME: mild risk-on on trade-truce relief, but not a clean green light — elevated ~5% 10Y + ~85% Jan-hike odds + thin half-day liquidity argue for discipline, not chasing broad beta.**
+
+**Earnings.** **Non-factor.** No notable $10B+ large-caps report pre-open or post-close on Christmas Eve (effectively no after-hours on a 1 PM close). No large-cap reacted off Tue 12/23's after-close that matters. **None of FERG / PG / RSG is in an earnings blackout** (no report within 3 trading days).
+
+**Portfolio watch.** All 3 theses **INTACT, zero sell signals** (no −7% breach, thesis break, guidance cut, downgrade, litigation, or exec departure).
+- **FERG** (last 241.35, −3.51%; hard stop 232.61, **~3.76% above** — closest-to-stop): NO FERG-specific downgrade/guidance issue/bad news in 48h. Weakness reads macro/rate (10Y ~5%), not company-specific — "purely macro" is a confirmed-absence-of-news read, not a confirmed cause. +5% convert line $262.63 (far off). **sev-2 WATCH** into the holiday break: if it breaks 232.61, LET the hard stop work, do not pre-empt.
+- **PG** (last 175.71, +18.68%; trail floor 160.416, hwm 178.24): no new action in 48h; BofA $205 (12/18) stands. HOLD — biggest winner.
+- **RSG** (last 246.42, +13.04%; trail floor 231.111, hwm 256.79): no new action in 48h; Barclays OW $274 (12/16) latest. HOLD.
+- **SPY floor** (last 736.36, no stop, ~55.5%): passive index sleeve, EXEMPT from caps.
+
+**Buy candidates (Opportunity scout) — NOTHING clears the gate on a clean entry.** Gate = 2+ verified signals AND Conviction ≥70 AND clean non-extended entry AND open slot AND non-defensive (beta ≥1.0, we're at the 2/3 defensive cap).
+| Rank | Symbol | Conviction | Signals | Beta/sector | vs 50-day | Verdict |
+|---|---|---|---|---|---|---|
+| 1 | **PANW** (Palo Alto, cyber SaaS) | ~72 (fund), gate-FAIL on entry | **2** (#3 cyber secular, #4 WF PT→$540 12/18 + Citizens JMP→$525 12/21) | ~1.1 / cyber SaaS (NON-def) | **+28% EXTENDED** ($492.88 vs 50d $385.25) | **WATCH** — the only 2-signal non-def name, but +28% over 50d = textbook chase, kills the clean entry. Alert only on a deep pullback that holds. |
+| 2 | **NUE** (Nucor, steel/materials) | ~63 (unverified tech) | ~2 (#1-ish raised Q4 outlook 12/17 EPS $6.70–6.80, #3 onshoring) | ~1.4 / materials (NON-def) | **unverified** | **WATCH / re-verify** — best fresh re-check for next week once price vs 50d is confirmable. |
+| 3 | **ORCL** (Oracle, software/cloud) | ~69–70 (AT line) | 1 verified (#1 rev beat; no verified 2nd signal, no 30-day catalyst) | ~1.3–1.5 / software (NON-def) | clean, AT 50d | **WATCH** — still one verified signal shy of the gate; chip-bill overhang. |
+| 4 | **GEV** (GE Vernova, power) | ~55 (unverified) | 1 (#3 AI-datacenter power) | ~1.5 / industrials (NON-def) | flat on 50d (+0.1%) | WATCH — no verified 2nd signal, no clear uptrend. |
+| 5 | **MRVL** (Marvell, semis) | — | 1 (#3 AI) | ~2.4 / semis (NON-def) | **−7.4% BELOW 50d** | SIDELINE — fails #6 uptrend. |
+| 6 | **CAT** (Caterpillar, machinery) | — | 1 (#4 Barclays OW 12/16 but PT CUT $900→$625 = mixed) | ~1.3 / industrials | **−3.6% BELOW 50d** | SIDELINE — fails #6. |
+| — | Bench: **GM** (1 signal + CFO sold 75k sh 12/21 = negative), **JBL** (+19% chase), **ZBH** (upgrade+raise but low-beta/defensive-leaning healthcare → fails non-def), **TREX** (upgrade but sub-$10B → fails large-cap). | | | | | |
+
+**Sell candidates.** NONE. All 3 holdings intact.
+
+### Decision (Research → Risk → Trader)
+- **Research:** No name clears 2+ verified signals AND Conviction ≥70 on a clean, non-defensive entry. PANW has the signals but is +28% extended (chase); NUE needs technical verification; ORCL still one verified signal short; GM a WATCH only (insider-sale yellow flag, 1 signal). The opportunity set into this thin holiday half-day is weak and messy.
+- **Risk:** (a) nothing −7%+ un-stopped (FERG −3.51% closest, ~3.76% above hard 232.61 — macro). (b) FERG the only hard-stop name, far below the +5% convert line $262.63 → no conversion; PG/RSG lasts below hwms → trailing floors unchanged. (c) loss cap n/a (market closed). (d) no sell signals. Sleeve 3/5, defensive 2/3, weekly buys 0/3.
+- **Trader:** **NO order — market is closed (pre-market research routine).** Do NOT place the SPY same-day sweep here (that is a market-open/midday/close action, not pre-market). Exactly 3 open orders + SPY unencumbered confirmed.
+
+**Handoff → market-open (Thu 2026-12-24, 08:30 CT / 09:30 ET — HALF DAY, 1 PM ET close):**
+- **Clock gate first:** `market_clock.py --slot market-open --wait` (winter cron `30 14 * * 1-5`); confirm `/v2/clock` is_open=true before any order. **Today `next_close` will show 13:00 ET** — the open/midday/close cadence is compressed; **Fri 12/25 CLOSED (Christmas)** — no routines fire.
+- **★ Thin holiday half-day tape** — mildly risk-on on the US–China truce, but do NOT chase on low volume; patience over a mediocre entry. Elevated 10Y ~5% + ~85% Jan-hike odds stand.
+- **★ Two open conviction slots; next buy must be NON-defensive (beta ≥1.0).** No name is buy-ready: PANW +28% extended (chase), NUE unverified, ORCL/GM 1 verified signal each. Re-score live only if something firms on a clean entry — else hold cash.
+- **★ FERG closest-to-stop** (~3.76% above hard 232.61) — macro/rate, thesis intact; if it breaks LET the hard stop work.
+- **★ SPY same-day sweep (standing):** run `spy_floor.py` at the open if no qualifying stock buy; expect **~0 shares** (cash ~$234 above the $10k cushion = <1 SPY share) unless a stop/trim frees cash.
+- **★ Positions held with stops — do NOT flatten.** Re-verify exactly 3 open orders + SPY (73) unencumbered.
+- **Daily loss cap** blocks all new buys (incl. SPY sweep) if the book turns down >3% intraday.
+- **Fri is weekly-review-free (market closed)** — the week 12/21–12/24 is a 4-day holiday week; the Thu close owns the final daily + week-to-date scorecard.
+
+---
+
 ## 2026-12-23 — market-close / DAY SUMMARY (Wed; week 12/21–12/24 day 3; holiday-shortened; NO trades — steady hold, mandatory scorecard)
 
 **Clock gate.** `market_clock.py --slot market-close --wait --claim` → **DUE** (America/New_York 16:01 EST, 1.79 min after the 4:00 PM ET bell; winter cron `0 21 * * 1-5`, real winter ring — fired 21:01 UTC, NOT an early summer `0 20` alarm), `wait_seconds`=0. `/v2/clock` **is_open=false** (next_open 2026-12-24 09:30 ET) → regular bell has rung → scorecard runs. `--claim --owner bull` → **CLAIMED** (2026-12-23), pushed before the scorecard. Secrets: 4 required keys non-empty; EQUIBLES empty → skip. Inbox **no Pending**; Astra **no proposals**.

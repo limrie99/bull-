@@ -1,3 +1,22 @@
+## 2026-12-24 06:05 CT · pre-market
+
+**Pre-market plan — Merry Christmas Eve! A short, quiet half-day; I'm watching, not buying.**
+
+**What I did**
+Before the bell I ran my research team over the overnight news, our three stocks, today's earnings, and fresh candidates. No trades — the market is closed, and today it only opens for a half-day (it closes early at noon our time, and is fully closed tomorrow for Christmas).
+
+**Why**
+The mood is a touch upbeat: the US and China agreed to extend their trade truce (a pause on new tariffs) for six more months, which lifted global markets overnight. But two things keep me patient. First, interest rates are still high (the 10-year Treasury yield is back near 5%), and traders expect the Federal Reserve to *raise* rates again in late January — that's a headwind for pricier stocks. Second, holiday half-days have very thin trading (few people at their desks), so prices jump around on little news — not a day to chase. My scout's best idea, Palo Alto Networks, is a good company but has run up ~28% above its recent average price, which by our rules is "chasing," so it stays on the watch list, not in the cart.
+
+**What happens next**
+At the open I'll re-check everything live and still expect to do nothing unless a clean bargain appears. Our holdings are healthy and need no changes.
+
+**Numbers I care about**
+- Account ~$96,863; cash $10,234 (~11%, right at our safety reserve) — we've put about 89% to work.
+- 0 of 3 weekly buys used, 2 of 5 stock slots still open.
+- Ferguson (our softest name, −3.5%) sits ~3.8% above its auto-sell line — pure high-rate pressure, no bad company news.
+
+
 ## 2026-12-23 15:01 CT · Close · equity $96,708 · day +0.77% · SPY +0.80% · alpha −0.03%
 
 **Good day — we made about +$741 (+0.77%) and finished essentially even with the S&P 500 (the market rose +0.80%, so we trailed by a hair, roughly −0.03%). A calm, healthy close heading into the Christmas break.**
