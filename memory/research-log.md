@@ -18899,3 +18899,8 @@ Context: the 4 PM ET cron close slot fired on an early-close day. The mandatory 
 - **★ SPY same-day sweep (standing):** cash $10,233.96 at the cushion → `none` unless a stop/trim frees cash; sweep the same session if it does.
 - **★ Positions held with stops — do NOT flatten.** Re-verify exactly 3 open orders + SPY (73) unencumbered Monday.
 - Daily loss cap blocks all new buys (incl. SPY sweep) if the book turns down >3% intraday.
+
+---
+
+### 2026-12-25 13:03 ET · MIDDAY — HOLIDAY STAND-DOWN (Christmas, market closed)
+Midday cron rang on Christmas Day. **Clock gate:** `market_clock.py --slot midday --wait` → DUE by NY wall clock (13:03 EST), but `/v2/clock` returned **`is_open:false`, next_open 2026-12-28T09:30 ET** → re-run `--clock-is-open false` → **status HOLIDAY (exit 2): "Do not trade."** Per CLAUDE.md clock gate: stand down — no orders, no SPY sweep (market closed), no scorecard, no Telegram, no messages.md entry; one research-log line only. Inbox Pending empty; no slot claimed; positions/stops untouched (last live state: FERG hard-stop + PG/RSG trailing + SPY 73 unencumbered, per 12/24 close). Next wake Mon 2026-12-28 pre-market; full cadence resumes.
