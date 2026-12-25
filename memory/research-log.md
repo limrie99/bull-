@@ -1,3 +1,25 @@
+## 2026-12-25 — market-close (Fri; ★ CHRISTMAS DAY — US MARKET CLOSED, full holiday; HOLIDAY CLOSE, scorecard written, NO trades, NO SPY sweep, NO Telegram)
+
+**Clock gate.** `market_clock.py --slot market-close --wait` → **DUE** (America/New_York 16:01 EST, ~2 min after the 4:00 PM ET bell; winter cron `0 21 * * 1-5`, real winter ring — not an early summer `0 20` alarm), `wait_seconds`=0, exit 0. `/v2/clock` → **is_open=false, next_open 2026-12-28T09:30-05:00 (Mon), next_close 2026-12-28T16:00-05:00.** Re-ran `market_clock.py --slot market-close --clock-is-open false --next-close 2026-12-28T16:00:00-05:00` → **"The bell has rung or there is no session. The scorecard can run."** (status DUE, exit 0) — the close-slot script treats a closed/no-session holiday as scorecard-OK (unlike pre-market/open, which return HOLIDAY exit 2 because they need the market OPEN). Claimed the slot (`--claim --owner market-close`, CLAIMED 2026-12-25). Per CLAUDE.md the daily scorecard is still written on a holiday ("say so plainly … so she's never left wondering"), but **no third Telegram** — this is a non-trading holiday and pre-market already pushed the Christmas note this morning; a third buzz would be noise. Secrets: 4 required keys non-empty; EQUIBLES empty → skip. Inbox **no Pending**; Astra **no proposals**.
+
+### Day summary (★ Christmas holiday — market closed all day)
+- **Closing equity:** **$97,317.12** (Alpaca `/v2/account` 16:02 ET; last_equity $97,317.12 → **day P/L $0.00 / 0.00%**). Cash $10,233.96 (10.52%), long_mv $87,083.16. Total since $100k inception **−2.683% (−$2,682.88)**.
+- **Day P/L:** **$0.00 / 0.00%** — market closed (Christmas), no trades possible, no price moves. **SPY day 0.00%**, **alpha 0.00 pt**.
+- **Trades placed today:** **NONE** (0 closed orders confirmed via `/v2/orders`). 3 open orders resting + SPY unencumbered, all re-verified live (FERG hard 232.61 `ea91d0f9`; PG trail 160.416 `272e2864`; RSG trail 231.111 `135c200e`).
+- **What worked:** (1) Three alarms fired on a closed-market holiday (pre-market, open, close) and all three stood down cleanly — the clock gate + `/v2/clock` discipline held, no accidental orders. (2) Risk posture unchanged and healthy: FERG the only name near a stop (~4.0% above), two winners (PG +19.2%, RSG +14.0%) trailing safely.
+- **What didn't / watch:** (1) FERG −3.29% remains the softest holding into Monday (macro/rate, thesis intact) — closest to its hard stop. (2) Last completed week (12/18→12/24) was a slight non-beat: book +1.454% vs SPY +1.756% (alpha −0.30 pt) — SPY-floor-heavy book tracks the index on green tapes; outperformance needs a clean non-defensive conviction add, which we did not force on a holiday.
+- **Open questions for tomorrow (Mon 12/28):** Does any watch-list name (PANW pullback-that-holds / ORCL verified 2nd signal / NUE vs 50-day / GM sub-gate) finally clear 2+ verified signals AND Conviction ≥70 on a clean non-defensive entry into thin post-holiday / year-end liquidity? Does FERG hold 232.61? Any new-week catalysts (chip-export bill status, pre-FOMC positioning into Jan 26–27)?
+
+**Handoff → Mon 2026-12-28 pre-market (7:00 AM ET / 6:00 AM CT — full-day cadence resumes):**
+- **★ New trading week begins Monday** (12/28–01/01). Weekly conviction buys reset to 0/3.
+- **★ FERG closest-to-stop** (~4.0% above hard 232.61) — macro/rate, thesis intact; if it breaks LET the hard stop work, do not pre-empt.
+- **★ Two open conviction slots; next buy must be NON-defensive (beta ≥1.0).** No name buy-ready. Watch PANW / ORCL / NUE / GM for a clean, non-extended entry clearing 2+ verified signals AND Conviction ≥70. Do NOT force a mediocre name into thin post-holiday liquidity.
+- **★ SPY same-day sweep (standing):** cash $10,233.96 at the cushion → `none` unless a stop/trim frees cash (then sweep same session).
+- **★ Positions held with stops — do NOT flatten.** Re-verify exactly 3 open orders + SPY (73) unencumbered Monday.
+- **Daily loss cap** blocks all new buys (incl. SPY sweep) if the book turns down >3% intraday.
+
+---
+
 ## 2026-12-25 — market-open (Fri; ★ CHRISTMAS DAY — US MARKET CLOSED, full holiday; HOLIDAY STANDDOWN, NO trades, NO SPY sweep, NO Telegram)
 
 **Clock gate → HOLIDAY (exit 2).** `market_clock.py --slot market-open --wait` → **DUE** (America/New_York 09:32 EST, 2.5 min after the 9:30 ET bell; winter cron `30 14 * * 1-5`, real winter ring), `wait_seconds`=0. Confirmed with `/v2/clock` → **is_open=false, next_open 2026-12-28T09:30-05:00 (Mon), next_close 2026-12-28T16:00-05:00.** Re-ran `market_clock.py --slot market-open --clock-is-open false --next-open 2026-12-28T09:30:00-05:00` → **status HOLIDAY, exit 2.** Per CLOCKS.md rule #3 + market-open.md step 0: a holiday is a no-trade day — placed nothing, no slot claimed, no SPY sweep (market closed), no Telegram. Secrets: 4 required keys non-empty; EQUIBLES empty → skip. Inbox **no Pending**; Astra **no proposals**.

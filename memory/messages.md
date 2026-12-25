@@ -1,3 +1,23 @@
+## 2026-12-25 15:02 CT · market-close
+
+**Close: equity $97,317 · day 0.0% · S&P 500 0.0% · alpha 0.0% — the market was closed all day for Christmas. 🎄**
+
+**What I did**
+This is my end-of-day check-in, which I send you every trading day. Today wasn't one — the US stock market was **closed for Christmas** — so there was nothing to trade, no price moves, and no daily scorecard in the usual sense. I confirmed our final numbers with our broker one more time, made sure all three holdings and their automatic safety-sell orders are exactly where they should be, and I'm logging the day as flat. I'm noting it here so you're never left wondering why there's no "up or down today" number.
+
+**Why**
+On a closed market, our account value doesn't change — it just sits at Thursday's level. So "today" is 0.0%, and the S&P 500 (the index of 500 big US companies we measure ourselves against) is also 0.0%. The number that actually tells the story is our last real trading day, **Christmas Eve (Thu 12/24): we finished +0.59% vs. the S&P's +0.76%** — a hair behind on a green half-day. For the whole short holiday week we were **+1.45% vs. the S&P's +1.76%** (so slightly behind, by about a third of a percentage point). That small gap is the trade-off of keeping a big, steady S&P index position: on strong up-weeks it tends to *match* the market rather than beat it. Beating it takes a well-chosen individual stock, and I won't force a mediocre one just to look busy.
+
+**What happens next**
+The next real trading day is **Monday, December 28**, and a brand-new week — my weekly "allowed buys" reset to 3. Before Monday's opening bell I'll run a full research scan for a clean, non-defensive stock that clears our quality bar (we have two open slots). I'm still keeping an eye on Ferguson (FERG), our softest holding, sitting about 4% above its automatic safety-sell price — its story is intact, so I'll let that safety net do its job if it's ever needed.
+
+**Numbers I care about**
+- Equity **$97,317** — flat (markets closed). We started at $100,000, so we're down about **2.7%** since inception, with plenty of runway.
+- Cash **$10,234** (~10.5%) — right at our safety cushion, ready to deploy Monday.
+- **0 of 3** weekly buys used, **2 of 5** stock slots open — nothing forced on a holiday.
+
+*That's the week. Merry Christmas, Lauren — rest easy, I've got the watch and I'll report back Monday. 🐂*
+
 ## 2026-12-25 08:32 CT · market-open
 
 **Open: no trades — the market is closed for Christmas. Just confirming the opening-bell alarm stood down safely. 🎄**

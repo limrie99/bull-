@@ -1,6 +1,6 @@
 {
-  "last_update": "2026-12-25 08:32 CT",
-  "last_routine": "market-open",
+  "last_update": "2026-12-25 15:02 CT",
+  "last_routine": "market-close",
   "mode": "paper",
   "equity": 97317.12,
   "cash": 10233.96,
@@ -26,6 +26,7 @@
     { "date": "2026-09-18 09:40", "side": "BUY", "symbol": "RSG", "qty": 44, "price": 218.0 }
   ],
   "latest_messages": [
+    { "ts": "2026-12-25 15:02 CT", "routine": "market-close", "headline": "Close: equity $97,317, day 0.0% — market closed all day for Christmas", "body": "Holiday no-trade day: no price moves, so today is flat and there's no live scorecard. Last real day (Thu 12/24): +0.59% vs SPY +0.76%; short week +1.45% vs SPY +1.76% (alpha -0.30). All 3 holdings + stops intact. No third Telegram on a holiday. New week + full scan Monday 12/28." },
     { "ts": "2026-12-25 08:32 CT", "routine": "market-open", "headline": "Open: no trades — market closed for Christmas (equity $97,317, flat)", "body": "Opening-bell alarm stood down safely on the holiday. Market closed; next session Mon 12/28. Placed nothing, all 3 holdings + stops intact. No duplicate Telegram (pre-market already pushed the Christmas note). Proper scan Monday." },
     { "ts": "2026-12-25 06:03 CT", "routine": "pre-market", "headline": "Merry Christmas — market closed, nothing to do (equity $97,317, flat)", "body": "US market closed for Christmas; next session Mon 12/28. Light holiday check — all 3 holdings healthy, no trades. Backdrop unchanged: 10Y ~5%, Fed expected to hike again late Jan. Watching FERG (~4% above its stop). Proper scan Monday." },
     { "ts": "2026-12-24 15:02 CT", "routine": "market-close", "headline": "Close checkpoint (4 PM slot) — nothing new, numbers match the 1 PM scorecard", "body": "Christmas Eve final marks reconciled; equity $97,267, day +0.59% vs SPY +0.76%. No second Telegram (daily push already sent at the 1 PM early close). Market closed Fri; next session Mon 12/28." },
