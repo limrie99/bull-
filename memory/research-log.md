@@ -1,3 +1,42 @@
+## 2026-12-25 — pre-market (Fri; ★ CHRISTMAS DAY — US MARKET CLOSED, full holiday; research-only, NO trades, NO SPY sweep, NO Telegram)
+
+**★ Holiday note / why this ran.** The winter pre-market cron `0 12 * * 1-5` includes Friday (day 5) and fired at 12:03 UTC. It has **no holiday awareness**. Thursday's close handoff explicitly flagged "No routines fire Fri 12/25 (Christmas); next session Mon 12/28" — so this is a cron that rang on a closed-market holiday. Handled as a **holiday no-trade day** per CLOCKS.md rule #3 ("A holiday is a no-trade day"). Pre-market is research-only regardless, so no orders were ever in scope. **Deliberately ran a LIGHT single-Perplexity check instead of the full 4-agent fan-out** — with US equities AND futures closed and zero earnings on Christmas, a full fan-out would only reproduce "markets closed, nothing overnight." Token-disciplined by design.
+
+**Clock gate.** `market_clock.py --slot pre-market` → **DUE** (America/New_York 07:03 EST, 3 min after the 7:00 AM ET slot; winter cron `0 12 * * 1-5`, real winter ring — fired 12:03 UTC, NOT an early summer `0 11` alarm), `wait_seconds`=0. **BUT** `/v2/clock` → **is_open=false, next_open 2026-12-28T09:30-05:00 (Mon), next_close 2026-12-28T16:00-05:00.** `/v2/calendar` 12/23→12/28 has **NO entry for 12/25** (jumps Dec-24 Christmas-Eve early-close [13:00] straight to Dec-28) → **Dec 25 confirmed a full market holiday.** No slot claimed (research-only, no orders possible on a closed tape). Secrets: 4 required keys non-empty; EQUIBLES empty → skip. Inbox **no Pending**; Astra **no proposals** (file still "No proposals yet").
+
+**Account (live pre-market, 07:03 ET; market closed → indicative/last marks):** equity **$97,317.12** · cash **$10,233.96 (10.52%)** · long_mv **$87,083.16 (89.48%)** · last_equity **$97,317.12** (Alpaca rolled last_equity = equity on the holiday → **day P/L $0.00 / 0.00%**, as expected on a closed day). status ACTIVE, trading_blocked false. Positions (indicative marks): FERG 44 @ 250.12 → 241.89 (−3.29%, mv $10,643.16), PG 65 @ 148.06 → 176.49 (+19.20%, mv $11,471.85), RSG 44 @ 218.00 → 248.44 (+13.96%, mv $10,931.36), SPY 73 @ 749.5411 → 740.23 (−1.24%, mv $54,036.79 ≈ 55.53% of book). **Exactly 3 open orders re-verified live** (FERG hard 232.61 `ea91d0f9`; PG trail 160.416 `272e2864`; RSG trail 231.111 `135c200e`) + SPY 73 unencumbered. Sleeve **3/5 — TWO open slots.** Weekly conviction buys **0/3** (new week 12/28–01/01 begins Monday). Defensive **2/3** → next buy must be NON-defensive (beta ≥1.0). Total since $100k inception **−2.683% (−$2,682.88)**.
+
+### Market context (single Perplexity sonar-pro check; Christmas-quiet, several figures flagged unverified)
+Nothing new or material since Thursday's close — backdrop **unchanged**. US–China trade truce extended 6 months (verified); US semiconductor chip-export bill is an overhang but **not confirmed signed** (uncertainty persists). Fed: funds 4.00–4.25%, next FOMC **Jan 26–27**, reported ~**85–86%** odds of another 25bp HIKE (reported futures estimate, not independently CME-verified; essentially no cut priced). Last settles (Dec 24): **10Y ~5.03%**, DXY ~106.1, WTI ~$80.93, gold ~$3,646. US equity + futures markets closed Christmas; **next session Mon 12/28 (full day, 9:30 AM–4:00 PM ET).**
+
+### Portfolio watch — all 3 theses INTACT, zero sell signals
+- **FERG** (last 241.89, −3.29%; hard stop 232.61, **~4.0% above** — closest-to-stop). No FERG-specific news/downgrade/guidance issue in 48h (absence-of-news read, not independently verified cause); weakness reads macro/rate (10Y ~5%). +5% convert line $262.63 (far off). **sev-2 WATCH** into Monday: if it breaks 232.61, LET the hard stop work — do not pre-empt.
+- **PG** (last 176.49, +19.20%; trail floor 160.416, hwm 178.24): no new action 48h; BofA $205 (12/18) stands. HOLD — biggest winner.
+- **RSG** (last 248.44, +13.96%; trail floor 231.111, hwm 256.79): no new action 48h; Barclays OW $274 (12/16) latest. HOLD.
+- **SPY floor** (last 740.23, no stop, ~55.5%): passive index sleeve, EXEMPT from caps.
+
+### Buy candidates — NOTHING buy-ready (no change from Thu; no fresh data on a closed tape)
+Gate = 2+ verified signals AND Conviction ≥70 AND clean non-extended entry AND open slot AND non-defensive (beta ≥1.0). Carry-forward watch list for Monday, unchanged: **PANW** (2 signals but ~+28% extended = chase, alert only on a pullback that holds); **ORCL** (1 verified signal — rev beat; chip-bill overhang; needs a verified 2nd); **NUE** (re-verify price vs 50-day once confirmable on a live tape); **GM** (1 signal + Dec-21 CFO 75k-sh insider sale yellow flag, Conviction ~62–66 < 70). No notable large-cap earnings verifiable for the week of Dec 28. **Do NOT force a mediocre name Monday.**
+
+### Sell candidates
+NONE. All 3 holdings intact (no −7% breach, thesis break, guidance cut, downgrade, litigation, or exec departure).
+
+### Decision (Research → Risk → Trader)
+- **Research:** No name clears the gate on a clean, non-defensive entry; nothing to re-rate on a closed holiday tape.
+- **Risk:** (a) nothing −7%+ un-stopped (FERG −3.29% closest, ~4.0% above hard 232.61 — macro). (b) FERG the only hard-stop name, far below the +5% convert line $262.63 → no conversion; PG/RSG lasts below hwms → trailing floors unchanged. (c) loss cap n/a (market closed). (d) no sell signals. Sleeve 3/5, defensive 2/3, weekly buys 0/3.
+- **Trader:** **NO orders** (market closed — no trades possible, and pre-market never trades). **No SPY sweep** (market closed; cash within <1 SPY share of the $10k cushion anyway). No Telegram (pre-market, no trades; holiday).
+
+**Handoff → Mon 2026-12-28 pre-market (7:00 AM ET / 6:00 AM CT — full-day cadence resumes):**
+- **★ New trading week begins Monday** (12/28–01/01). Weekly conviction buys reset to 0/3.
+- **★ FERG closest-to-stop** (~4.0% above hard 232.61) — macro/rate, thesis intact; if it breaks LET the hard stop work, do not pre-empt.
+- **★ Two open conviction slots; next buy must be NON-defensive (beta ≥1.0).** No name buy-ready. Watch PANW (needs a pullback that holds) / ORCL (needs a verified 2nd signal) / NUE (verify vs 50-day) / GM (sub-gate) for a clean, non-extended entry clearing 2+ verified signals AND Conviction ≥70. Do NOT force a mediocre name into thin post-holiday liquidity.
+- **★ SPY same-day sweep (standing):** cash $10,233.96 at the cushion → `none` unless a stop/trim frees cash (then sweep same session).
+- **★ Positions held with stops — do NOT flatten.** Re-verify exactly 3 open orders + SPY (73) unencumbered Monday.
+- **Daily loss cap** blocks all new buys (incl. SPY sweep) if the book turns down >3% intraday.
+- Macro backdrop into Monday: 10Y ~5%, hawkish Fed (~85% Jan-27 hike priced), chip-export bill overhang (unsigned), US–China truce extended; thin post-holiday liquidity + possible year-end/January-effect seasonality.
+
+---
+
 ## 2026-12-24 — market-open (Thu; week 12/21–12/24 day 4 / FINAL; ★ CHRISTMAS EVE HALF DAY, 1 PM ET close; NO trades — nothing cleared the gate, no risk actions, SPY sweep = none)
 
 **Clock gate.** `market_clock.py --slot market-open --wait` → **DUE** (America/New_York 09:32 EST, 2.6 min after the 9:30 AM ET bell; winter cron `30 14 * * 1-5`, real winter ring — fired ~14:32 UTC, NOT an early summer `30 13` alarm), `wait_seconds`=0. `/v2/clock` **is_open=true**, **next_close 2026-12-24T13:00-05:00 (early close confirmed)**, next_open 2026-12-28… (Mon) 09:30 ET → market confirmed open. `--claim --owner market-open` → **CLAIMED** (2026-12-24); pushed with the HEAD:main loop before any action. Secrets: 4 required keys non-empty; EQUIBLES empty → skip. Inbox **no Pending**; Astra **no proposals** (file still "No proposals yet").

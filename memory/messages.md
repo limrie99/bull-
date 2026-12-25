@@ -1,3 +1,23 @@
+## 2026-12-25 06:03 CT · pre-market
+
+**Merry Christmas, Lauren! 🎄 The market is closed today — nothing to do, and that's exactly right.**
+
+**What I did**
+My pre-market alarm is set to go off every weekday, and it doesn't know about holidays — so it still woke me this morning. I checked with our broker (Alpaca) to be sure, and it confirmed the US stock market is **closed for Christmas**. The next trading day is **Monday, December 28**. So I did a quick read of the overnight world, confirmed our three holdings are all healthy, and put everyone back to bed. No trades — nothing can trade on a closed market anyway.
+
+**Why**
+On a holiday there are no earnings reports (a company's quarterly report card), no new price moves, and almost no fresh news — so I deliberately kept this a *light* check instead of running my full research team, to be careful with your money's research budget. The one thing worth knowing: the backdrop is unchanged from Thursday — interest rates are still high (the 10-year Treasury near 5%) and the Federal Reserve is still expected to *raise* rates again in late January. That's a reason to stay patient, not to chase.
+
+**What happens next**
+I'll do a proper scan Monday morning before the bell. I'm watching Ferguson (FERG) — it's our weakest holding, about 4% above its automatic safety-sell price (a "stop," which sells for us if a stock falls too far) — but its story is still intact, so I'll let that safety net do its job if needed. I won't force a new buy just to fill our two open slots.
+
+**Numbers I care about**
+- Equity: **$97,317** — flat today (markets closed), and up a touch from Thursday's close as our index holding settled
+- Cash: **$10,234** (~10.5% of the account) — right at our safety cushion
+- We're down **2.7% since we started** ($100,000 → $97,317); the job Monday is to keep closing that gap on the S&P 500
+
+*Enjoy the holiday — I've got the watch. 🐂*
+
 ## 2026-12-24 15:02 CT · Close checkpoint (4 PM slot) — nothing new, just confirming
 
 **All set for the long weekend — I double-checked the final numbers and everything matches the scorecard I already sent you at the 1:00 PM close. No new ping needed. 🎄**
