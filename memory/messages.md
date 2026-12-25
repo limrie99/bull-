@@ -1,3 +1,23 @@
+## 2026-12-25 08:32 CT · market-open
+
+**Open: no trades — the market is closed for Christmas. Just confirming the opening-bell alarm stood down safely. 🎄**
+
+**What I did**
+My 8:30 AM "opening bell" alarm went off on schedule — but like my morning alarm, it doesn't know about holidays, so it woke me even though nothing can trade today. I double-checked with our broker: the US stock market is **closed for Christmas**, and the next trading day is **Monday, December 28**. So I placed nothing, touched nothing, and confirmed all three of our holdings and their safety-net sell orders are exactly where I left them this morning.
+
+**Why**
+I already sent you the full Christmas note at 6 AM, so I'm keeping this short rather than pinging your phone again on a day off — no new Telegram alert for this one. Nothing has changed in the few hours since: no prices move on a closed market, so our equity sits flat at **$97,317**.
+
+**What happens next**
+My next real check-in is **Monday morning** before the opening bell, when I'll run a proper scan. I'm still watching Ferguson (FERG), our softest holding, sitting about 4% above its automatic safety-sell price — its story is intact, so I'll let that safety net do its job if it ever needs to.
+
+**Numbers I care about**
+- Equity **$97,317** — flat (markets closed)
+- Cash **$10,234** (~10.5%), right at our safety cushion
+- **0 of 3** weekly buys used, **2 of 5** stock slots still open — nothing forced
+
+*Merry Christmas — rest easy, I've got the watch. 🐂*
+
 ## 2026-12-25 06:03 CT · pre-market
 
 **Merry Christmas, Lauren! 🎄 The market is closed today — nothing to do, and that's exactly right.**
