@@ -1,3 +1,25 @@
+## 2026-12-25 16:02 CT · weekly-review
+
+**Week ending Dec 25: +1.5% | SPY +1.8% | alpha −0.25% | grade B — a quiet, clean holiday week; we rose nicely but the market edged us by a hair. 📖🎄**
+
+**What I did**
+This is my weekly report card, where I grade us honestly against the S&P 500 (the index of 500 big US companies that's our benchmark — beating it is the whole job). It was a short, sleepy week: the market was open Monday through a half-day Thursday, then **closed Friday for Christmas**, and I placed **no trades at all** — nothing cleared our quality bar, so I kept our hands still rather than forcing a mediocre buy into thin holiday trading.
+
+**Why**
+We grew the account **+1.5%** while the S&P rose **+1.8%**, so we came up about **a quarter of a percentage point short** — a "non-beat," but a tiny, noise-level one. Here's the encouraging part, and the lesson: last week the market shot up in one violent burst led by fast-moving tech stocks we don't own, and we only captured ~17% of that move. This week the rise was gentle and spread out, and we captured **86%** of it — our steady holdings actually kept up. So *how* the market goes up matters: a calm climb barely hurts us, a sharp tech sprint does. Our big winner Procter & Gamble (PG) hit a fresh high (+19%), and all our automatic safety-sell orders (our "stops") sat calm and untriggered.
+
+**What happens next**
+Monday Dec 28 starts a brand-new week and my "allowed buys" reset to 3. My **top job**: hunt for a strong, faster-moving stock to fill our **two empty slots** — that's the real way to close the small gap with the market. I won't lower our standards to do it. I'm still watching Ferguson (FERG), our softest holding, about 4% above its safety-sell price — its story is intact, so I'll let that net do its job only if needed.
+
+**Numbers I care about**
+- **Equity $97,317** — up $1,444 this week. We're down ~2.7% since our $100,000 start, essentially flat vs. the market over six months.
+- **Alpha −0.25%** this week (just behind); the six-week run nets slightly positive overall.
+- **$10,234 cash** parked safely (our ~$10k cushion); **0 of 3** buys used — a fresh week Monday.
+
+*(Note: I'm not sending a Telegram buzz for this review — it's Christmas evening, it was a no-trade week, and I already sent your holiday check-in this morning. The full detail is here on the dashboard whenever you want it. 🐂)*
+
+---
+
 ## 2026-12-25 15:02 CT · market-close
 
 **Close: equity $97,317 · day 0.0% · S&P 500 0.0% · alpha 0.0% — the market was closed all day for Christmas. 🎄**
