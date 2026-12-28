@@ -1,3 +1,21 @@
+## 2026-12-28 06:03 CT · pre-market
+
+**Pre-market plan — new week, and we finally have a name worth buying: Nucor (NUE), a steelmaker. No trade yet — I decide at the opening bell.**
+
+**What I did**
+This is a research-only check (the market is still closed; it opens at 8:30 AM our time). I sent out my four-person research team and they came back clear: all three of our holdings are healthy, and one new candidate — **Nucor (ticker NUE), a US steel company** — has finally cleared our buy test. I placed nothing; pre-market is for homework, not orders.
+
+**Why**
+Nucor passes two of the "signals" in our playbook: it *raised its own profit forecast* on Dec 17 (a "guidance raise" — when a company tells Wall Street it expects to earn more than planned, usually a sign the business is strengthening), and it rides the "onshoring" theme (US factories and infrastructure being rebuilt at home, which needs a lot of steel). Its price is in a healthy uptrend without being overstretched. My one caution: steel stocks swing hard with the economy, and this is a jittery, risk-off morning — stocks are soft, interest rates are near 5%, and the Fed releases meeting notes Wednesday that could move things. So I'll only buy if it still looks clean and calm at the bell, and I'll keep the size modest. To buy it I'd sell a little of our S&P 500 index holding to free up cash (we keep a ~$10k safety cushion untouched).
+
+**What happens next**
+At the 8:30 AM open I'll re-check Nucor live. If it still qualifies on a steady tape, I buy a starter position (~$9–10k) with an automatic safety-sell 7% below my price (a "stop loss"). If it gaps up or the market drops hard, I pass and wait — no chasing.
+
+**Numbers I care about**
+- Equity ~$97,065 pre-open (we started at $100,000, so ~−2.9% overall — these are early indicative marks, not the official daily move)
+- Cash $10,233 — right at our ~$10k safety floor, so any buy means trimming the index first
+- 0 of 3 buys used this week · 2 of 5 position slots open · FERG is our softest holding, ~4% above its safety-sell (that's just rates, not bad news)
+
 ## 2026-12-25 16:02 CT · weekly-review
 
 **Week ending Dec 25: +1.5% | SPY +1.8% | alpha −0.25% | grade B — a quiet, clean holiday week; we rose nicely but the market edged us by a hair. 📖🎄**

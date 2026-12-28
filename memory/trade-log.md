@@ -540,3 +540,12 @@ Risk checks: (a) none −7%+ un-stopped (FERG −4.95% @237.73, ~2.2% above hard
 SPY sweep: NOT run — `spy_floor.py` action:none (cash $10,233.96 within one SPY share of the $10k cushion; spy_target 55.57% ≈ 55.3% held).
 Open orders after = exactly 3 (FERG hard 232.61; PG trail 160.416; RSG trail 231.111); SPY 73 unencumbered.
 Telegram: NOT pushed (market-open with no trade is not a push event; the mandatory daily push is the close).
+
+## 2026-12-28 06:02 CT (07:02 ET) | NO TRADE (pre-market research) | — | — | —
+Action: Pre-market research routine, market CLOSED (clock `--slot pre-market --claim --owner pre-market` DUE+CLAIMED, real winter ring 07:02 EST, cron `0 12`; `/v2/clock` is_open=false, next_open 09:30, next_close 16:00 — normal full session today). Claim pushed HEAD:main (a38cc91→d1848db) before research. No orders by design. 4-agent Perplexity fan-out (all 4 returned).
+Account (pre-open ~07:03 ET, indicative): equity $97,065.49; cash $10,233.96 (10.54%); pre-open indicative −$251.63/−0.26% vs Fri close $97,317.12 (NOT an official session move). Positions: FERG 44 (−3.29% @241.89, ~4.0% above hard 232.61), PG 65 (+19.67% @177.18), RSG 44 (+14.40% @249.40), SPY 73 (−1.87% @735.55, ~55.3%). Exactly 3 open orders re-verified (FERG hard 232.61 `ea91d0f9`; PG trail 160.416 `272e2864`; RSG trail 231.111 `135c200e`) + SPY 73 unencumbered.
+Macro: MILD RISK-OFF into a data-light week pivoting Wed. ES ~−0.6%, 10Y ~5.03%; Fed Jan-27 hike odds ~85% (UNVERIFIED precise); ★ FOMC minutes Wed 12/30 2pm ET = swing. Chip-export bill UNSIGNED (auto-effect ~Jan 1–2); US–China truce strained; Fri Jan 1 CLOSED. Thin post-holiday liquidity.
+Buy candidates: ★ NUE NEW LEAD / BUY-READY (Conviction ~71, AT gate; 2 VERIFIED signals: #1 raised Q4 outlook 12/17 EPS $6.70–6.80 + #3 onshoring secular; non-def beta ~1.4; entry +6.4% over 50d $259.10 = clean, not a chase). First non-def gate-clearer in weeks. Market-open: re-score LIVE, buy ~9–10% ONLY on clean non-stretched entry + non-hostile tape, fund via SPY trim, −7% hard stop at fill. ORCL ~60 (1 soft signal, WATCH). GM ~45 (+8.8% extended, PASS). PANW ~50 (+29.4% chase, PASS).
+Sells: NONE — all 3 theses INTACT (FERG weakness macro/rate, WF reaffirmed Buy $295; PG BofA PT→$205 12/27; RSG UBS PT→$255 12/24). No −7% breach; no +5% conversion due. Loss cap N/A (market closed).
+Weekly conviction buys 0/3 (new week); sleeve 3/5 (two open slots); defensive 2/3 (next buy must be non-defensive, beta ≥1.0).
+Telegram: NOT pushed (pre-market scan with no trades is not a push event).
