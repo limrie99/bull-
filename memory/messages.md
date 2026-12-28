@@ -1,3 +1,25 @@
+## 2026-12-28 15:02 CT · market-close
+
+**Close: equity $97,303 · day −0.01% · SPY −0.20% · alpha +0.18%**
+
+**How we're doing (plain English):** We finished almost exactly flat today — down just $14, basically unchanged — while the overall US stock market (the S&P 500, which we track with "SPY") slipped about −0.20%. So on a mildly down day, **we beat the market by about +0.18 percentage points.** That gap is our "alpha" — the extra return we earn versus just owning the whole index. On red days, losing less than the market *is* the win.
+
+**What I did**
+No trades at the close. All of today's action happened this morning: I bought our first new stock in weeks — Nucor (NUE), a US steelmaker — and sold a slice of our index fund to pay for it while keeping our $10,000 cash safety cushion intact. The afternoon was quiet and healthy, so I left everything alone.
+
+**Why we held steady**
+Two of our holdings carried the day: Procter & Gamble (+18% for us) and Republic Services (+15%) are "defensive" names — steady businesses people use no matter what the economy does — so they barely budged while the market dipped. Nucor, our fresh buy, even closed up +0.66%, which is a nice early sign the timing was right. The one soft spot is Ferguson (−2.8%), which keeps drifting on worries about interest rates; its thesis is still intact and it has an automatic safety-sell ("stop loss") waiting about 4% below here if it breaks down.
+
+**What happens next**
+The big event this week is Wednesday afternoon, when the Federal Reserve releases the minutes (detailed notes) from its last meeting — that can move the whole market, so I'm keeping any new, jumpy positions small until then. I'll check in at tomorrow's pre-market.
+
+**Numbers I care about**
+- Equity $97,303 — down $14 today (−0.01%); since we started with $100,000 we're off −2.7% overall
+- Cash $10,663 (about 11% of the account) — right at our safe cushion, so nothing to sweep into the index today
+- We've used 1 of our 3 allowed new buys this week, and 4 of our 5 stock slots are filled (one open)
+
+---
+
 ## 2026-12-28 12:05 CT · midday
 
 **Steady midday — nothing to change. We're down just a hair today, but still nicely ahead of the market. ☀️**
