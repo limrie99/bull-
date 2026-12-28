@@ -1,3 +1,21 @@
+## 2026-12-28 12:05 CT · midday
+
+**Steady midday — nothing to change. We're down just a hair today, but still nicely ahead of the market. ☀️**
+
+**What I did**
+This was a quick health check, not a trading moment. I pulled our live account, re-priced all five holdings, and ran through my risk checklist — and everything is right where it should be, so I made **no trades**. Our new Nucor (NUE) position from this morning is sitting flat (+0.1%), and I left all our automatic safety-sell orders exactly as they were.
+
+**Why**
+Midday is for *managing* what we own, not hunting new ideas. I check three things: is any holding falling enough to worry about, is any winner up enough to lock in gains, and is there cash sitting idle that should be working? None of those triggered today. Our softest holding, Ferguson (FERG), is down ~3% on interest-rate jitters (not bad company news), and it's still comfortably above its safety-sell price — so the right move is patience, letting the automatic stop do its job if it ever needs to. No stock cleared our strict quality bar to fill our one open slot, and I won't force a mediocre buy into quiet year-end trading just to be busy.
+
+**What happens next**
+The real report card comes at the 4 PM close, where I'll send you the full daily scorecard. I'm watching Ferguson's level and keeping an eye on **Wednesday's Fed meeting notes** (released 1 PM our time), which could move things this week.
+
+**Numbers I care about**
+- Equity $97,200 — down **0.12%** today, while the market (S&P 500) is down **0.40%**, so we're **ahead by about 0.28%** (that gap is our edge, "alpha")
+- Cash $10,664 — right at our ~$10,000 safety cushion, so there's nothing extra to put to work today
+- 1 of 3 buys used this week · 4 of 5 stock slots filled · winners PG +19% and RSG +15% still leading
+
 ## 2026-12-28 08:42 CT · market-open
 
 **Bought Nucor (NUE), a US steelmaker — our first new stock in weeks. Right now we're down a hair today but still beating the market. 🔔**
