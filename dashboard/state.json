@@ -1,37 +1,176 @@
 {
-  "last_update": "2026-12-28 06:03 CT",
-  "last_routine": "pre-market",
+  "last_update": "2026-12-28 08:42 CT",
+  "last_routine": "market-open",
   "mode": "paper",
-  "equity": 97065.49,
-  "cash": 10233.96,
-  "day_pl": null,
-  "day_pl_pct": null,
+  "equity": 96999.95,
+  "cash": 10663.92,
+  "day_pl": -317.17,
+  "day_pl_pct": -0.33,
   "week_pl_pct": null,
   "spy_week_pct": null,
   "alpha_week_pct": null,
   "positions": [
-    { "symbol": "FERG", "qty": 44, "avg_cost": 250.12, "current": 241.89, "pl_pct": -3.29, "stop": 232.61 },
-    { "symbol": "PG", "qty": 65, "avg_cost": 148.06, "current": 177.18, "pl_pct": 19.67, "stop": 160.416 },
-    { "symbol": "RSG", "qty": 44, "avg_cost": 218.00, "current": 249.40, "pl_pct": 14.40, "stop": 231.111 },
-    { "symbol": "SPY", "qty": 73, "avg_cost": 749.5411, "current": 735.55, "pl_pct": -1.87, "stop": null }
+    {
+      "symbol": "FERG",
+      "qty": 44,
+      "avg_cost": 250.12,
+      "current": 242.45,
+      "pl_pct": -3.07,
+      "stop": 232.61
+    },
+    {
+      "symbol": "NUE",
+      "qty": 33,
+      "avg_cost": 276.84,
+      "current": 275.92,
+      "pl_pct": -0.33,
+      "stop": 257.46
+    },
+    {
+      "symbol": "PG",
+      "qty": 65,
+      "avg_cost": 148.06,
+      "current": 176.04,
+      "pl_pct": 18.9,
+      "stop": 160.416
+    },
+    {
+      "symbol": "RSG",
+      "qty": 44,
+      "avg_cost": 218.0,
+      "current": 249.8,
+      "pl_pct": 14.59,
+      "stop": 231.111
+    },
+    {
+      "symbol": "SPY",
+      "qty": 60,
+      "avg_cost": 749.5411,
+      "current": 735.49,
+      "pl_pct": -1.88,
+      "stop": null
+    }
   ],
   "recent_trades": [
-    { "date": "2026-12-17 09:35", "side": "BUY", "symbol": "SPY", "qty": 14, "price": 706.53 },
-    { "date": "2026-12-16 15:22", "side": "SELL", "symbol": "NOC", "qty": 18, "price": 535.02 },
-    { "date": "2026-11-18 09:35", "side": "BUY", "symbol": "FERG", "qty": 44, "price": 250.12 },
-    { "date": "2026-11-18 08:37", "side": "SELL", "symbol": "SPY", "qty": 15, "price": 732.6 },
-    { "date": "2026-11-06 09:40", "side": "BUY", "symbol": "SPY", "qty": 11, "price": 736.49 },
-    { "date": "2026-10-23 09:45", "side": "BUY", "symbol": "NOC", "qty": 18, "price": 544.37 },
-    { "date": "2026-10-08 09:50", "side": "BUY", "symbol": "PG", "qty": 65, "price": 148.06 },
-    { "date": "2026-09-18 09:40", "side": "BUY", "symbol": "RSG", "qty": 44, "price": 218.0 }
+    {
+      "date": "2026-12-28 08:39",
+      "side": "BUY",
+      "symbol": "NUE",
+      "qty": 33,
+      "price": 276.84
+    },
+    {
+      "date": "2026-12-28 08:39",
+      "side": "SELL",
+      "symbol": "SPY",
+      "qty": 13,
+      "price": 735.82
+    },
+    {
+      "date": "2026-12-17 09:35",
+      "side": "BUY",
+      "symbol": "SPY",
+      "qty": 14,
+      "price": 706.53
+    },
+    {
+      "date": "2026-12-16 15:22",
+      "side": "SELL",
+      "symbol": "NOC",
+      "qty": 18,
+      "price": 535.02
+    },
+    {
+      "date": "2026-11-18 09:35",
+      "side": "BUY",
+      "symbol": "FERG",
+      "qty": 44,
+      "price": 250.12
+    },
+    {
+      "date": "2026-11-18 08:37",
+      "side": "SELL",
+      "symbol": "SPY",
+      "qty": 15,
+      "price": 732.6
+    },
+    {
+      "date": "2026-11-06 09:40",
+      "side": "BUY",
+      "symbol": "SPY",
+      "qty": 11,
+      "price": 736.49
+    },
+    {
+      "date": "2026-10-23 09:45",
+      "side": "BUY",
+      "symbol": "NOC",
+      "qty": 18,
+      "price": 544.37
+    },
+    {
+      "date": "2026-10-08 09:50",
+      "side": "BUY",
+      "symbol": "PG",
+      "qty": 65,
+      "price": 148.06
+    },
+    {
+      "date": "2026-09-18 09:40",
+      "side": "BUY",
+      "symbol": "RSG",
+      "qty": 44,
+      "price": 218.0
+    }
   ],
   "latest_messages": [
-    { "ts": "2026-12-28 06:03 CT", "routine": "pre-market", "headline": "Pre-market plan — new week; Nucor (NUE), a steelmaker, finally clears our buy test. No trade yet — I decide at the bell.", "body": "Research-only check: all 3 holdings healthy (FERG, PG, RSG — fresh analyst support on PG & RSG), zero sell signals. NUE cleared 2 signals (raised profit forecast + onshoring) at conviction ~71, a clean uptrend. I'll re-check it live at the 8:30 open and buy a modest starter (~$9-10k, funded by trimming SPY, with a 7% stop) ONLY on a calm, non-stretched entry — mild risk-off tape, 10Y ~5%, Fed minutes Wed. 0/3 buys this week, 2 open slots." },
-    { "ts": "2026-12-25 16:02 CT", "routine": "weekly-review", "headline": "Week ending Dec 25: +1.5% vs SPY +1.8% (alpha -0.25) — grade B, a quiet clean holiday week", "body": "Zero trades (holiday-shortened, closed Fri). We rose +1.5% but SPY edged us by ~0.25 pt. Good news: 85.8% capture of a broad up-move (vs ~17% on 12/18's narrow tech rip) — a calm climb barely hurts us. PG hit a fresh +19.2% high; all stops clean. Two open slots persist; Monday's #1 job is a clean non-defensive gate-clearer. No guardrail changed; A/B stays open, default Option A. No Telegram buzz on Christmas evening." },
-    { "ts": "2026-12-25 15:02 CT", "routine": "market-close", "headline": "Close: equity $97,317, day 0.0% — market closed all day for Christmas", "body": "Holiday no-trade day: no price moves, so today is flat and there's no live scorecard. Last real day (Thu 12/24): +0.59% vs SPY +0.76%; short week +1.45% vs SPY +1.76% (alpha -0.30). All 3 holdings + stops intact. No third Telegram on a holiday. New week + full scan Monday 12/28." },
-    { "ts": "2026-12-25 08:32 CT", "routine": "market-open", "headline": "Open: no trades — market closed for Christmas (equity $97,317, flat)", "body": "Opening-bell alarm stood down safely on the holiday. Market closed; next session Mon 12/28. Placed nothing, all 3 holdings + stops intact. No duplicate Telegram (pre-market already pushed the Christmas note). Proper scan Monday." },
-    { "ts": "2026-12-25 06:03 CT", "routine": "pre-market", "headline": "Merry Christmas — market closed, nothing to do (equity $97,317, flat)", "body": "US market closed for Christmas; next session Mon 12/28. Light holiday check — all 3 holdings healthy, no trades. Backdrop unchanged: 10Y ~5%, Fed expected to hike again late Jan. Watching FERG (~4% above its stop). Proper scan Monday." },
-    { "ts": "2026-12-24 15:02 CT", "routine": "market-close", "headline": "Close checkpoint (4 PM slot) — nothing new, numbers match the 1 PM scorecard", "body": "Christmas Eve final marks reconciled; equity $97,267, day +0.59% vs SPY +0.76%. No second Telegram (daily push already sent at the 1 PM early close). Market closed Fri; next session Mon 12/28." },
-    { "ts": "2026-12-24 12:02 CT", "routine": "midday-as-close", "headline": "Christmas Eve close: +0.63% today, S&P +0.76% — a hair behind on a green day", "body": "1 PM early close owned the daily + 4-day-week scorecard. Week +1.45% vs SPY +1.76% (alpha -0.30). No trades; all theses intact." }
+    {
+      "ts": "2026-12-28 08:42 CT",
+      "routine": "market-open",
+      "headline": "Open: bought Nucor (NUE) 33 @ $276.84, trimmed 13 SPY to fund it \u2014 down 0.33% today but beating SPY (-0.67%) by +0.34",
+      "body": "Bought our first new stock in weeks: Nucor, a US steelmaker, 33 sh @ $276.84 (~9%), with a -7% stop at $257.46. Funded by selling 13 SPY to protect our $10k cash cushion. It cleared two signals (Dec-17 guidance raise + onshoring steel demand) and opened down, so no chasing. 1 of 3 weekly buys used; 4 of 5 stock slots filled; one slot open."
+    },
+    {
+      "ts": "2026-12-28 06:03 CT",
+      "routine": "pre-market",
+      "headline": "Pre-market plan \u2014 new week; Nucor (NUE), a steelmaker, finally clears our buy test. No trade yet \u2014 I decide at the bell.",
+      "body": "Research-only check: all 3 holdings healthy (FERG, PG, RSG \u2014 fresh analyst support on PG & RSG), zero sell signals. NUE cleared 2 signals (raised profit forecast + onshoring) at conviction ~71, a clean uptrend. I'll re-check it live at the 8:30 open and buy a modest starter (~$9-10k, funded by trimming SPY, with a 7% stop) ONLY on a calm, non-stretched entry \u2014 mild risk-off tape, 10Y ~5%, Fed minutes Wed. 0/3 buys this week, 2 open slots."
+    },
+    {
+      "ts": "2026-12-25 16:02 CT",
+      "routine": "weekly-review",
+      "headline": "Week ending Dec 25: +1.5% vs SPY +1.8% (alpha -0.25) \u2014 grade B, a quiet clean holiday week",
+      "body": "Zero trades (holiday-shortened, closed Fri). We rose +1.5% but SPY edged us by ~0.25 pt. Good news: 85.8% capture of a broad up-move (vs ~17% on 12/18's narrow tech rip) \u2014 a calm climb barely hurts us. PG hit a fresh +19.2% high; all stops clean. Two open slots persist; Monday's #1 job is a clean non-defensive gate-clearer. No guardrail changed; A/B stays open, default Option A. No Telegram buzz on Christmas evening."
+    },
+    {
+      "ts": "2026-12-25 15:02 CT",
+      "routine": "market-close",
+      "headline": "Close: equity $97,317, day 0.0% \u2014 market closed all day for Christmas",
+      "body": "Holiday no-trade day: no price moves, so today is flat and there's no live scorecard. Last real day (Thu 12/24): +0.59% vs SPY +0.76%; short week +1.45% vs SPY +1.76% (alpha -0.30). All 3 holdings + stops intact. No third Telegram on a holiday. New week + full scan Monday 12/28."
+    },
+    {
+      "ts": "2026-12-25 08:32 CT",
+      "routine": "market-open",
+      "headline": "Open: no trades \u2014 market closed for Christmas (equity $97,317, flat)",
+      "body": "Opening-bell alarm stood down safely on the holiday. Market closed; next session Mon 12/28. Placed nothing, all 3 holdings + stops intact. No duplicate Telegram (pre-market already pushed the Christmas note). Proper scan Monday."
+    },
+    {
+      "ts": "2026-12-25 06:03 CT",
+      "routine": "pre-market",
+      "headline": "Merry Christmas \u2014 market closed, nothing to do (equity $97,317, flat)",
+      "body": "US market closed for Christmas; next session Mon 12/28. Light holiday check \u2014 all 3 holdings healthy, no trades. Backdrop unchanged: 10Y ~5%, Fed expected to hike again late Jan. Watching FERG (~4% above its stop). Proper scan Monday."
+    },
+    {
+      "ts": "2026-12-24 15:02 CT",
+      "routine": "market-close",
+      "headline": "Close checkpoint (4 PM slot) \u2014 nothing new, numbers match the 1 PM scorecard",
+      "body": "Christmas Eve final marks reconciled; equity $97,267, day +0.59% vs SPY +0.76%. No second Telegram (daily push already sent at the 1 PM early close). Market closed Fri; next session Mon 12/28."
+    },
+    {
+      "ts": "2026-12-24 12:02 CT",
+      "routine": "midday-as-close",
+      "headline": "Christmas Eve close: +0.63% today, S&P +0.76% \u2014 a hair behind on a green day",
+      "body": "1 PM early close owned the daily + 4-day-week scorecard. Week +1.45% vs SPY +1.76% (alpha -0.30). No trades; all theses intact."
+    }
   ]
 }

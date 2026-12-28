@@ -549,3 +549,17 @@ Buy candidates: ★ NUE NEW LEAD / BUY-READY (Conviction ~71, AT gate; 2 VERIFIE
 Sells: NONE — all 3 theses INTACT (FERG weakness macro/rate, WF reaffirmed Buy $295; PG BofA PT→$205 12/27; RSG UBS PT→$255 12/24). No −7% breach; no +5% conversion due. Loss cap N/A (market closed).
 Weekly conviction buys 0/3 (new week); sleeve 3/5 (two open slots); defensive 2/3 (next buy must be non-defensive, beta ≥1.0).
 Telegram: NOT pushed (pre-market scan with no trades is not a push event).
+
+## 2026-12-28 08:39 CT (09:39 ET) | SELL | SPY | 13 @ 735.821539 | 2ef05bad-46c1-4f50-a823-07271bcb7872
+Thesis: Index-floor TRIM to fund the NUE conviction buy and keep whole-book cash at the ~$10k cushion (not a conviction exit; SPY sleeve = passive S&P 500 floor).
+Signals matched: N/A (funding trim, not a sell-signal exit). spy_floor.py action:trim, qty 13.
+Stop set: N/A (no stop on the SPY that remains — index sleeve carve-out).
+Research reference: research-log 2026-12-28 pre-market + market-open; spy_floor.py (--stock-buy-dollars 9100.41 → trim 13).
+Notes: Does NOT count as one of the 3 weekly stock buys. Filled in pieces over ~90s into thin opening liquidity (6→11→12→13), avg $735.82 = $9,565.68 freed. SPY 73→60 shares; SPY remains unencumbered (no stop).
+
+## 2026-12-28 08:39 CT (09:39 ET) | BUY | NUE | 33 @ 276.84 | 6d570916-168c-4fb6-a349-6cf7840db7e5
+Thesis: Nucor — Dec-17 RAISED Q4 2026 EPS outlook ($6.70–6.80 vs Q3 $5.80) plus the onshoring/infrastructure/materials secular tailwind; first non-defensive name in weeks to clear 2 verified signals AND Conviction ≥70 on a clean (non-gapping) above-50-day entry.
+Signals matched: #1 (raised guidance, 12/17) + #3 (secular onshoring/materials tailwind). Conviction ~71 (B band, at the gate). Re-scored LIVE at open: no adverse overnight news/downgrade (WF maintain PT $313), opened DOWN −0.45% (not a chase), +6.18% over 50d $259.10 (inside the ≤+8% ceiling).
+Stop set: $257.46 (−7.0% hard GTC stop, order c3d34d16-4b30-4b7a-8a0e-c0d6a370f8ed, resting). Trailing-stop upgrade applies once +5% in profit per strategy.
+Research reference: research-log 2026-12-28 pre-market (NUE lead) + market-open live re-score.
+Notes: Sized at the LOW end of the B band (~9.4% / $9,135.72) given high beta (~1.4), the modestly edge-extended entry, and a mildly risk-off pre-FOMC-minutes tape. Funded by the 13-share SPY trim above. Uses 1 of 3 weekly stock buys; sleeve now 4/5 (one open slot); non-defensive → satisfies the sleeve cap.

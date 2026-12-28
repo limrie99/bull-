@@ -1,3 +1,37 @@
+## 2026-12-28 — market-open (Mon; ★ NEW TRADING WEEK 12/28–01/01, full-day cadence; ★ BOUGHT NUE 33 @ 276.84, trimmed SPY 13 to fund it; weekly buys 1/3; sleeve 4/5)
+
+**Clock gate.** `market_clock.py --slot market-open --wait` → **DUE** (America/New_York 09:32 EST, ~3 min after the 9:30 ET bell; winter cron `30 14 * * 1-5`, real winter ring — fired 14:32 UTC, NOT an early summer `30 13` alarm), `wait_seconds`=0, exit 0. `/v2/clock` → **is_open=true, next_close 2026-12-28T16:00-05:00, next_open 2026-12-29T09:30-05:00** → market CONFIRMED open. Re-ran `--clock-is-open true --next-open …` → still **DUE** ("Alpaca clock says the market is open"), exit 0. Slot **CLAIMED** (`--claim --owner market-open`, CLAIMED 2026-12-28, 14:35 UTC); claim pushed HEAD:main (8f9223e→1a24c18) BEFORE any order so the other season's alarm cannot trade twice. Secrets: 4 required keys non-empty; EQUIBLES empty → skip. Inbox **no Pending**; Astra **no proposals** (file still "No proposals yet"). No connector/removed-tool dependency (Perplexity curl, Alpaca curl, git — all worked).
+
+**Account (live open, `/v2/account` ~09:40 ET, POST-trades):** equity **$96,999.95** · cash **$10,663.92 (10.99%)** · long_mv **$86,336.03 (89.01%)** · last_equity $97,317.12 → **intraday −$317.17 / −0.326%** (well under the −3% loss cap; buys allowed). status ACTIVE, trading_blocked false. Total since $100k inception **−3.00% (−$3,000.05)**. **Intraday alpha (indicative, close owns official):** book **−0.326%** vs **SPY −0.665%** (prev close $740.08 → $735.16) → **AHEAD +0.34 pt** on a mildly risk-off red tape (defensive sleeve + winners down less than the index).
+
+**Pre-trade state:** FERG 44 @ 250.12 (−3.0%, ~4.2% above hard 232.61), PG 65 @ 148.06 (+18.9%), RSG 44 @ 218.00 (+14.6%), SPY 73 @ 749.54 (−1.9%). Exactly 3 open orders re-verified (FERG hard 232.61 `ea91d0f9`; PG trail 160.416 `272e2864`; RSG trail 231.111 `135c200e`) + SPY 73 unencumbered. Sleeve **3/5 — two open slots.** Weekly conviction buys **0/3** (new week). Defensive **2/3**.
+
+### Decision (Research → Risk → Trader) — EXECUTED the pre-market NUE plan
+- **Research:** Re-scored **NUE LIVE at the open.** (a) Signal #1 (RAISED Q4 EPS outlook $6.70–6.80, Dec 17) — VERIFIED still stands; Perplexity found no newer company update and NO downgrade (latest analyst action WF PT $313 maintain). (b) Signal #3 (onshoring/infrastructure/materials secular) — intact. **2 verified signals.** (c) Entry: NUE last $275.10 at decision, opened $274.53 = **DOWN −0.45% from prev close $275.835 → NOT a gap-up chase**; vs 50-day MA **$259.10** (60 daily bars via Alpaca) = **+6.18% above**, inside the pre-market ≤+8% ceiling. (d) **Conviction ~71 (B band, at the gate)** — no adverse overnight news to knock it below 70. Non-defensive (beta ~1.4) → satisfies the sleeve cap (defensive 2/3). **CLEARS the gate → BUY.**
+- **Risk:** (a) loss cap: book −0.326% intraday, NOT breached — buys allowed. (b) sizing: LOW end of the B band (~9.4% / ~$9.1k) given high beta (1.4) + edge-extended entry (+6.18%) + risk-off pre-FOMC-minutes tape → **33 shares.** (c) funding: cash $10,233.96 < the $10k cushion after a $9.1k buy → **SPY-floor trim first.** `spy_floor.py --equity 97060.17 --cash 10233.96 --spy-price 736.45 --spy-shares 73 --stock-market-value 33134.31 --stock-buy-dollars 9100.41` → **action `trim`, qty 13 SPY** (est $9,573.85; cash_after $10,707.40 ≥ buffer $10,000; counts_against_weekly_buy_cap=false; no stop on remaining SPY). (d) 33-NUE buy fits all caps: sleeve 3→4/5 (one slot left), ≤20% (9.4%), weekly 0→1/3. (e) stop: −7% hard GTC at the actual fill.
+- **Trader (voices aligned, no disagreement):** Executed in order — (1) **SELL 13 SPY** market/day (`2ef05bad`), filled in pieces over ~90s into thin opening liquidity (6→11→12→13), avg **$735.821539** = $9,565.68 freed, SPY 73→60 unencumbered; (2) **BUY 33 NUE** market/day (`6d570916`), filled **33 @ $276.84** = $9,135.72; (3) **−7% hard GTC stop** `c3d34d16` at **$257.46** (276.84×0.93), confirmed resting (open, gtc). Post-trade cash $10,663.92 (10.99%, above cushion). **No separate same-day SPY sweep** — a qualifying stock buy was placed, and the trim already set SPY; do not top SPY back up this run.
+
+### Portfolio watch — all 5 theses INTACT, zero sell signals
+- **FERG** (−3.07%, ~4.2% above hard 232.61 — closest-to-stop): macro/rate weakness, no company news/downgrade; WF reaffirmed Buy $295 (12/24). Let the hard stop work if 232.61 breaks.
+- **NUE** (NEW, −0.33%, hard stop 257.46): fresh entry; watch it hold above ~$270; convert to trailing at +5% (~$290.68).
+- **PG** (+18.90%, trail 160.416): BofA raised PT $205 (12/27). HOLD.
+- **RSG** (+14.59%, trail 231.111): UBS raised PT $255 (12/24), Neutral. HOLD.
+- **SPY floor** (−1.88%, no stop, ~45.5% after the trim): passive index sleeve.
+
+### Sell candidates
+**NONE.** No −7% breach (FERG −3.07% ~4.2% above its hard stop; NUE −0.33%; SPY −1.88% exempt). No +5% hard→trailing conversion due (FERG, NUE both far below their convert lines). No thesis-break, downgrade cluster, or guidance cut on any holding.
+
+**Handoff → midday (Mon 2026-12-28, 1:00 PM ET / 12:00 PM CT):**
+- **★ NUE new and near entry (−0.33%)** — hold above ~$270; hard stop $257.46 does the work; no conversion until +5% (~$290.68).
+- **★ FERG closest-to-stop** (~4.2% above hard 232.61) — macro/rate, thesis intact; let the hard stop work if it breaks.
+- **★ One open conviction slot.** Weekly buys **1/3**; defensive **2/3**. Watch PANW (pullback that holds) / ORCL (verified 2nd signal) / GM (sub-gate). Do NOT force a mediocre name into thin year-end liquidity.
+- **★ SPY same-day sweep (standing):** cash $10,663.92 above the cushion → midday re-run `spy_floor.py` with LIVE numbers; likely `none` or a small top-up (never off buying power, never re-trim).
+- **★ Re-verify exactly 4 open orders + SPY (60) unencumbered at midday.** Positions held with stops — do NOT flatten.
+- **Daily loss cap** blocks all new buys (incl. SPY action) if the book turns down >3% intraday (currently −0.33%).
+- **★ FOMC minutes Wed 12/30 2pm ET** is the week's risk event — keep fresh high-beta sizing conservative into it.
+
+---
+
 ## 2026-12-28 — pre-market (Mon; ★ NEW TRADING WEEK 12/28–01/01, full-day cadence resumes; research-only, NO trades)
 
 **Clock gate.** `market_clock.py --slot pre-market` → **DUE** (America/New_York 07:02 EST, 3 min after the 7:00 AM ET slot; winter cron `0 12 * * 1-5`, real winter ring — fired 12:02 UTC, NOT an early summer `0 11` alarm), `wait_seconds`=0, exit 0. `/v2/clock` → **is_open=false, next_open 2026-12-28T09:30-05:00, next_close 2026-12-28T16:00-05:00** (today is a normal full session — bell 9:30, close 16:00). Re-ran with `--clock-is-open false --next-open …09:30` → still **DUE** (pre-market expects a closed market pre-open). Slot **CLAIMED** (`--claim --owner pre-market`, CLAIMED 2026-12-28); claim pushed HEAD:main (a38cc91→d1848db) before the research fan-out so the other season's alarm cannot do the work twice. Secrets: 4 required keys non-empty; EQUIBLES empty → skip. Inbox **no Pending**; Astra **no proposals** (file still "No proposals yet"). No connector/removed-tool dependency this run (research via Perplexity curl, Alpaca via curl, git — all worked).

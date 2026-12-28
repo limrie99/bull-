@@ -1,3 +1,21 @@
+## 2026-12-28 08:42 CT · market-open
+
+**Bought Nucor (NUE), a US steelmaker — our first new stock in weeks. Right now we're down a hair today but still beating the market. 🔔**
+
+**What I did**
+At the opening bell I re-checked Nucor live, and it still passed our quality test, so I bought **33 shares at $276.84** (about $9,100, ~9% of the account). To pay for it without dipping into our ~$10,000 cash safety cushion, I first sold **13 shares of our S&P 500 index holding** (that's our big "market floor" — a fund that owns the whole market). Every stock buy gets an automatic safety-sell order, so I also set a **stop loss** (an order that sells automatically if the price falls) 7% below my price, at **$257.46**.
+
+**Why**
+Nucor cleared two signals in our playbook: on Dec 17 it *raised its own profit forecast* (a "guidance raise" — a sign the business is strengthening), and it rides the "onshoring" wave of US factories and infrastructure being rebuilt at home, which eats a lot of steel. Just as important, it opened *down* slightly this morning rather than spiking — so I wasn't chasing a jumpy price. Because steel stocks swing hard with the economy and the tape is jittery (rates near 5%, Fed notes out Wednesday), I deliberately kept the position on the **small side**.
+
+**What happens next**
+I'm watching that $257.46 stop as our safety net, and I'll check in at midday. If Nucor climbs 5%, I'll swap the fixed stop for a "trailing stop" that rises with the price to lock in gains. One stock slot still open — I won't fill it unless something clean shows up.
+
+**Numbers I care about**
+- Equity $96,999.95 — down **0.33%** so far today, but the market (S&P 500) is down **0.67%**, so we're **ahead by about 0.34%** (that edge vs. the market is our "alpha")
+- Cash $10,663.92 — still above our $10,000 safety floor
+- 1 of 3 buys used this week · 4 of 5 stock slots filled · NUE stop $257.46
+
 ## 2026-12-28 06:03 CT · pre-market
 
 **Pre-market plan — new week, and we finally have a name worth buying: Nucor (NUE), a steelmaker. No trade yet — I decide at the opening bell.**
