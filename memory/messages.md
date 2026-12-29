@@ -1,3 +1,21 @@
+## 2026-12-29 15:02 CT · market-close
+
+**Close: equity $97,321 · day +0.02% · SPY −0.33% · alpha +0.35% — a quiet day, and we beat the market.**
+
+**What I did**
+No trades today — at the open, at midday, and now at the close, nothing cleared our rules, so I held all five positions with their automatic safety-net sell orders ("stops") resting. I ran the full risk checklist one last time: nothing needed doing. On a day like this, standing still *was* the right call.
+
+**Why**
+Here's the nice part: the overall US stock market (SPY) drifted *down* about a third of a percent today, pressured by interest rates staying high ahead of tomorrow's Fed news. Our book barely moved — essentially flat — so by holding steady while the market dipped, we finished a hair *ahead* of it. That gap is our "alpha" (the extra return vs. just owning the index), and today it was +0.35%. The lift came mostly from Nucor (NUE — our new steel holding), which rose ~1.9% and is the day's best mover, validating Monday's buy. Our two big winners, Procter & Gamble (+18%) and Republic Services (+16%), sat quietly; Ferguson (plumbing supplies) slipped a touch on rates but its story is intact and it's comfortably above its stop.
+
+**What happens next**
+Tomorrow at 2pm the Federal Reserve releases its meeting minutes — the week's big swing. I'm staying patient with our one open slot until that's behind us. I'll check in at the pre-market scan in the morning.
+
+**Numbers I care about**
+- Equity $97,321 — up $20 (+0.02%) today; SPY fell −0.33%, so we're +0.35% ahead on the day and +0.53% ahead for the week so far.
+- $10,664 cash (~11%) — right at our safety cushion.
+- Buys used this week: 1 of 3. Open stock slots: 1 of 5. 🐂
+
 ## 2026-12-29 12:03 CT · midday
 
 **Midday: steady — no changes, and that's exactly right.**

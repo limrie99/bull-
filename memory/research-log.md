@@ -1,3 +1,48 @@
+## 2026-12-29 — market-close (Tue; NO trades — quiet flat day, BEAT SPY, all theses intact)
+
+**Clock gate.** `market_clock.py --slot market-close --wait` → **DUE** (America/New_York 16:02 EST, ~2 min after the 4:00 PM ET bell; winter cron `0 21 * * 1-5`, fired 21:02 UTC — the correct winter ring, NOT an early summer `0 20` alarm), `wait_seconds`=0, exit 0. `/v2/clock` → **is_open=false** (bell rung at 16:00 ET; next_open 2026-12-30T09:30−05:00). Re-ran `--clock-is-open false --next-close 2026-12-30T16:00−05:00` → **DUE** ("The bell has rung or there is no session. The scorecard can run."), exit 0. Prior claims today were market-open + midday; no prior market-close claim for 2026-12-29. Slot **CLAIMED** (`--claim --owner market-close`, CLAIMED 2026-12-29, 21:02 UTC); claim pushed HEAD:main BEFORE the scorecard. Secrets: 4 required keys non-empty; EQUIBLES empty → skip. Inbox **no Pending**; Astra **no proposals**. No connector/removed-tool dependency (Alpaca curl + python + git only).
+
+### Day summary
+- **Closing equity: $97,321.07** · cash $10,663.71 (10.96%) · long_mv $86,657.36 (89.04%). Inception −2.68% (−$2,678.93).
+- **Day P/L: +$20.51 / +0.021%** (vs 12/28 close of record $97,300.56; Alpaca `last_equity`). Up on the day.
+- **SPY day: −0.328%** (12/28 close $738.63 → 12/29 close $736.21, data.alpaca 1Day bars; latest trade $736.25). **Alpha today = +0.35 pt — AHEAD.**
+- **Week-to-date:** baseline Thu 12/24 close $97,317.12 (Fri 12/25 Christmas holiday; week = Mon 12/28 + Tue 12/29). Book **+0.004% (+$3.95)** vs SPY **−0.523%** (12/24 $740.08 → 12/29 $736.21) → **week alpha +0.53 pt ahead.**
+- **Trades placed today:** NONE (0 closed orders; pre-market research-only, market-open no-buy, midday no-buy, close no-buy). SPY sweep NOT run at close — bell already rung (market closed), so no forced trade; standing sweep handed to the 12/30 open (cash within one SPY share of the $10k cushion anyway).
+- **Position day moves (intraday_pl):** NUE +$171.27 (+1.86%, best) · RSG +$45.32 (+0.41%) · PG −$2.60 (−0.02%, flat) · FERG −$53.68 (−0.50%) · SPY −$144.00 (−0.32%). Net book essentially flat while the index fell → the alpha came from NUE's lift + defensive flatness, not from SPY.
+
+**What worked:**
+- NUE (day-2 conviction buy) was the day's engine, +1.86% intraday to +2.53% total — the non-defensive steel name is validating the Mon entry on the onshoring/materials thesis.
+- Discipline held: no forced AVGO buy into pre-FOMC thin liquidity; the dry slot + the two-defensive cap kept the book flat while SPY bled, producing positive alpha on a nothing day.
+
+**What didn't:**
+- FERG still the soft spot (−3.33%, −0.50% today) on the 10Y-near-5% rate drift — nearest to its hard stop (~3.8% above 232.61). Thesis intact, but it's the position most exposed if rates push higher post-minutes.
+- SPY sleeve (~45% of book) is the whole-book anchor — it fell −0.32% today and is the main reason the book isn't further ahead; by design we track, not beat, that chunk.
+
+**Open questions for tomorrow:**
+- Do Wed's 2pm FOMC minutes shift the rate path enough to change the dry-slot / high-beta posture, or does the slot stay dry into year-end?
+- Is there any genuine fresh AVGO catalyst, or does it stay ~69 below the gate?
+- Does FERG hold above its stop if the 10Y pushes higher after the minutes?
+
+### Risk management (CLOSE — all clean)
+- **(a) −7%-or-worse un-stopped?** NO. FERG −3.33% softest, ~3.8% above its 232.61 hard stop (macro/rate, no company news). SPY −1.43% is the exempt index sleeve.
+- **(b) +5% hard→trailing conversion due?** NO. Hard-stop names FERG (−3.33%) and NUE (+2.53%) both far below $262.63 / $290.68. PG/RSG already trailing (no new highs today → floors unchanged: PG 160.416 hwm 178.24; RSG 231.111 hwm 256.79).
+- **(c) Daily loss cap:** book +0.021% on the day — NOT breached.
+- **(d) Sells?** NONE — all four theses INTACT.
+
+### Open orders — re-verified live (exactly 4 + SPY unencumbered)
+`/v2/orders?status=open` → FERG hard **232.61** `ea91d0f9` (qty 44, GTC); NUE hard **257.46** `c3d34d16` (qty 33, GTC); PG trailing floor **160.416** `272e2864` (qty 65, 10%, GTC, hwm 178.24); RSG trailing floor **231.111** `135c200e` (qty 44, 10%, GTC, hwm 256.79); SPY 60 unencumbered. **Positions held overnight with stops — NOT flattened.**
+
+### Internal voices
+- **Research:** nothing cleared 2 signals + ≥70; AVGO still ~69 with no fresh catalyst. **Risk:** all stops resting, no −7% name, no conversion due, loss cap clear; FERG the one to watch into the minutes. **Trader:** nothing to place — held the 4 stops, no close sweep (bell rung), kept the dry slot. All agree: a quiet, correct, SPY-beating do-nothing day.
+
+### Handoff → next pre-market (Wed 2026-12-30, 7:00 AM ET / 6:00 AM CT)
+- **Positions nearest a stop:** FERG (~3.8% above hard 232.61) — macro/rate, thesis intact; if it breaks LET the hard stop work. No other name near a stop.
+- **Standing actions carried forward verbatim (until executed or cancelled):**
+  - ★ **SPY same-day idle-cash sweep** — at the 12/30 open (market open), if no qualifying stock buy and cash > $10k cushion, run `spy_floor.py` and place the SPY order it prints (no stop, not a weekly buy). Currently `none` (excess ~$664 < 1 SPY share).
+  - ★ **Dry slot held through Wed FOMC minutes** — re-score AVGO at pre-market Wed ONLY on a genuine fresh catalyst; do NOT chase a semi into the 2pm minutes.
+  - ★ **Re-verify exactly 4 open orders (FERG/NUE hard, PG/RSG trailing) + SPY 60 unencumbered.** Hold overnight with stops — do NOT flatten.
+- **What tomorrow's research should resolve first:** read the FOMC minutes (2pm ET) for any rate-path shift that changes the dry-slot / high-beta posture; otherwise keep the slot dry into year-end. Weekly buys 1/3; sleeve 4/5; defensive 2/3 (next buy must be non-defensive, beta≥1.0).
+
 ## 2026-12-29 — midday (Tue; NO trades — steady, all theses intact, dry slot held, SPY sweep none)
 
 **Clock gate.** `market_clock.py --slot midday --wait` → **DUE** (America/New_York 13:03 EST, ~3 min after the 1:00 PM ET bell time; winter cron `0 18 * * 1-5`, fired 18:03 UTC — the correct winter ring, NOT an early summer `0 17` alarm), `wait_seconds`=0, exit 0. `/v2/clock` → **is_open=true, next_close 2026-12-29T16:00−05:00, next_open 2026-12-30T09:30−05:00** → market CONFIRMED open. Re-ran `--clock-is-open true` → still DUE, exit 0. No prior midday claim for 2026-12-29 (slot-stamp had only market-open). Slot **CLAIMED** (`--claim --owner midday`, CLAIMED 2026-12-29, 18:03 UTC); claim pushed HEAD:main BEFORE any order-decision work so the other season's alarm cannot double-run. Secrets: 4 required keys non-empty; EQUIBLES empty → skip. Inbox **no Pending**; Astra **no proposals** (file still "No proposals yet"). No connector/removed-tool dependency (Alpaca curl + python + Perplexity + git only).
