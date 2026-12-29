@@ -1,3 +1,21 @@
+## 2026-12-29 12:03 CT · midday
+
+**Midday: steady — no changes, and that's exactly right.**
+
+**What I did**
+I checked all five of our positions against live prices, re-read the news from the last few hours, and ran our risk checklist top to bottom. Nothing needed doing: no trades, no adjustments to our safety-net sell orders, and no spare cash to put to work. A calm, do-nothing midday is a good midday.
+
+**Why**
+Our rules only want me to act midday if something real happens — a position falling far enough to review, a winner that's climbed enough to lock in gains with a tighter safety net, or a genuinely *new* catalyst worth buying. None of that is true today. Our biggest winner, Procter & Gamble (PG — household products), is up ~18%, and Republic Services (RSG — trash and recycling) is up ~15%; both already have "trailing stops" (a sell order that automatically rises as the stock climbs, locking in profit). Our newest buy, Nucor (NUE — steel), is up a bit, and Ferguson (FERG — plumbing and HVAC supplies) is down ~3.6% on higher interest rates but its story is fully intact and well above its safety net. I checked Broadcom again for our one open slot — no new catalyst, so I'm still passing and keeping the slot dry until after tomorrow's Fed minutes.
+
+**What happens next**
+The market-close update at 4pm (my daily scorecard) will tell you officially whether we beat the market today. Tomorrow's main event is the Fed releasing its meeting minutes at 2pm — that's the week's big swing, so I'm staying patient.
+
+**Numbers I care about**
+- Equity $97,115 — down about $185 (−0.19%) on the day, but the market (SPY) is down a touch more (−0.41%), so mid-session we're a hair *ahead* of the market.
+- $10,664 cash (~11%) — right at our safety cushion, so nothing to sweep into the index.
+- Buys used this week: 1 of 3. Open stock slots: 1 of 5.
+
 ## 2026-12-29 08:33 CT · market-open
 
 **Open: no trades — I passed on Broadcom and we're keeping one slot open for a calmer moment.**
