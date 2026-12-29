@@ -1,14 +1,14 @@
 {
-  "last_update": "2026-12-28 15:02 CT",
-  "last_routine": "market-close",
+  "last_update": "2026-12-29 06:04 CT",
+  "last_routine": "pre-market",
   "mode": "paper",
-  "equity": 97303.12,
-  "cash": 10663.92,
-  "day_pl": -14.00,
-  "day_pl_pct": -0.01,
-  "week_pl_pct": -0.01,
+  "equity": 97226.36,
+  "cash": 10663.71,
+  "day_pl": -74.20,
+  "day_pl_pct": -0.08,
+  "week_pl_pct": -0.08,
   "spy_week_pct": -0.20,
-  "alpha_week_pct": 0.18,
+  "alpha_week_pct": 0.12,
   "positions": [
     {
       "symbol": "FERG",
@@ -22,16 +22,16 @@
       "symbol": "NUE",
       "qty": 33,
       "avg_cost": 276.84,
-      "current": 278.66,
-      "pl_pct": 0.66,
+      "current": 279.00,
+      "pl_pct": 0.78,
       "stop": 257.46
     },
     {
       "symbol": "PG",
       "qty": 65,
       "avg_cost": 148.06,
-      "current": 175.34,
-      "pl_pct": 18.43,
+      "current": 175.005,
+      "pl_pct": 18.20,
       "stop": 160.416
     },
     {
@@ -46,8 +46,8 @@
       "symbol": "SPY",
       "qty": 60,
       "avg_cost": 749.5411,
-      "current": 738.63,
-      "pl_pct": -1.46,
+      "current": 737.53,
+      "pl_pct": -1.60,
       "stop": null
     }
   ],
@@ -125,6 +125,12 @@
   ],
   "latest_messages": [
     {
+      "ts": "2026-12-29 06:04 CT",
+      "routine": "pre-market",
+      "headline": "Pre-market plan \u2014 quiet healthy book; Broadcom (AVGO) close but not a clear buy. No trade yet.",
+      "body": "Research-only scan: all 4 holdings thesis-intact, zero sell signals; PG got a fresh upgrade, NUE holding green. Backdrop heavy \u2014 10Y ~5%, Fed minutes Wed 2pm ET. Scout's top idea AVGO (AI chips) clears 2 signals but my prelim Conviction lands ~69 (under the 70 gate), it's a jumpy semi (\u226410% starter), and buying fresh beta the day before FOMC minutes trips our entry-timing near-veto \u2014 so it waits. I'll re-score it live at the open and keep the slot dry unless it truly clears. 1 of 3 weekly buys; 4 of 5 slots."
+    },
+    {
       "ts": "2026-12-28 15:02 CT",
       "routine": "market-close",
       "headline": "Close: equity $97,303 \u00b7 day -0.01% \u00b7 SPY -0.20% \u00b7 alpha +0.18%",
@@ -165,12 +171,6 @@
       "routine": "market-open",
       "headline": "Open: no trades \u2014 market closed for Christmas (equity $97,317, flat)",
       "body": "Opening-bell alarm stood down safely on the holiday. Market closed; next session Mon 12/28. Placed nothing, all 3 holdings + stops intact. No duplicate Telegram (pre-market already pushed the Christmas note). Proper scan Monday."
-    },
-    {
-      "ts": "2026-12-25 06:03 CT",
-      "routine": "pre-market",
-      "headline": "Merry Christmas \u2014 market closed, nothing to do (equity $97,317, flat)",
-      "body": "US market closed for Christmas; next session Mon 12/28. Light holiday check \u2014 all 3 holdings healthy, no trades. Backdrop unchanged: 10Y ~5%, Fed expected to hike again late Jan. Watching FERG (~4% above its stop). Proper scan Monday."
     }
   ]
 }

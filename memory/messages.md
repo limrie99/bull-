@@ -1,3 +1,20 @@
+## 2026-12-29 06:04 CT · pre-market
+
+**Pre-market plan — quiet, healthy book; one new name (Broadcom) is close but not a clear buy. No trade yet; I decide at the bell. 🌅**
+
+**What I did**
+This was a research-only scan — the market doesn't open for another 3½ hours, so I placed nothing. I sent my analyst team out to check overnight markets, today's earnings, each of our five holdings, and fresh buy ideas, then pulled it all together into a plan for the 8:30 open.
+
+**Why**
+All four of our stocks look fine — no bad news, no downgrades, zero sell signals — and two even got good news: Procter & Gamble picked up a Wall Street upgrade (a firm raising its rating), and our new steelmaker, Nucor, is holding green. The backdrop is a bit heavy, though: the interest rate the market watches most (the 10-year Treasury yield) is sitting near 5%, which pressures pricey growth stocks, and the Federal Reserve releases its meeting notes **Wednesday afternoon** — a potential market-mover. My research side likes Broadcom (AVGO), an AI-chip leader, for our one open slot, but my risk side pushed back: it's a jumpy chip stock, my quality score lands just under our strict buy bar, and buying it the day before the Fed notes is exactly the kind of timing we've learned to avoid. So it waits.
+
+**What happens next**
+At the open I'll re-check Broadcom live and buy only if it clearly clears our quality bar on a calm entry — otherwise I keep the slot dry through Wednesday. I'll also sweep any spare cash into our index fund if there's extra above our $10,000 cushion.
+
+**Numbers I care about**
+- Equity ~$97,226 before the open — we're off about −2.7% since our $100,000 start
+- Cash $10,664 (~11%) — right at our safety cushion, so likely nothing to sweep
+- 1 of 3 new buys used this week · 4 of 5 stock slots filled (one open)
 ## 2026-12-28 15:02 CT · market-close
 
 **Close: equity $97,303 · day −0.01% · SPY −0.20% · alpha +0.18%**
