@@ -1,53 +1,53 @@
 {
-  "last_update": "2026-12-29 06:04 CT",
-  "last_routine": "pre-market",
+  "last_update": "2026-12-29 08:33 CT",
+  "last_routine": "market-open",
   "mode": "paper",
-  "equity": 97226.36,
+  "equity": 97195.07,
   "cash": 10663.71,
-  "day_pl": -74.20,
-  "day_pl_pct": -0.08,
-  "week_pl_pct": -0.08,
-  "spy_week_pct": -0.20,
-  "alpha_week_pct": 0.12,
+  "day_pl": -105.49,
+  "day_pl_pct": -0.11,
+  "week_pl_pct": -0.11,
+  "spy_week_pct": -0.25,
+  "alpha_week_pct": 0.14,
   "positions": [
     {
       "symbol": "FERG",
       "qty": 44,
       "avg_cost": 250.12,
-      "current": 243.02,
-      "pl_pct": -2.84,
+      "current": 242.245,
+      "pl_pct": -3.15,
       "stop": 232.61
     },
     {
       "symbol": "NUE",
       "qty": 33,
       "avg_cost": 276.84,
-      "current": 279.00,
-      "pl_pct": 0.78,
+      "current": 279.49,
+      "pl_pct": 0.96,
       "stop": 257.46
     },
     {
       "symbol": "PG",
       "qty": 65,
       "avg_cost": 148.06,
-      "current": 175.005,
-      "pl_pct": 18.20,
+      "current": 174.47,
+      "pl_pct": 17.84,
       "stop": 160.416
     },
     {
       "symbol": "RSG",
       "qty": 44,
       "avg_cost": 218.0,
-      "current": 250.81,
-      "pl_pct": 15.05,
+      "current": 250.39,
+      "pl_pct": 14.86,
       "stop": 231.111
     },
     {
       "symbol": "SPY",
       "qty": 60,
       "avg_cost": 749.5411,
-      "current": 737.53,
-      "pl_pct": -1.60,
+      "current": 738.19,
+      "pl_pct": -1.16,
       "stop": null
     }
   ],
@@ -125,6 +125,12 @@
   ],
   "latest_messages": [
     {
+      "ts": "2026-12-29 08:33 CT",
+      "routine": "market-open",
+      "headline": "Open: no trades \u2014 I passed on Broadcom (AVGO) and kept one slot open",
+      "body": "Re-scored our one shortlist name, Broadcom (an AI-chip maker), live at the bell: it has the 2 signals but my conviction score lands ~69, just under our 70 cutoff, and I don't buy a jumpy chip stock the day before tomorrow's 2pm Fed minutes. So I held the dry slot \u2014 discipline over FOMO. All 4 holdings untouched, stops resting; no spare cash to sweep. Equity $97,195, down ~0.11% on a quiet start (SPY about the same). 1 of 3 weekly buys; 4 of 5 slots."
+    },
+    {
       "ts": "2026-12-29 06:04 CT",
       "routine": "pre-market",
       "headline": "Pre-market plan \u2014 quiet healthy book; Broadcom (AVGO) close but not a clear buy. No trade yet.",
@@ -165,12 +171,6 @@
       "routine": "market-close",
       "headline": "Close: equity $97,317, day 0.0% \u2014 market closed all day for Christmas",
       "body": "Holiday no-trade day: no price moves, so today is flat and there's no live scorecard. Last real day (Thu 12/24): +0.59% vs SPY +0.76%; short week +1.45% vs SPY +1.76% (alpha -0.30). All 3 holdings + stops intact. No third Telegram on a holiday. New week + full scan Monday 12/28."
-    },
-    {
-      "ts": "2026-12-25 08:32 CT",
-      "routine": "market-open",
-      "headline": "Open: no trades \u2014 market closed for Christmas (equity $97,317, flat)",
-      "body": "Opening-bell alarm stood down safely on the holiday. Market closed; next session Mon 12/28. Placed nothing, all 3 holdings + stops intact. No duplicate Telegram (pre-market already pushed the Christmas note). Proper scan Monday."
     }
   ]
 }

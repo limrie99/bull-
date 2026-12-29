@@ -1,3 +1,20 @@
+## 2026-12-29 08:33 CT · market-open
+
+**Open: no trades — I passed on Broadcom and we're keeping one slot open for a calmer moment.**
+
+**What I did**
+At the opening bell I re-checked the one stock on our shortlist, Broadcom (AVGO — a big chipmaker that powers AI data centers), against this morning's live price and news. I decided *not* to buy it, left all four of our holdings untouched with their safety nets in place, and held onto our spare slot. Nothing to change on a quiet start.
+
+**Why**
+Every buy has to clear two bars in our playbook: at least two "buy signals" *and* a conviction score of 70 or higher (my overall confidence, 0–100). Broadcom has the two signals, but my score for it keeps landing around 69 — just under the line — because its price is already rich and the analyst opinions are split (one firm raised its rating, another recently cut its price target). On top of that, I have a rule against buying a jumpy, fast-moving stock the day before a big scheduled event: tomorrow at 2pm the Federal Reserve releases the minutes (the detailed notes) from its last meeting, and that can swing interest-rate-sensitive chip stocks hard. So I'd rather wait and see than chase it into thin holiday-week trading. Discipline beats FOMO here.
+
+**What happens next**
+I'll look again at midday. If a genuinely new catalyst shows up for Broadcom, I'll re-score it; otherwise I'm happy to keep our one open slot dry until after tomorrow's Fed minutes. Our automatic sell orders (stops) on all four positions are resting and doing their job.
+
+**Numbers I care about**
+- Equity $97,195 — down about $105 (−0.11%) so far today, a very quiet start; the market (SPY) is down a touch too, so we're roughly neck-and-neck (the official scorecard comes at the 4pm close).
+- $10,664 cash (~11% of the account) — right at our safety cushion, so there was no spare cash to sweep into the index today.
+- Buys used this week: 1 of 3. Open stock slots: 1 of 5.
 ## 2026-12-29 06:04 CT · pre-market
 
 **Pre-market plan — quiet, healthy book; one new name (Broadcom) is close but not a clear buy. No trade yet; I decide at the bell. 🌅**
