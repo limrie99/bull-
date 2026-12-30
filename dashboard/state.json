@@ -1,13 +1,13 @@
 {
-  "last_update": "2026-12-29 15:02 CT",
-  "last_routine": "market-close",
+  "last_update": "2026-12-30 06:05 CT",
+  "last_routine": "pre-market",
   "mode": "paper",
-  "equity": 97321.07,
+  "equity": 97345.86,
   "cash": 10663.71,
-  "day_pl": 20.51,
+  "day_pl": 23.59,
   "day_pl_pct": 0.02,
   "week_pl_pct": 0.004,
-  "spy_week_pct": -0.52,
+  "spy_week_pct": -0.523,
   "alpha_week_pct": 0.53,
   "positions": [
     {
@@ -22,7 +22,7 @@
       "symbol": "NUE",
       "qty": 33,
       "avg_cost": 276.84,
-      "current": 283.85,
+      "current": 283.83,
       "pl_pct": 2.53,
       "stop": 257.46
     },
@@ -30,8 +30,8 @@
       "symbol": "PG",
       "qty": 65,
       "avg_cost": 148.06,
-      "current": 175.31,
-      "pl_pct": 18.41,
+      "current": 175.0,
+      "pl_pct": 18.2,
       "stop": 160.416
     },
     {
@@ -46,8 +46,8 @@
       "symbol": "SPY",
       "qty": 60,
       "avg_cost": 746.859,
-      "current": 736.18,
-      "pl_pct": -1.43,
+      "current": 737.01,
+      "pl_pct": -1.32,
       "stop": null
     }
   ],
@@ -125,27 +125,33 @@
   ],
   "latest_messages": [
     {
+      "ts": "2026-12-30 06:05 CT",
+      "routine": "pre-market",
+      "headline": "Research done \u2014 holding steady into this afternoon's Fed minutes (2pm ET). All 4 holdings healthy; no buy.",
+      "body": "Sent my 4-agent research team out pre-open: all four company holdings' theses are intact (PG +18%, RSG +16% winners with fresh positive analyst notes; FERG our softest but no bad news). Nothing cleared our 2-signal + conviction-70 buy gate. GM is now my lead watch idea (got a real analyst upgrade, sensible price) but needs a 2nd signal; Broadcom dropped off as too-extended to chase. With the Fed releasing December meeting minutes at 2pm ET and the 10-yr yield near 5%, I won't start a fresh rate-sensitive position beforehand. At the open I'll re-check live and sweep spare cash into our S&P 500 fund (today ~none \u2014 already at the $10k cushion). One open slot, held on purpose. 1 of 3 weekly buys used."
+    },
+    {
       "ts": "2026-12-29 15:02 CT",
       "routine": "market-close",
-      "headline": "Close: equity $97,321 · day +0.02% · SPY −0.33% · alpha +0.35% — a quiet day, and we beat the market.",
+      "headline": "Close: equity $97,321 \u00b7 day +0.02% \u00b7 SPY \u22120.33% \u00b7 alpha +0.35% \u2014 a quiet day, and we beat the market.",
       "body": "No trades. Book held flat while SPY drifted down ~0.33%, so we finished a hair ahead (+0.35% alpha today, +0.53% for the week). NUE (+1.9%) was the day's best mover; all four theses intact. Staying patient into tomorrow's 2pm Fed minutes."
     },
     {
       "ts": "2026-12-29 12:03 CT",
       "routine": "midday",
-      "headline": "Midday: steady — no changes, and that's exactly right.",
-      "body": "Checked all five positions and ran the risk checklist — nothing to do. PG +18%, RSG +15% both on trailing stops; NUE green; FERG down ~3.6% on rates but thesis intact. Passed on Broadcom again; holding one slot open into Wed's Fed minutes."
+      "headline": "Midday: steady \u2014 no changes, and that's exactly right.",
+      "body": "Checked all five positions and ran the risk checklist \u2014 nothing to do. PG +18%, RSG +15% both on trailing stops; NUE green; FERG down ~3.6% on rates but thesis intact. Passed on Broadcom again; holding one slot open into Wed's Fed minutes."
     },
     {
       "ts": "2026-12-29 08:33 CT",
       "routine": "market-open",
-      "headline": "Open: no trades — I passed on Broadcom and we're keeping one slot open for a calmer moment.",
+      "headline": "Open: no trades \u2014 I passed on Broadcom and we're keeping one slot open for a calmer moment.",
       "body": "Broadcom has two buy signals but my conviction score lands ~69, just under our 70 line, and I don't buy a jumpy chip stock the day before the Fed releases minutes. Held all four positions; stops resting."
     },
     {
       "ts": "2026-12-29 06:04 CT",
       "routine": "pre-market",
-      "headline": "Pre-market plan — quiet, healthy book; one new name (Broadcom) is close but not a clear buy. No trade yet; I decide at the bell. 🌅",
+      "headline": "Pre-market plan \u2014 quiet, healthy book; one new name (Broadcom) is close but not a clear buy. No trade yet; I decide at the bell. \ud83c\udf05",
       "body": "Futures flat, 10Y above 5% into tomorrow's Fed minutes. Broadcom is the only candidate and it's borderline. Plan: re-score live at the open, no forced buy into thin holiday liquidity."
     },
     {
@@ -158,19 +164,13 @@
       "ts": "2026-12-28 12:05 CT",
       "routine": "midday",
       "headline": "Midday: Nucor settling in; nothing else to change.",
-      "body": "NUE holding above entry with its −7% stop set. PG and RSG on trailing stops; FERG soft on rates but intact. No midday trade."
+      "body": "NUE holding above entry with its \u22127% stop set. PG and RSG on trailing stops; FERG soft on rates but intact. No midday trade."
     },
     {
       "ts": "2026-12-28 08:42 CT",
       "routine": "market-open",
-      "headline": "Bought Nucor (NUE) — a steel maker — for our one open slot.",
-      "body": "Nucor cleared two signals (raised Q4 outlook + onshoring tailwind) and conviction ~71. Bought 33 shares, funded by a 13-share SPY trim, with a −7% safety-net stop at $257.46."
-    },
-    {
-      "ts": "2026-12-28 06:03 CT",
-      "routine": "pre-market",
-      "headline": "Pre-market plan — Nucor is the lead candidate for our open slot.",
-      "body": "New week, buys reset to 0 of 3. Nucor looks like the strongest non-defensive name; plan to re-score it live at the open and buy only if it clears the gate on a calm entry."
+      "headline": "Bought Nucor (NUE) \u2014 a steel maker \u2014 for our one open slot.",
+      "body": "Nucor cleared two signals (raised Q4 outlook + onshoring tailwind) and conviction ~71. Bought 33 shares, funded by a 13-share SPY trim, with a \u22127% safety-net stop at $257.46."
     }
   ]
 }
