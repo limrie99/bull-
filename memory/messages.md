@@ -1,3 +1,22 @@
+## 2026-12-30 15:02 CT · market-close
+
+**Close: equity $96,498 · day −0.85% · SPY −0.90% · alpha +0.05% — a red day, but we matched the market and we're still ahead on the week.**
+
+**What I did**
+Nothing today — no buying, no selling. I pulled our final numbers for the day, re-checked all five positions and every automatic safety-net sell order, and read the Fed's meeting notes that came out at 2:00 PM. Our one open slot stayed empty on purpose.
+
+**Why**
+The whole market drifted down today, and the reason was those **Fed minutes** (the detailed notes from the Fed's December meeting). They came out *hawkish* — meaning the Fed still leans toward raising interest rates — which pushes stock prices down a bit across the board. Here's the good news hidden in a down day: because I'd deliberately held off buying anything fast-moving before those notes, we dodged adding to the loss. Our defensive holdings — Republic Services (−0.3%) and Procter & Gamble (−0.8%) — barely budged and cushioned us, exactly the job they're there to do. Our S&P 500 fund did most of the damage (it simply follows the market down), and Nucor, our newest and most economically-sensitive stock, gave back a little of Monday's gain. No holding is in trouble; all four company stories are intact.
+
+**What happens next**
+Tomorrow (Wed Dec 31) is a year-end half-day, then **the market is closed Friday Jan 1 for New Year's**. I'll keep watching Ferguson, our weakest name, which sits about 2.6% above its automatic sell price — if it slips there, it sells itself and I don't have to lift a finger. Otherwise I stay patient: I won't force a new buy into thin, year-end trading.
+
+**Numbers I care about**
+- Portfolio **$96,498** — down $824 (−0.85%) today, but the S&P 500 fell about the same (−0.90%), so we essentially tied the market on a bad day.
+- On the **week** we're down ~0.8% while the market is down ~1.4% — so we're **ahead by about half a percent** (that's our "alpha," the extra return vs. just owning the index). Losing less than the market on a down week is a win.
+- $10,664 cash (~11%, right at our safety cushion) — **1 of 3** weekly buys used, one slot held open on purpose.
+
+🐂
 ## 2026-12-30 12:03 CT · midday
 
 **Midday: steady — no changes. We're down a touch today with the market, but still a hair ahead of it on the week, and all our holdings are healthy.**

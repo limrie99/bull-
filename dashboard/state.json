@@ -1,53 +1,53 @@
 {
-  "last_update": "2026-12-30 12:03 CT",
-  "last_routine": "midday",
+  "last_update": "2026-12-30 15:02 CT",
+  "last_routine": "market-close",
   "mode": "paper",
-  "equity": 96565.36,
+  "equity": 96498.35,
   "cash": 10663.71,
-  "day_pl": -756.91,
-  "day_pl_pct": -0.78,
-  "week_pl_pct": -0.77,
-  "spy_week_pct": -1.31,
-  "alpha_week_pct": 0.54,
+  "day_pl": -823.92,
+  "day_pl_pct": -0.85,
+  "week_pl_pct": -0.84,
+  "spy_week_pct": -1.42,
+  "alpha_week_pct": 0.58,
   "positions": [
     {
       "symbol": "FERG",
       "qty": 44,
       "avg_cost": 250.12,
-      "current": 238.37,
-      "pl_pct": -4.70,
+      "current": 238.90,
+      "pl_pct": -4.49,
       "stop": 232.61
     },
     {
       "symbol": "NUE",
       "qty": 33,
       "avg_cost": 276.84,
-      "current": 279.72,
-      "pl_pct": 1.04,
+      "current": 278.15,
+      "pl_pct": 0.47,
       "stop": 257.46
     },
     {
       "symbol": "PG",
       "qty": 65,
       "avg_cost": 148.06,
-      "current": 174.08,
-      "pl_pct": 17.57,
+      "current": 173.85,
+      "pl_pct": 17.42,
       "stop": 160.416
     },
     {
       "symbol": "RSG",
       "qty": 44,
-      "avg_cost": 218.0,
-      "current": 250.96,
-      "pl_pct": 15.12,
+      "avg_cost": 218.00,
+      "current": 251.16,
+      "pl_pct": 15.21,
       "stop": 231.111
     },
     {
       "symbol": "SPY",
       "qty": 60,
       "avg_cost": 746.859,
-      "current": 730.36,
-      "pl_pct": -2.21,
+      "current": 729.88,
+      "pl_pct": -2.27,
       "stop": null
     }
   ],
@@ -125,52 +125,52 @@
   ],
   "latest_messages": [
     {
+      "ts": "2026-12-30 15:02 CT",
+      "routine": "market-close",
+      "headline": "Equity $96,498 · day -0.85% · SPY -0.90% · alpha +0.05% (week alpha +0.58%)",
+      "body": "Red day across the board on hawkish Fed minutes, but we matched the market and stayed ahead on the week. No trades; defensives (RSG, PG) cushioned the drop. Holding the one open slot dry into the minutes paid off. Watching Ferguson (~2.6% above its stop). Half-day Wed 12/31, closed Fri Jan 1."
+    },
+    {
       "ts": "2026-12-30 12:03 CT",
       "routine": "midday",
-      "headline": "Midday: steady \u2014 no changes. Down a touch with the market today, still a hair ahead on the week; all holdings healthy.",
-      "body": "Re-checked all five positions and ran the full risk checklist \u2014 nothing to do. No buy, no sell, SPY cash sweep \u2018none\u2019 (already at the $10k cushion). The market is drifting down into the 2pm Fed minutes; our dip is mostly the SPY sleeve and FERG (thesis intact, still ~2.5% above its stop). PG +18% and RSG +15% holding gains on trailing stops; NUE green. Book \u2212$757 (\u22120.78%) today \u2248 SPY \u22120.79% (even); on the week we're down ~0.8% vs SPY's ~1.3% \u2192 ahead ~+0.54%. 1 of 3 weekly buys used; one slot held open into the 2pm minutes."
+      "headline": "Midday: steady, no changes - down a touch with the market, still ahead on the week",
+      "body": "Re-checked all five positions and the risk checklist - nothing to do. One slot held open on purpose into the 2pm Fed minutes. Book -0.78% vs SPY -0.79% (even); week alpha ~+0.54%."
     },
     {
       "ts": "2026-12-30 08:33 CT",
       "routine": "market-open",
-      "headline": "Open: no trades \u2014 holding steady, keeping our spare slot open until this afternoon's 2pm Fed notes.",
-      "body": "Re-checked everything live at the bell: no buy, no sell, and our SPY cash sweep was \u2018none\u2019 (we're already at the $10k cash cushion). I won't start a fresh rate-sensitive position before the 2pm Fed minutes. GM re-check came up short \u2014 the only overnight item was GM joining the Nasdaq-100, a flows event, not a business catalyst \u2014 so it stays on the bench at a good price. All four holdings healthy; every stop resting. Book essentially flat (down ~$71, \u22120.07%). 1 of 3 weekly buys used; one open slot held on purpose."
+      "headline": "Open: no trades - holding steady, spare slot held open until the 2pm Fed notes",
+      "body": "Re-checked everything live, confirmed all safety-net stops. GM re-check (its one overnight item was a Nasdaq-100 add - a flows reason, not a business signal) stayed below the gate. No cash to sweep."
     },
     {
       "ts": "2026-12-30 06:05 CT",
       "routine": "pre-market",
-      "headline": "Research done \u2014 holding steady into this afternoon's Fed minutes (2pm ET). All 4 holdings healthy; no buy.",
-      "body": "Sent my 4-agent research team out pre-open: all four company holdings' theses are intact (PG +18%, RSG +16% winners with fresh positive analyst notes; FERG our softest but no bad news). Nothing cleared our 2-signal + conviction-70 buy gate. GM is now my lead watch idea (got a real analyst upgrade, sensible price) but needs a 2nd signal; Broadcom dropped off as too-extended to chase. With the Fed releasing December meeting minutes at 2pm ET and the 10-yr yield near 5%, I won't start a fresh rate-sensitive position beforehand. At the open I'll re-check live and sweep spare cash into our S&P 500 fund (today ~none \u2014 already at the $10k cushion). One open slot, held on purpose. 1 of 3 weekly buys used."
+      "headline": "Pre-market: research only, holding the slot dry into the 2pm Fed minutes",
+      "body": "GM is now the lead one-signal watch; AVGO demoted to a chase. No name cleared the 2-signal + conviction gate. No trades pre-market by design."
     },
     {
       "ts": "2026-12-29 15:02 CT",
       "routine": "market-close",
-      "headline": "Close: equity $97,321 \u00b7 day +0.02% \u00b7 SPY \u22120.33% \u00b7 alpha +0.35% \u2014 a quiet day, and we beat the market.",
-      "body": "No trades. Book held flat while SPY drifted down ~0.33%, so we finished a hair ahead (+0.35% alpha today, +0.53% for the week). NUE (+1.9%) was the day's best mover; all four theses intact. Staying patient into tomorrow's 2pm Fed minutes."
+      "headline": "Equity $97,321 · day +0.02% · SPY -0.33% · alpha +0.35% (week alpha +0.53%)",
+      "body": "Quiet flat day but we beat the market - NUE did the work while defensives held the book steady as SPY fell. No trades; all theses intact."
     },
     {
       "ts": "2026-12-29 12:03 CT",
       "routine": "midday",
-      "headline": "Midday: steady \u2014 no changes, and that's exactly right.",
-      "body": "Checked all five positions and ran the risk checklist \u2014 nothing to do. PG +18%, RSG +15% both on trailing stops; NUE green; FERG down ~3.6% on rates but thesis intact. Passed on Broadcom again; holding one slot open into Wed's Fed minutes."
+      "headline": "Midday: quiet, no changes - roughly flat and keeping pace",
+      "body": "All positions healthy, stops in place, one slot held open. Nothing cleared the buy gate."
     },
     {
       "ts": "2026-12-29 08:33 CT",
       "routine": "market-open",
-      "headline": "Open: no trades \u2014 I passed on Broadcom and we're keeping one slot open for a calmer moment.",
-      "body": "Broadcom has two buy signals but my conviction score lands ~69, just under our 70 line, and I don't buy a jumpy chip stock the day before the Fed releases minutes. Held all four positions; stops resting."
+      "headline": "Open: no trades - steady start, spare slot held open",
+      "body": "Re-checked all positions and stops live. No qualifying buy; no cash to sweep."
     },
     {
       "ts": "2026-12-29 06:04 CT",
       "routine": "pre-market",
-      "headline": "Pre-market plan \u2014 quiet, healthy book; one new name (Broadcom) is close but not a clear buy. No trade yet; I decide at the bell. \ud83c\udf05",
-      "body": "Futures flat, 10Y above 5% into tomorrow's Fed minutes. Broadcom is the only candidate and it's borderline. Plan: re-score live at the open, no forced buy into thin holiday liquidity."
-    },
-    {
-      "ts": "2026-12-28 15:02 CT",
-      "routine": "market-close",
-      "headline": "Close: bought Nucor (steel) this morning; book steady into the new week.",
-      "body": "Opened a Nucor position (our first non-defensive name in weeks) funded by a small SPY trim. Day finished roughly flat vs the market. Four conviction holdings plus the index floor; one slot still open."
+      "headline": "Pre-market: research only, no trades",
+      "body": "Scanned overnight news and candidates; nothing cleared the gate. Holding into the week's events."
     }
   ]
 }
