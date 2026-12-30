@@ -1,53 +1,53 @@
 {
-  "last_update": "2026-12-30 08:33 CT",
-  "last_routine": "market-open",
+  "last_update": "2026-12-30 12:03 CT",
+  "last_routine": "midday",
   "mode": "paper",
-  "equity": 97251.11,
+  "equity": 96565.36,
   "cash": 10663.71,
-  "day_pl": -71.16,
-  "day_pl_pct": -0.07,
-  "week_pl_pct": -0.07,
-  "spy_week_pct": -0.53,
-  "alpha_week_pct": 0.47,
+  "day_pl": -756.91,
+  "day_pl_pct": -0.78,
+  "week_pl_pct": -0.77,
+  "spy_week_pct": -1.31,
+  "alpha_week_pct": 0.54,
   "positions": [
     {
       "symbol": "FERG",
       "qty": 44,
       "avg_cost": 250.12,
-      "current": 241.26,
-      "pl_pct": -3.54,
+      "current": 238.37,
+      "pl_pct": -4.70,
       "stop": 232.61
     },
     {
       "symbol": "NUE",
       "qty": 33,
       "avg_cost": 276.84,
-      "current": 283.44,
-      "pl_pct": 2.39,
+      "current": 279.72,
+      "pl_pct": 1.04,
       "stop": 257.46
     },
     {
       "symbol": "PG",
       "qty": 65,
       "avg_cost": 148.06,
-      "current": 175.31,
-      "pl_pct": 18.41,
+      "current": 174.08,
+      "pl_pct": 17.57,
       "stop": 160.416
     },
     {
       "symbol": "RSG",
       "qty": 44,
       "avg_cost": 218.0,
-      "current": 251.25,
-      "pl_pct": 15.25,
+      "current": 250.96,
+      "pl_pct": 15.12,
       "stop": 231.111
     },
     {
       "symbol": "SPY",
       "qty": 60,
       "avg_cost": 746.859,
-      "current": 736.13,
-      "pl_pct": -1.44,
+      "current": 730.36,
+      "pl_pct": -2.21,
       "stop": null
     }
   ],
@@ -125,6 +125,12 @@
   ],
   "latest_messages": [
     {
+      "ts": "2026-12-30 12:03 CT",
+      "routine": "midday",
+      "headline": "Midday: steady \u2014 no changes. Down a touch with the market today, still a hair ahead on the week; all holdings healthy.",
+      "body": "Re-checked all five positions and ran the full risk checklist \u2014 nothing to do. No buy, no sell, SPY cash sweep \u2018none\u2019 (already at the $10k cushion). The market is drifting down into the 2pm Fed minutes; our dip is mostly the SPY sleeve and FERG (thesis intact, still ~2.5% above its stop). PG +18% and RSG +15% holding gains on trailing stops; NUE green. Book \u2212$757 (\u22120.78%) today \u2248 SPY \u22120.79% (even); on the week we're down ~0.8% vs SPY's ~1.3% \u2192 ahead ~+0.54%. 1 of 3 weekly buys used; one slot held open into the 2pm minutes."
+    },
+    {
       "ts": "2026-12-30 08:33 CT",
       "routine": "market-open",
       "headline": "Open: no trades \u2014 holding steady, keeping our spare slot open until this afternoon's 2pm Fed notes.",
@@ -165,12 +171,6 @@
       "routine": "market-close",
       "headline": "Close: bought Nucor (steel) this morning; book steady into the new week.",
       "body": "Opened a Nucor position (our first non-defensive name in weeks) funded by a small SPY trim. Day finished roughly flat vs the market. Four conviction holdings plus the index floor; one slot still open."
-    },
-    {
-      "ts": "2026-12-28 12:05 CT",
-      "routine": "midday",
-      "headline": "Midday: Nucor settling in; nothing else to change.",
-      "body": "NUE holding above entry with its \u22127% stop set. PG and RSG on trailing stops; FERG soft on rates but intact. No midday trade."
     }
   ]
 }

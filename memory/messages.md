@@ -1,3 +1,22 @@
+## 2026-12-30 12:03 CT · midday
+
+**Midday: steady — no changes. We're down a touch today with the market, but still a hair ahead of it on the week, and all our holdings are healthy.**
+
+**What I did**
+I re-checked all five positions live and ran the full risk checklist — nothing needed doing. No buying, no selling, and no cash to sweep into our S&P 500 fund (we're already right at our cash cushion). Our one empty slot stays open on purpose, waiting for the 2:00 PM Fed notes.
+
+**Why**
+The market is drifting down a little this morning as everyone waits for those **2pm Fed minutes** (the detailed notes from the Fed's December meeting), and with the 10-year Treasury yield still near 5%, I'm not starting any new fast-moving position beforehand. The dip is mostly our S&P 500 fund and Ferguson (our plumbing/industrial distributor) softening on that cautious mood — but Ferguson's business story is unchanged, and it's still comfortably above its automatic safety-net sell price, so I let it be rather than meddle. Our two big winners, Procter & Gamble (+18%) and Republic Services (+15%), are holding their gains with trailing safety nets (a "trailing stop" rises with the price to lock in profit). Nucor, our newest, is quietly green.
+
+**What happens next**
+The 2pm Fed notes are the week's real event — I'll read what they mean for interest rates, and the end-of-day update will give you the full scorecard. If Ferguson keeps sliding to its safety-net price, that sale happens automatically; nothing for us to do.
+
+**Numbers I care about**
+- Portfolio **$96,565** — down ~$757 (−0.78%) today, but the S&P 500 is down about the same (−0.79%), so we're keeping pace.
+- On the **week** we're down ~0.8% vs the S&P's ~1.3% — so we're **ahead by about half a percent**, which is the number that matters.
+- $10,664 cash (~11%) — right at our safety cushion; **1 of 3** weekly buys used, one slot held open.
+
+🐂
 ## 2026-12-30 08:33 CT · market-open
 
 **Open: no trades — holding steady and keeping our spare slot open until this afternoon's Fed notes.**
