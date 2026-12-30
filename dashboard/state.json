@@ -1,53 +1,53 @@
 {
-  "last_update": "2026-12-30 06:05 CT",
-  "last_routine": "pre-market",
+  "last_update": "2026-12-30 08:33 CT",
+  "last_routine": "market-open",
   "mode": "paper",
-  "equity": 97345.86,
+  "equity": 97251.11,
   "cash": 10663.71,
-  "day_pl": 23.59,
-  "day_pl_pct": 0.02,
-  "week_pl_pct": 0.004,
-  "spy_week_pct": -0.523,
-  "alpha_week_pct": 0.53,
+  "day_pl": -71.16,
+  "day_pl_pct": -0.07,
+  "week_pl_pct": -0.07,
+  "spy_week_pct": -0.53,
+  "alpha_week_pct": 0.47,
   "positions": [
     {
       "symbol": "FERG",
       "qty": 44,
       "avg_cost": 250.12,
-      "current": 241.8,
-      "pl_pct": -3.33,
+      "current": 241.26,
+      "pl_pct": -3.54,
       "stop": 232.61
     },
     {
       "symbol": "NUE",
       "qty": 33,
       "avg_cost": 276.84,
-      "current": 283.83,
-      "pl_pct": 2.53,
+      "current": 283.44,
+      "pl_pct": 2.39,
       "stop": 257.46
     },
     {
       "symbol": "PG",
       "qty": 65,
       "avg_cost": 148.06,
-      "current": 175.0,
-      "pl_pct": 18.2,
+      "current": 175.31,
+      "pl_pct": 18.41,
       "stop": 160.416
     },
     {
       "symbol": "RSG",
       "qty": 44,
       "avg_cost": 218.0,
-      "current": 251.84,
-      "pl_pct": 15.52,
+      "current": 251.25,
+      "pl_pct": 15.25,
       "stop": 231.111
     },
     {
       "symbol": "SPY",
       "qty": 60,
       "avg_cost": 746.859,
-      "current": 737.01,
-      "pl_pct": -1.32,
+      "current": 736.13,
+      "pl_pct": -1.44,
       "stop": null
     }
   ],
@@ -125,6 +125,12 @@
   ],
   "latest_messages": [
     {
+      "ts": "2026-12-30 08:33 CT",
+      "routine": "market-open",
+      "headline": "Open: no trades \u2014 holding steady, keeping our spare slot open until this afternoon's 2pm Fed notes.",
+      "body": "Re-checked everything live at the bell: no buy, no sell, and our SPY cash sweep was \u2018none\u2019 (we're already at the $10k cash cushion). I won't start a fresh rate-sensitive position before the 2pm Fed minutes. GM re-check came up short \u2014 the only overnight item was GM joining the Nasdaq-100, a flows event, not a business catalyst \u2014 so it stays on the bench at a good price. All four holdings healthy; every stop resting. Book essentially flat (down ~$71, \u22120.07%). 1 of 3 weekly buys used; one open slot held on purpose."
+    },
+    {
       "ts": "2026-12-30 06:05 CT",
       "routine": "pre-market",
       "headline": "Research done \u2014 holding steady into this afternoon's Fed minutes (2pm ET). All 4 holdings healthy; no buy.",
@@ -165,12 +171,6 @@
       "routine": "midday",
       "headline": "Midday: Nucor settling in; nothing else to change.",
       "body": "NUE holding above entry with its \u22127% stop set. PG and RSG on trailing stops; FERG soft on rates but intact. No midday trade."
-    },
-    {
-      "ts": "2026-12-28 08:42 CT",
-      "routine": "market-open",
-      "headline": "Bought Nucor (NUE) \u2014 a steel maker \u2014 for our one open slot.",
-      "body": "Nucor cleared two signals (raised Q4 outlook + onshoring tailwind) and conviction ~71. Bought 33 shares, funded by a 13-share SPY trim, with a \u22127% safety-net stop at $257.46."
     }
   ]
 }
