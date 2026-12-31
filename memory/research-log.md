@@ -19480,3 +19480,38 @@ Midday cron rang on Christmas Day. **Clock gate:** `market_clock.py --slot midda
 **Analysis:** zero trades all week (holiday-shortened; nothing cleared 2+ signals AND ≥70 on a clean non-defensive entry — ORCL 1 signal, GM re-blocked on a Dec-21 CFO 75k-sh sale + soft-guidance overhang, JBL/PANW extended). Win rate N/A (0 closed). Key refined insight (diagnostic, not a rule): the up-tape lag's COST scales with the up-move's violence/concentration — 12/18's narrow +3.3% tech rip cost −2.57 (17% capture); this week's broad moderate grind cost −0.25 (85.8% capture). Same characteristic, ~10× different cost. Six-review arc +3.37/−0.96/+0.49/+0.53/−2.57/−0.25 ≈ +0.61 net; cumulative since 5/29 ~−1.25 pt (flat-to-slightly-neg).
 **Decision:** NO rule/guardrail/gate/cap/stop/sizing change (over-tuning on a noise-level non-beat is forbidden). SNPS entry-timing advisory NOT tested → stays ADVISORY on probation at occ. 2. Structural A/B stays open with Lauren (no reply); default Option A; the genuine fix for up-tape lag is filling the 2 open slots non-defensively (beta ≥1.0), NOT more SPY. **Grade B.** Telegram NOT pushed (Christmas evening + zero-trade week; the daily close push already covered the day this morning and a weekly buzz on the holiday is noise — full detail on the dashboard). Full review prepended to `weekly-review.md`; teacher-voice summary prepended to `messages.md`; `dashboard/state.json` overwritten. Inbox: no Pending.
 **Handoff → Mon 2026-12-28 pre-market:** new week, buys reset 0/3; #1 priority = clean NON-defensive (beta ≥1.0) gate-clearer for the 2 open slots (fan-out OK); FERG closest-to-stop (~4% above 232.61, macro/rate, thesis intact — let the hard stop work); re-verify exactly 3 open orders + SPY 73 unencumbered; SPY same-day sweep stands if a stop/trim frees cash; do NOT flatten; do NOT force a buy into thin early-January liquidity. Backdrop: Fed 4.00–4.25% (Warsh), ~85% late-Jan hike odds, 10Y ~5%; Fri 1/1 closed.
+
+---
+
+### Day entry — 2026-12-31 13:04 ET / 12:04 PM CT · MIDDAY (12 PM CT slot)
+**Clock gate:** `market_clock.py --slot midday --wait` → **DUE** (NY 13:03 EST, +3 min after bell window; winter cron `0 18 * * 1-5`, fired 18:03 UTC — correct winter ring), exit 0. `/v2/clock` **`is_open:true`**, next_close 2026-12-31T16:00-05:00 (FULL session), next_open 2027-01-04. Re-ran `--clock-is-open true` → confirmed DUE, "Alpaca clock says the market is open." **Slot CLAIMED** (owner midday, 2026-12-31) and pushed `HEAD:main` before any order. No prior midday claim for 12/31. Inbox **no Pending**; Astra **no proposals** (file still "No proposals yet"). 4 required keys non-empty; EQUIBLES empty (skipped).
+
+**Account (live, `/v2/account` 13:03 ET):** equity **$95,413.26** · cash $10,663.71 (11.18%) · long_mv $84,749.55 (88.82%) · buying_power $279,953.58. last_equity (12/30 close) $96,482.15 → intraday **−$1,068.89 / −1.108%** (NOT near −3% cap). Since inception **−4.587% (−$4,586.74)**.
+
+**Benchmark (intraday, informal — official is the close):** SPY 12/30 close 729.58 → midday 720.25 = **−1.279%**; book **−1.108%** → **alpha +0.17 pt on a down day** (defensive sleeve PG/RSG + ~11% cash cushion under-participating the fall — mirror image of the up-day lag theme).
+
+**Positions (live marks):** FERG 44 @250.12 last 234.87 **−6.10%** mv 10,334.28 · NUE 33 @276.84 last 273.06 **−1.36%** mv 9,010.98 · PG 65 @148.06 last 172.29 **+16.37%** mv 11,199.17 · RSG 44 @218.00 last 249.84 **+14.60%** mv 10,992.74 · SPY 60 @746.859 last 720.25 **−3.56%** mv 43,215.00 (index sleeve).
+
+**Risk checks (all clean — no actions):**
+- (a) Any −7%+ un-stopped? **NO** — FERG −6.10% is the softest (~1.0% above hard 232.61). Did a 6h Perplexity news check (FERG specific): **no company news / downgrade / guidance cut / filing; Nov guidance was RAISED not cut.** Weakness tracks the broad risk-off tape (SPY −1.28%, beta ~1.11). Thesis INTACT → let the hard stop work, do NOT pre-empt (per handoff). NUE −1.36% (hard 257.46). SPY −3.56% (index sleeve, exempt).
+- (b) Any +5%+ needing hard→trailing conversion? **NO** — FERG/NUE below water; PG/RSG already trailing, lasts below hwms → floors unchanged.
+- (c) Daily loss cap: book **−1.108%** intraday — NOT breached (>−3% needed to block buys).
+- (d) Sell signals? **NONE** — all four theses INTACT.
+
+**Trades:** NONE. No buy (nothing cleared 2 signals AND Conviction ≥70; Astra no proposals; no high-conviction breaking catalyst to justify a midday deviation — thin risk-off year-end tape, did not chase). No sell. No stop conversion. **SPY same-day sweep → `action: none`** (`spy_floor.py` equity 95,413.26 / cash 10,663.71 / SPY 720.25 / 60 sh: cash excess ~$664 < 1 SPY share ~$720, nothing to sweep). One open conviction slot held dry.
+
+**Stop-management state (re-verified live, exactly 4 open orders):** FERG −7% HARD `ea91d0f9` 232.61 (qty 44) · NUE −7% HARD `c3d34d16` 257.46 (qty 33) · PG 10% TRAIL `272e2864` 160.416 (qty 65) · RSG 10% TRAIL `135c200e` 231.111 (qty 44). SPY 60 unencumbered.
+
+**Telegram:** NOT pushed (quiet midday, no trade / no stop change — CLAUDE.md says do NOT push on quiet midday checks). The mandatory daily scorecard push is the market-close routine's job.
+
+**Research voices:** *Research:* one open conviction slot; no buy-ready name on a clean, non-defensive (beta ≥1.0) entry clearing 2+ verified signals AND ≥70 — GM still 1 signal, DELL below 50-day; nothing to force into a thin year-end tape. *Risk:* all 4 stops intact, loss cap not in play (−1.11%), cash at cushion → no sizing/sweep action; FERG softest but macro-driven with its hard stop ~1% below. *Trader:* no orders (nothing qualified; sweep = none). Clean, quiet midday.
+
+**Handoff → market-close (Thu 2026-12-31, 16:00 ET / 15:00 CT):**
+- **★ FULL session (next_close 16:00 ET). MANDATORY year-end daily close scorecard + Telegram push** (never skipped) — last trading day of 2026, so frame the day AND a quick YTD line for Lauren.
+- **★ Benchmark:** compute off the official 16:00 SPY print. Midday was book −1.11% vs SPY −1.28% (alpha +0.17 pt, down-day beat). Confirm at the bell.
+- **★ FERG closest-to-stop** (~1.0% above hard 232.61 at midday) — broad risk-off, NO company news (6h check), Nov guidance raised, thesis intact; if it breaks LET the hard stop work, do NOT pre-empt. Watch 232.61 into the close.
+- **★ NUE** −1.36% (hard 257.46); convert to trailing only at +5% (~$290.68) — far off.
+- **★ Re-verify exactly 4 open orders (FERG/NUE hard, PG/RSG trailing) + SPY 60 unencumbered.** Do NOT flatten.
+- **★ SPY same-day sweep (standing):** if no qualifying stock buy at close while market still open AND cash > $10k cushion AND loss cap not hit, run `spy_floor.py` and obey. Midday = none (excess ~$664 < 1 share).
+- **★ GM = lead 1-signal watch** (rate-insensitive). Next buy non-defensive (beta ≥1.0, defensive cap 2/3), clean entry, 2+ verified signals AND ≥70. Weekly buys 1/3; sleeve 4/5 (one open slot).
+- **Backdrop:** hawkish Fed (~85% Jan-27 hike priced), 10Y ~5.14%, oil shock, thin year-end liquidity. Fri Jan 1 CLOSED — no routines fire; next wake Mon Jan 4 pre-market. Daily loss cap blocks all new buys (incl. SPY sweep) if the book turns down >3% intraday.

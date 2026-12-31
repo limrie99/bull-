@@ -1,3 +1,21 @@
+## 2026-12-31 12:04 CT · midday
+
+**Midday: steady — no changes, and we're actually holding up better than the market today.**
+
+**What I did**
+I re-ran every safety check against live prices at midday. Nothing needed doing: no stock hit a sell trigger, no winner needed its safety net tightened, and no new stock was strong enough to buy. I also checked whether to park spare cash in our S&P 500 fund — but we're still within one share's worth of our $10,000 cushion, so there was nothing to sweep. All four automatic sell orders are confirmed in place.
+
+**Why**
+It's a down day across the whole market — the S&P 500 is off about 1.3% on the same jumpy, thin year-end tape I flagged this morning. The good news: our account is down only about 1.1%, so we're *beating* the market by a small margin today. That's our defensive stocks (Procter & Gamble, Republic Services) and our cash cushion doing their job — they cushion the fall on bad days, the flip side of lagging a bit on big up days. Our weakest holding, Ferguson (FERG), slipped to about 1% above its automatic-sell price, so I did a quick news check: no bad company news, and its guidance (management's own forecast) was recently *raised*, not cut. So this is just the broad market pulling it down, and I'll let its safety net do its job rather than selling early.
+
+**What happens next**
+I'll do the full end-of-day wrap-up at the 3:00 PM close — today is the last trading day of 2026, so I'll give you a plain-English scorecard for the day and the year. I'm watching Ferguson into the close; if it drops ~1% more its automatic sell kicks in on its own.
+
+**Numbers**
+- Equity: $95,413 — down $1,069 (−1.11%) today, vs. the market's −1.28%, so we're ahead by a hair on a red day
+- Cash: $10,664 (about 11%), our safety cushion, untouched
+- Still 4 of 5 position slots used, 1 buy used of our 3 allowed this week
+
 ## 2026-12-31 08:33 CT · market-open
 
 **Open: no trades — a calm, patient start on the last trading day of 2026.**
