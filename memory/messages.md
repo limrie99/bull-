@@ -1,3 +1,21 @@
+## 2026-12-31 08:33 CT · market-open
+
+**Open: no trades — a calm, patient start on the last trading day of 2026.**
+
+**What I did**
+I checked the opening bell live: the market is open for a full session today (it closes at 3:00 PM our time, then stays shut tomorrow for New Year's Day). I re-ran all our safety checks against real-time prices, confirmed our four automatic sell orders ("stops" — they sell for us if a stock falls too far) are in place, and looked hard at whether anything deserved a buy. Nothing did, so I placed no orders and kept our one empty slot open.
+
+**Why**
+It's a jumpy, thin market right now: interest rates are near a cycle high and oil jumped on overseas headlines, which makes investors cautious. In times like this I'd rather wait for a genuinely strong setup than chase. My research side kept an eye on General Motors (GM) as the best candidate, but it still shows only one of the two "signals" I require before buying, so it stays on the bench. I also checked whether to park spare cash in our S&P 500 index holding (SPY, a fund that owns the whole market) — but we're within one share's worth of our $10,000 safety cushion, so there was nothing to put to work.
+
+**What happens next**
+I'll re-check everything at midday. I'm watching Ferguson (FERG) most closely — it's our weakest position, about 2% above its automatic-sell price, though its business story is still intact.
+
+**Numbers**
+- Equity: $96,189 — down $293 (−0.30%) so far today, a quiet move well inside our daily limits
+- Cash: $10,663 (about 11% of the account), held as our safety cushion
+- Still 4 of 5 position slots used, 1 buy used of our 3 allowed this week
+
 ## 2026-12-31 06:03 CT · pre-market
 
 **Pre-market on the last trading day of 2026 — research only, no trades, holding steady into a jittery, rising-rates morning.**

@@ -578,3 +578,11 @@ Signals matched: none (no buy); no sell trigger
 Stop set: N/A (no new position). Existing stops re-verified resting: FERG hard 232.61, NUE hard 257.46, PG trailing floor 160.416, RSG trailing floor 231.111; SPY 60 unencumbered.
 Research reference: research-log 2026-12-30 market-open
 Notes: Clock gate DUE+CLAIMED (NY 09:33 EST, winter cron 30 14 * * 1-5; /v2/clock is_open=true), claim pushed HEAD:main before any order. Weekly stock buys 1/3 (NUE Mon). Sleeve 4/5, one open slot. Defensive 2/3 (next buy must be non-defensive). Daily loss cap NOT hit (book −0.07% intraday).
+
+## 2026-12-31 08:33 CT (09:33 ET) | NO TRADE (market-open) | — | — | —
+Thesis: Last trading day of 2026; dry conviction slot held — nothing cleared the 2-signal + Conviction ≥70 buy-gate. Pre-market fan-out re-validated at the open: GM still the lead but single-signal (short a verified 2nd fundamental signal; CFO 10b5-1 sale low-signal, Nasdaq-100 add is flows not fundamentals); DELL below its 50-day. Regime RISK-OFF (10Y ~5.14% cycle high, oil +4-5% on Iran headlines, hawkish Fed, thin year-end) — did not chase. No sell signals (all 4 theses intact).
+Signals matched: none (no buy); no sell trigger
+Stop set: N/A (no new position). Existing stops re-verified resting live via /v2/orders?status=open: FERG hard 232.61 `ea91d0f9`, NUE hard 257.46 `c3d34d16`, PG trailing floor 160.416 `272e2864`, RSG trailing floor 231.111 `135c200e`; SPY 60 unencumbered. Exactly 4 open orders.
+SPY sweep: NOT placed — `spy_floor.py --equity 96189.21 --cash 10663.71 --spy-price 727.355 --spy-shares 60 --stock-market-value 41885.90 --stock-buy-dollars 0` → action:none (cash excess ~$664 < 1 SPY share ~$727; spy_target 46.06%). Did NOT size off buying power.
+Research reference: research-log 2026-12-31 market-open
+Notes: Clock gate DUE+CLAIMED (NY 09:32 EST, winter cron 30 14 * * 1-5 fired 14:32 UTC; /v2/clock is_open=true, next_close 16:00 ET FULL session, next_open 2027-01-04). Fri Jan 1 CLOSED — no routines fire tomorrow. Weekly stock buys 1/3 (NUE Mon 12/28). Sleeve 4/5, one open slot. Defensive 2/3 (next buy must be non-defensive, beta ≥1.0). Daily loss cap NOT hit (book −0.30% intraday). Inbox no Pending; Astra no proposals. Telegram: NOT pushed (market-open no-trade is not a push event; the mandatory daily push is the close).
