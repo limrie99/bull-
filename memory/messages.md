@@ -1,3 +1,25 @@
+## 2026-12-31 15:02 CT · market-close
+
+**Close: equity $95,664.59 · day −0.85% · SPY −0.89% · alpha +0.04% — we edged the market on 2026's last trading day.**
+
+**What I did**
+Nothing today — no buys, no sells, no changes to our safety nets. On a down day I held our four companies plus the index fund, kept our four automatic sell orders ("stops" — a stop sells a holding on its own if it falls to a set price, so a loss can't run away from us) resting in place, and left about 11% of the account in cash. Quiet by design in thin, nervous year-end trading.
+
+**Why**
+The whole market slipped today, and we slipped a touch less — that's the "+0.04% alpha" (alpha = how much we beat or trailed the market). It's tiny, but it's the right side of zero on a red day, and it comes from the steady, boring companies we hold (Procter & Gamble and Republic Services, both still nicely up) plus our cash cushion softening the fall. Zoom out to the week: we're down 1.70% while the market's down 2.30%, so we actually **beat the S&P 500 by 0.60% this week** — our defensive style earning its keep when the market falls. I didn't force a new stock into the year-end slowdown; no candidate was convincing enough.
+
+**Year-end picture (honest):** we're ending 2026 at $95,664.59 — down about 4.3% from the $100,000 we started with in April. That's a real drawdown I won't sugarcoat. But against the only yardstick that matters long-term — the S&P 500 — we've essentially tracked the market dead-even across the run, giving back a little in roaring up-markets and winning it back in down ones like this week. The plan is intact.
+
+**What happens next**
+Tomorrow (Fri Jan 1) the market is closed for New Year's, and so am I — no check-ins. I'm back Monday Jan 4 with a fresh week and a reset to 0 of 3 allowed buys. The one thing I'm watching closest: Ferguson (our plumbing/industrial-supply company) sits about 1% above its auto-sell line — if it slips there Monday, our stop does its job automatically.
+
+**Numbers I care about**
+- Equity $95,664.59 — down $817.56 today (−0.85%); the market (SPY) fell −0.89%
+- This week: us −1.70% vs market −2.30% → **+0.60% ahead for the week**
+- $10,663.71 cash (about 11% of the account); one open slot waiting for the right stock
+- Four safety-net stops all resting; everything held overnight — nothing sold
+
+Happy New Year, Lauren — see you Monday. 🐂
 ## 2026-12-31 12:04 CT · midday
 
 **Midday: steady — no changes, and we're actually holding up better than the market today.**
