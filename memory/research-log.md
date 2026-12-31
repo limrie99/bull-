@@ -1,3 +1,56 @@
+## 2026-12-31 — pre-market (Thu; year-end session — ★ FULL session per Alpaca clock, NOT a half-day; research only, NO trades)
+
+**Clock gate.** `market_clock.py --slot pre-market --claim --owner pre-market` → **DUE** (America/New_York 07:03 EST, 3 min after the 7:00 AM ET window; winter cron `0 12 * * 1-5`, fired 12:03 UTC — the correct winter ring, NOT an early summer `0 11` alarm), `wait_seconds`=0, exit 0. `/v2/clock` → **is_open=false** (next_open 2026-12-31T09:30−05:00, **next_close 2026-12-31T16:00−05:00 → a FULL session today**, correcting the "year-end half-day" note that had drifted into memory from 12/30). No prior pre-market claim for 2026-12-31. Slot **CLAIMED** (`--owner pre-market`, 12:03 UTC); claim pushed HEAD:main BEFORE research. Secrets: 4 required keys non-empty; EQUIBLES empty → skip. Inbox **no Pending**; Astra **no proposals**. No connector/removed-tool dependency (Alpaca curl + python + Perplexity + git only).
+
+**Account (live pre-market, `/v2/account` 07:03 ET):** equity **$96,258.23** · cash **$10,663.71 (11.08%)** · long_mv $85,594.52 (88.92%) · last_equity (12/30 close) $96,482.15 → pre-open mark **−$223.92 / −0.23%** (thin pre-market marks, mostly the SPY sleeve + NUE; indicative only). status ACTIVE, trading_blocked false. Inception **−3.74% (−$3,741.77)**. Positions (live marks): FERG 44 @ 250.12 → 238.90 (−4.49%, MV $10,511.60, **~2.7% above hard 232.61 — softest/closest to stop**), NUE 33 @ 276.84 → 275.90 (−0.34%, MV $9,104.70, hard 257.46), PG 65 @ 148.06 → 173.85 (+17.42%, MV $11,300.25, trail 160.416), RSG 44 @ 218.00 → 251.17 (+15.22%, MV $11,051.48, trail 231.111), SPY 60 @ 746.859 → 727.11 (−2.65%, MV $43,626.49, index sleeve ~45.3%). Sleeve **4 of 5 — ONE open slot.** Weekly conviction buys **1 of 3** (NUE, Mon 12/28). Defensive **2 of 3** (PG, RSG — AT cap; next buy MUST be non-defensive, beta ≥1.0).
+
+**Open orders — re-verified live (`/v2/orders?status=open`, exactly 4 + SPY unencumbered):** FERG −7% HARD `ea91d0f9` 232.61 (qty 44, GTC); NUE −7% HARD `c3d34d16` 257.46 (qty 33, GTC); PG 10% TRAIL `272e2864` 160.416 (qty 65, GTC, hwm 178.24); RSG 10% TRAIL `135c200e` 231.111 (qty 44, GTC, hwm 256.79). SPY 60 unencumbered (no stop by design). **NOT flattened.**
+
+### 4-agent research fan-out (Perplexity sonar-pro; all 4 returned)
+
+**Market context — regime: RISK-OFF (moderate-to-high conviction) into a thin year-end tape.**
+- **Futures (pre-market):** ES −0.37%, NQ −0.38%, Dow −0.46% (point levels unconfirmed). Asia mixed (Nikkei +0.5%, HSI +1.0%, KOSPI −1.2% chip-drag — UNVERIFIED); Europe ~flat.
+- **★ Rates the key tell: 10Y 5.14% (+8.8bp = FRESH CYCLE HIGH), 2Y 4.91% (+6.7bp)** — the post-hawkish-minutes rate push is the dominant force, pressing valuations (esp. high-multiple/growth) and the rate-sensitive end of the book. DXY 107.06 (22-mo high vs euro), gold ~$3,570 (+1%).
+- **★ Oil shock: WTI ~$79.81 (+4.5%), Brent ~$87.98 (+4.3%)** on reports the US is weighing renewed strikes on Iran (UNVERIFIED geopolitical headline) — inflation-risk layer on top of the hawkish Fed. New US copper tariffs (+~9% copper, single-source).
+- **Fed:** funds 4.00–4.25% (Warsh); Dec 8–9 minutes (released 12/30) hawkish — "almost all" participants saw further hikes appropriate, inflation risks up-skewed; ~85% odds priced for a 25bp HIKE at Jan 26–27 2027 (VERIFIED multi-source).
+- **Data calendar (ET):** 8:30 AM — weekly initial jobless claims (the year's final US data release). Thin holiday liquidity amplifies noise — do NOT chase gaps.
+- **UNVERIFIED flags:** exact futures points, Iran-strike reports, copper +9%, DXY/gold/oil levels, Asia closes — all single-source; treat as indicative.
+
+**Portfolio watch — all 4 theses INTACT, zero sell signals.**
+- **FERG** (sev-2, the ONE watch item): no company-specific news/downgrade dated Dec 29–31; the −4.5% drawdown is drift/profit-taking in quiet trade + the rate backdrop, NOT a company event. Last analyst moves stale (Citi Buy Oct 27). **Closest-to-stop ~2.7% above hard 232.61** — with the 10Y breaking to 5.14% this is the position most exposed if rates keep pushing. If it breaks, LET the hard stop work; no pre-emptive action.
+- **NUE** (sev-3): no news 29–31; constructive tone supporting the raised-guide thesis (UBS $307→$309 Dec 21; BMO $295→$310, WF/MS Buy maintained Dec 18). Dec-17 Q4 EPS raise ($6.70–6.80) still the live catalyst. HOLD.
+- **PG** (sev-3, +17.4%): no company news; BofA Buy PT $190→$205 (Dec 18). Defensive cushion. HOLD.
+- **RSG** (sev-3, +15.2%): no fresh catalyst; UBS Hold PT $235→$255 (Dec 24) — a raise, not a cut. HOLD.
+- **SPY floor** (~45.3%, no stop by design): the index sleeve; ~−2.65% vs cost, tracks the benchmark through the drawdown by design.
+
+**Buy candidates — nothing clears 2-signal AND Conviction ≥70. No actionable buy.**
+- **GM** (autos, beta ~1.41) — **LEAD / NEAR-TRIGGER, still only 1 VERIFIED signal (~62).** #4 HSBC Hold→Buy PT $75→$105 (Dec 16) is the one verified signal; MS reiterated Buy/$112 (Dec 22) is a reiteration, not new. No new 2nd signal, no dated <30-day catalyst (earnings ~Jan 27 outside window). Negative flag: CFO Jacobson sold 75k sh @ $87.69 Dec 21 — but under a 10b5-1 plan adopted Aug → low signal value, not disqualifying. Entry ~$90.43, likely clean/non-extended. **Rate-INSENSITIVE cyclical** → the one lead name NOT hurt by the 10Y spike. **Do NOT buy on 1 signal; needs a VERIFIED 2nd (beat-and-raise or dated <30-day catalyst).**
+- **DELL** (tech hardware, beta ~1.51) — **NEW to bench / WATCH (~55).** Only a weak Zacks Hold→Strong Buy (Dec 30, algorithmic/low quality) + #3 AI-server secular. Entry $359.36, **1.6% BELOW 50-day = no confirmed uptrend** (fails #6). Last earnings Nov 24 (beat/raise unverified, stale). Non-defensive, qualifies on beta/sector; needs a real beat confirmation or a stronger upgrade. WATCH.
+- **JBL** (electronics mfg, beta ~1.37) — **PASS-chase.** Real #1 beat verified (Dec 16, EPS $4.96 vs $4.05, rev $12.55B vs $11.01B) but entry **+12.1% above 50-day = extended.** Revisit on a pullback toward the 50-day.
+- **AVGO** (semis, beta ~1.5) — **PASS-chase.** $393.69, **+15.3% above 50-day**; high-beta semi into a risk-off/rate-spike tape. Alert only on a 50-day pullback that holds.
+- **PANW** (cyber, beta ~1.1) — **PASS-chase.** ~$500, +26–28% above 50-day. Un-buyable entry.
+- **ORCL** (software, beta ~1.8) — **PASS.** $113.75, ~1.9% below 50-day (flat, no uptrend), 0 verified signals; wrong (high-multiple rate-sensitive) profile into a 10Y-at-5.14% tape anyway.
+
+**Sell candidates — NONE.** All four theses intact; no name at or near a sell trigger except FERG's macro/rate drift toward its 232.61 hard stop, which self-executes if hit. No +5% hard→trailing conversion due (FERG −4.49%, NUE −0.34% both far below their $262.63 / $290.68 convert lines). PG/RSG already trailing; floors unchanged.
+
+### Internal voices
+- **Research (Bull + Astra):** Astra silent (no proposals). Nothing clears 2 signals + ≥70. GM is the lead near-trigger (1 verified signal, clean entry, rate-insensitive — the right profile for a rate-spike day, but short the gate). DELL added as a new WATCH. AVGO/JBL/PANW chases; ORCL wrong profile. All 4 holdings intact; FERG the lone stop-proximity watch given the 10Y at 5.14%.
+- **Risk:** all stops resting (exactly 4 + SPY unencumbered); no −7% un-stopped name, no conversion due. Binary-macro-print near-veto is NOT in play (minutes already digested; jobless claims is not a binary rate print) — but the live 10Y spike + oil shock argue AGAINST initiating fresh beta into year-end thinness regardless. Daily loss cap will block all buys (incl. the SPY sweep) if the book turns down >3% intraday.
+- **Trader:** nothing to place (market closed; research routine). At the open: run the SPY same-day sweep (expect ~0 — cash excess ~$664 < 1 SPY share ~$727); hold the dry slot; do NOT chase into the risk-off gap. All three agree: disciplined no-action research morning; keep the open slot dry until a clean non-defensive gate-clearer appears.
+
+### Handoff → market-open (Thu 2026-12-31, 9:30 AM ET / 8:30 AM CT)
+- **★ FULL session today (Alpaca next_close 16:00 ET), NOT a half-day.** ★ **Fri Jan 1 CLOSED (New Year) — no routines Friday.** Next full week starts Mon Jan 4.
+- **★ Regime RISK-OFF: 10Y at a fresh cycle high 5.14%, oil +4-5% (Iran headline), hawkish Fed, thin year-end liquidity.** Do NOT chase gaps or initiate fresh rate-sensitive/high-beta beta into strength.
+- **★ STANDING ACTION — SPY same-day sweep** (carried forward verbatim): if the open run has no qualifying stock buy AND cash > $10k cushion AND loss cap not hit, run `spy_floor.py` and place the SPY order it prints (no stop, not a weekly buy). Currently expect ~0 (excess ~$664 < 1 SPY share ~$727).
+- **★ GM = lead 1-signal watch** (rate-insensitive cyclical — the right profile for today). Buy ONLY on a VERIFIED 2nd fundamental signal AND clean entry AND Conviction ≥70. CFO 10b5-1 sale is low-signal, not disqualifying.
+- **★ DELL = new WATCH** (beta ~1.51, non-def): needs a verified beat/raise or a real upgrade AND to reclaim its 50-day before it's buyable.
+- **★ FERG closest-to-stop** (~2.7% above hard 232.61) — macro/rate, thesis intact; with 10Y at 5.14% it's the most exposed. If it breaks, LET the hard stop work — do not pre-empt.
+- **★ Re-verify exactly 4 open orders (FERG/NUE hard, PG/RSG trailing) + SPY 60 unencumbered.** Do NOT flatten.
+- **★ One open conviction slot; next buy must clear 2-signal / ≥70 gate AND be non-defensive (beta ≥1.0)** (at the 2-defensive cap). Weekly buys 1/3.
+- **Daily loss cap** blocks ALL new buys (incl. SPY sweep) if the book turns down >3% intraday.
+
+---
+
 ## 2026-12-30 — market-close (Wed; NO trades — broad risk-off day, hawkish FOMC minutes landed 2pm; book −0.85% ≈ SPY −0.90%, essentially EVEN on the day, still AHEAD on the week)
 
 **Clock gate.** `market_clock.py --slot market-close --wait` → **DUE** (America/New_York 16:02 EST, ~2 min after the 4:00 PM ET bell; winter cron `0 21 * * 1-5`, fired 21:02 UTC — the correct winter ring, NOT an early summer `0 20` alarm), `wait_seconds`=0, exit 0. `/v2/clock` → **is_open=false** (bell rung at 16:00 ET; next_close 2026-12-31T16:00−05:00, next_open 2026-12-31T09:30−05:00). Re-ran `--clock-is-open false --next-close 2026-12-31T16:00−05:00` → **DUE** ("The bell has rung or there is no session. The scorecard can run."), exit 0. Prior claims today were pre-market + market-open + midday; no prior market-close claim for 2026-12-30. Slot **CLAIMED** (`--claim --owner market-close`, 2026-12-30, 21:02 UTC); claim pushed HEAD:main BEFORE the scorecard. Secrets: 4 required keys non-empty; EQUIBLES empty → skip. Inbox **no Pending**; Astra **no proposals**. No connector/removed-tool dependency (Alpaca curl + python + Perplexity + git only).

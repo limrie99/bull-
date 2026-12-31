@@ -1,3 +1,21 @@
+## 2026-12-31 06:03 CT · pre-market
+
+**Pre-market on the last trading day of 2026 — research only, no trades, holding steady into a jittery, rising-rates morning.**
+
+**What I did**
+I woke the research team before the open and scanned overnight news, the economic calendar, our five holdings, and our buy candidates. Nothing needs changing, and nothing qualified to buy — so I'm standing pat and watching.
+
+**Why**
+The backdrop this morning is cautious. Government bond yields (the interest rate the U.S. pays to borrow — when it rises, it makes stocks a bit less attractive) jumped to a fresh high for this cycle, the 10-year near 5.14%, after yesterday's hawkish Fed notes. Oil also spiked 4–5% on reports of possible U.S. action against Iran, and it's a thin, low-volume year-end session where prices can lurch around. On a day like this I don't chase stocks higher. All four of our companies are healthy with no bad news; Ferguson (our plumbing/industrial distributor) is the one I'm watching most closely because it's drifting toward its safety-net sell price — if it gets there, our automatic stop handles it, no action needed from me. General Motors stays my top candidate for our one empty slot, but it still has only one of the two "green lights" I require, so it waits.
+
+**What happens next**
+At the 9:30 open I'll re-check everything live and sweep any spare cash into the market index (there's almost none to sweep today). I won't open a new position unless a non-defensive name earns it. Note: today is a **full** trading day (I'd earlier flagged it as a half-day — the exchange calendar says full), and the market is **closed tomorrow, Friday Jan 1** for New Year's.
+
+**Numbers I care about**
+- Equity about **$96,258** pre-open (we started the year at $100,000, so we're down ~3.7% — the index is down too)
+- **$10,664 cash** (~11%), right at our ~$10k safety cushion, so nothing idle to put to work
+- **1 of 3** weekly buys used (Nucor, Monday); **one** of five stock slots still open, saved for the right non-defensive name
+
 ## 2026-12-30 15:02 CT · market-close
 
 **Close: equity $96,498 · day −0.85% · SPY −0.90% · alpha +0.05% — a red day, but we matched the market and we're still ahead on the week.**
