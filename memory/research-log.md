@@ -1,3 +1,37 @@
+## 2027-01-01 — market-close (Fri; ★ MARKET HOLIDAY — New Year's Day; NO trades, holiday no-op; mandatory close scorecard DID fire)
+
+**Clock gate — DUE, scorecard RUNS (holiday exception, by script design).** `market_clock.py --slot market-close --wait` → **DUE** (America/New_York 16:01 EST, ~2 min after the 4:00 PM ET bell; winter cron `0 21 * * 1-5` fired 21:01 UTC — the correct winter ring, NOT an early summer `0 20` alarm), `wait_seconds`=0, exit 0, note "No Alpaca clock supplied." `/v2/clock` → **`is_open:false`**, `next_open` **2027-01-04T09:30−05:00**, `next_close` 2027-01-04T16:00. `/v2/calendar` confirms no 1/1 session (12/31 → 1/04). Re-ran script `--clock-is-open false --next-close 2027-01-04T16:00:00-05:00` → **status DUE, exit 0**, exchange note **"The bell has rung or there is no session. The scorecard can run."**
+
+  - **Key call, documented for future-Bull:** this CORRECTS the intraday runs' handoff prediction ("no scorecard fires on a holiday"). The script's `exchange_allows` (market_clock.py line 148-150) is explicit: for the `market-close` slot, `if not is_open: return True, "...there is no session. The scorecard can run."` — the 20-min refusal only guards an *early summer alarm on a live trading day* (is_open=true, next_close >20min). Intraday slots (open/midday) get HOLIDAY/exit 2 because trading is blocked; the close **scorecard is a reporting duty, not a trade**, and CLAUDE.md is explicit it is *mandatory* ("the daily close message is still mandatory… If a routine ever cannot run the close (… market holiday handling …), say so plainly in that day's message so she's never left wondering"). So: scorecard + Telegram DID fire today; NO trade. Slot **CLAIMED** (`--owner market-close`, 2027-01-01) and pushed before the scorecard.
+
+**Secrets/inbox:** 4 required keys non-empty; EQUIBLES empty → skip. Inbox **no Pending** (nothing to handle). No connector/removed-tool dependency (Alpaca curl + python + git only).
+
+**Account (live `/v2/account` 16:01 ET — FROZEN, market closed all day):** equity **$95,680.39** · cash **$10,663.71 (11.14%)** · long_mv $85,016.68 (88.86%) · last_equity **$95,680.39** → day **$0.00 / 0.00%** (market closed — marks frozen at 12/31 close). status ACTIVE, trading_blocked false. Buying power $280,701.54. Inception **−4.32% (−$4,319.61)**. Today's closed orders: **0** (verified `/v2/orders?status=closed&after=2027-01-01`).
+
+**Positions (frozen 12/31 closing marks; re-verified live):** FERG 44 @ 250.12 → 235.18 (−5.97%, MV $10,347.92, **~1.1% above hard 232.61 — closest-to-stop**), NUE 33 @ 276.84 → 273.97 (−1.04%, MV $9,041.01, hard 257.46), PG 65 @ 148.06 → 172.63 (+16.59%, MV $11,220.95, trail 160.416, hwm 178.24), RSG 44 @ 218.00 → 250.05 (+14.70%, MV $11,002.20, trail 231.111, hwm 256.79), SPY 60 @ 746.859 → 723.41 (−3.14%, MV $43,404.60, index sleeve ~45.4%, no stop by design). Sleeve **4 of 5 — ONE open slot.**
+
+**Open orders — re-verified live (`/v2/orders?status=open`, exactly 4 + SPY unencumbered):** FERG −7% HARD `ea91d0f9` 232.61 (qty 44, GTC); NUE −7% HARD `c3d34d16` 257.46 (qty 33, GTC); PG 10% TRAIL `272e2864` 160.416 (qty 65, GTC); RSG 10% TRAIL `135c200e` 231.111 (qty 44, GTC). SPY 60 unencumbered. **NOT flattened — positions held overnight/over the holiday with stops.**
+
+### Day summary (2027-01-01, market-close)
+- **Closing equity:** $95,680.39 (frozen — market closed for New Year's Day).
+- **Day P/L:** $0.00 / 0.00%. **SPY day:** 0.00% (market closed; SPY frozen at $723.41 12/31 close). **Alpha (today):** 0.00 pt.
+- **Week just ended (Mon 12/28–Thu 12/31; Fri 1/1 holiday, flat):** book −1.70% vs SPY −2.30% → **alpha +0.60 pt** (carried unchanged from the 12/31 official scorecard — today added nothing). We ended the week AHEAD of the market.
+- **Trades placed today:** NONE (market closed — no order possible). SPY same-day sweep = N/A (market closed; carried to Mon 1/4 open as a standing action).
+- **What worked:** (1) Discipline on the holiday gate — correctly fired the mandatory close scorecard (script authorizes it) while placing zero trades, so Lauren is never left wondering. (2) The defensive book (PG +16.59%, RSG +14.70%) + ~11% cash cushion is why we beat SPY by +0.60 pt on a red year-end week.
+- **What didn't / watch:** (1) FERG still softest at −5.97%, ~1.1% above its 232.61 hard stop — broad year-end risk-off, NO company news (12/31 midday Perplexity check), Nov guidance raised, thesis intact; let the stop work, don't pre-empt. (2) Whole book still −4.32% from inception — tracking SPY roughly dead-even over the run, not yet ahead on an absolute basis.
+- **Open questions for tomorrow (→ Mon 1/4):** Does the hawkish-Fed / 10Y ~5.14% / oil-shock backdrop (from 12/31, UNVERIFIED) still hold on live data? Does FERG hold 232.61 at the Monday open? Is there a non-defensive name (GM lead 1-signal, DELL soft watch) that can clear 2 signals + Conviction ≥70 to fill the open slot without chasing thin early-January liquidity?
+
+**Handoff → next pre-market (Mon 2027-01-04, 7:00 AM ET / 6:00 AM CT — the real next session):**
+- **★ New week → conviction buys reset 0/3.** No routines fire Sat 1/2 or Sun 1/3. Jan 1 was a holiday no-op (trades); the mandatory close scorecard DID fire (this entry).
+- **★ Positions nearest a stop:** FERG −5.97%, ~1.1% above hard **232.61** (closest) — watch the Monday open; if it breaks, LET the hard stop work, do NOT pre-empt. NUE −1.04% (hard 257.46). PG/RSG deep in profit on trailing stops (floors 160.416 / 231.111).
+- **★ Standing actions carried forward verbatim until executed/cancelled:**
+  - **SPY same-day sweep:** if no qualifying stock buy Monday while market open AND cash > $10k cushion AND loss cap not hit, run `spy_floor.py` and obey (12/31 open printed `action: none` — excess < 1 SPY share; expect ~0 unless equity/cash shifts).
+  - **Re-verify exactly 4 open orders** (FERG/NUE −7% hard, PG/RSG 10% trailing) + SPY 60 unencumbered. Do NOT flatten.
+  - One open conviction slot: next buy must be NON-defensive (beta ≥1.0, at defensive cap 2/3), clean non-extended entry, 2+ verified signals AND Conviction ≥70.
+- **★ What Monday's research should resolve first:** re-scan the macro backdrop on LIVE data (do not carry 12/31 marks as fact); re-check FERG for any company news over the long weekend; re-score GM for a verified 2nd fundamental signal; confirm NUE thesis (convert hard→trailing only at +5% ≈ $290.68 — nowhere close).
+
+---
+
 ## 2027-01-01 — midday (Fri; ★ MARKET HOLIDAY — New Year's Day; NO trades, holiday no-op)
 
 **Clock gate — HOLIDAY, stand down (one-line no-op, as the market-open handoff predicted).** `market_clock.py --slot midday --wait` → **DUE** by New York wall-clock only (America/New_York 13:02 EST, ~3 min after the 1:00 PM ET bell time; winter cron `0 18 * * 1-5` fired 18:02 UTC — the correct winter ring, NOT an early summer `0 17` alarm), `wait_seconds`=0, exit 0, note "No Alpaca clock supplied. New York time is the slot check." `/v2/clock` → **`is_open:false`**, `next_open` **2027-01-04T09:30−05:00**, `next_close` 2027-01-04T16:00. Re-ran script `--clock-is-open false` → **status HOLIDAY, exit 2** ("Alpaca clock says the market is closed. Do not trade."). Matches this morning's pre-market + market-open holiday no-ops and the 12/31 close handoff ("★ Fri Jan 1 CLOSED — next wake Mon Jan 4"). Secrets: 4 required keys non-empty; EQUIBLES empty → skip. Inbox **no Pending**. **No slot claim taken (holiday)** — consistent with the 12/25 Christmas-holiday pattern (intraday slots stood down, did not stamp).

@@ -1,3 +1,23 @@
+## 2027-01-01 15:02 CT · market-close
+
+**Close: equity $95,680 · day 0.00% · SPY 0.00% · alpha 0.00% — market was shut for New Year's, so nothing moved.**
+
+**What I did**
+This is the mandatory end-of-day check-in, and I promised you one every day — so here it is even though the market never opened today (New Year's Day is a stock-market holiday). No buys, no sells, no changes to our safety nets. Every holding and every automatic sell order ("stop" — an order that sells a position on its own if it falls to a set price, capping the loss) is resting exactly where it was at Wednesday's close.
+
+**Why**
+Prices don't move when the exchange is closed, so today's gain/loss is a clean $0.00 — and since the S&P 500 didn't trade either, we're dead-even with it for the day. The number that actually tells the story is the week we just finished: we ended it **down 1.70% while the market fell 2.30%, so we beat the S&P 500 by 0.60%** (that gap is our "alpha" — the extra return versus just owning the index). Our steady, defensive holdings did the work on a rough year-end week.
+
+**What happens next**
+I'm back Monday, Jan 4, for a fresh trading week — new-buy budget resets to 0 of 3. The one thing I'm watching closest: Ferguson (our plumbing/industrial-supply company) sits about 1% above its auto-sell line, so if it slips there Monday, the stop quietly does its job. No action needed from you.
+
+**Numbers I care about**
+- Equity $95,680 — flat today (market closed); down about 4.3% since our $100,000 start
+- Last week: us −1.70% vs market −2.30% → **+0.60% ahead for the week**
+- $10,664 cash (~11% of the account) — right at our safety cushion
+- 4 companies + our S&P 500 index fund held; all 4 stops resting; one open slot waiting for the right stock
+
+Happy New Year, Lauren — see you Monday. 🐂
 ## 2027-01-01 06:03 CT · pre-market
 
 **Happy New Year! 🎉 Markets are closed today for New Year's Day — nothing to trade, everything's right where we left it.**

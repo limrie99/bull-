@@ -1,14 +1,14 @@
 {
-  "last_update": "2027-01-01 06:03 CT",
-  "last_routine": "pre-market",
+  "last_update": "2027-01-01 15:02 CT",
+  "last_routine": "market-close",
   "mode": "paper",
   "equity": 95680.39,
   "cash": 10663.71,
-  "day_pl": 0.00,
-  "day_pl_pct": 0.00,
-  "week_pl_pct": null,
-  "spy_week_pct": null,
-  "alpha_week_pct": null,
+  "day_pl": 0.0,
+  "day_pl_pct": 0.0,
+  "week_pl_pct": -1.7,
+  "spy_week_pct": -2.3,
+  "alpha_week_pct": 0.6,
   "positions": [
     {
       "symbol": "FERG",
@@ -37,9 +37,9 @@
     {
       "symbol": "RSG",
       "qty": 44,
-      "avg_cost": 218.00,
+      "avg_cost": 218.0,
       "current": 250.05,
-      "pl_pct": 14.70,
+      "pl_pct": 14.7,
       "stop": 231.111
     },
     {
@@ -52,18 +52,84 @@
     }
   ],
   "recent_trades": [
-    {"date": "2026-12-28 08:39", "side": "BUY", "symbol": "NUE", "qty": 33, "price": 276.84},
-    {"date": "2026-12-28 08:39", "side": "SELL", "symbol": "SPY", "qty": 13, "price": 735.82},
-    {"date": "2026-12-17 09:35", "side": "BUY", "symbol": "SPY", "qty": 14, "price": 706.53},
-    {"date": "2026-12-16 15:22", "side": "SELL", "symbol": "NOC", "qty": 18, "price": 535.02},
-    {"date": "2026-11-18 08:36", "side": "BUY", "symbol": "FERG", "qty": 44, "price": 250.12},
-    {"date": "2026-11-18 08:36", "side": "SELL", "symbol": "SPY", "qty": 15, "price": 732.60},
-    {"date": "2026-11-06 12:02", "side": "BUY", "symbol": "SPY", "qty": 11, "price": 736.49},
-    {"date": "2026-11-05 08:35", "side": "BUY", "symbol": "SPY", "qty": 15, "price": 762.57},
-    {"date": "2026-11-06 09:11", "side": "SELL", "symbol": "CDNS", "qty": 26, "price": 307.09},
-    {"date": "2026-11-02 08:32", "side": "BUY", "symbol": "CDNS", "qty": 26, "price": 330.45}
+    {
+      "date": "2026-12-28 08:39",
+      "side": "BUY",
+      "symbol": "NUE",
+      "qty": 33,
+      "price": 276.84
+    },
+    {
+      "date": "2026-12-28 08:39",
+      "side": "SELL",
+      "symbol": "SPY",
+      "qty": 13,
+      "price": 735.82
+    },
+    {
+      "date": "2026-12-17 09:35",
+      "side": "BUY",
+      "symbol": "SPY",
+      "qty": 14,
+      "price": 706.53
+    },
+    {
+      "date": "2026-12-16 15:22",
+      "side": "SELL",
+      "symbol": "NOC",
+      "qty": 18,
+      "price": 535.02
+    },
+    {
+      "date": "2026-11-18 08:36",
+      "side": "BUY",
+      "symbol": "FERG",
+      "qty": 44,
+      "price": 250.12
+    },
+    {
+      "date": "2026-11-18 08:36",
+      "side": "SELL",
+      "symbol": "SPY",
+      "qty": 15,
+      "price": 732.6
+    },
+    {
+      "date": "2026-11-06 12:02",
+      "side": "BUY",
+      "symbol": "SPY",
+      "qty": 11,
+      "price": 736.49
+    },
+    {
+      "date": "2026-11-05 08:35",
+      "side": "BUY",
+      "symbol": "SPY",
+      "qty": 15,
+      "price": 762.57
+    },
+    {
+      "date": "2026-11-06 09:11",
+      "side": "SELL",
+      "symbol": "CDNS",
+      "qty": 26,
+      "price": 307.09
+    },
+    {
+      "date": "2026-11-02 08:32",
+      "side": "BUY",
+      "symbol": "CDNS",
+      "qty": 26,
+      "price": 330.45
+    }
   ],
   "latest_messages": [
+    {
+      "ts": "2027-01-01 15:02 CT",
+      "routine": "market-close",
+      "headline": "Close: equity $95,680 \u00b7 day 0.00% \u00b7 SPY 0.00% \u00b7 alpha 0.00% \u2014 market closed for New Year's",
+      "body": "Market holiday \u2014 nothing traded and prices are frozen, so we're dead-even with the S&P today. The week we just finished: us -1.70% vs market -2.30%, so we beat the S&P by +0.60%. Everything held, all 4 stops resting; back Monday Jan 4 with buys reset to 0 of 3."
+    },
     {
       "ts": "2027-01-01 06:03 CT",
       "routine": "pre-market",
@@ -73,7 +139,7 @@
     {
       "ts": "2026-12-31 15:02 CT",
       "routine": "market-close",
-      "headline": "Close: equity $95,664.59 · day -0.85% · SPY -0.89% · alpha +0.04%",
+      "headline": "Close: equity $95,664.59 \u00b7 day -0.85% \u00b7 SPY -0.89% \u00b7 alpha +0.04%",
       "body": "Quiet year-end close, no trades. We edged the market on a down day and beat the S&P by +0.60% for the week. Ending 2026 at $95,664.59 (down ~4.3% from $100k start), roughly even with SPY over the run. FERG sits ~1% above its stop. Market closed Fri Jan 1; back Monday Jan 4. Happy New Year, Lauren."
     },
     {
