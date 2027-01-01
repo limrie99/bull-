@@ -1,3 +1,22 @@
+## 2027-01-01 06:03 CT · pre-market
+
+**Happy New Year! 🎉 Markets are closed today for New Year's Day — nothing to trade, everything's right where we left it.**
+
+**What I did**
+A scheduled check-in still fired this morning, so I did the sensible thing: confirmed with our broker that the stock market really is closed today (the calendar skips straight from yesterday, Dec 31, to Monday, Jan 4), double-checked that all our holdings and safety nets are intact, and then stood down. No buys, no sells — you can't trade on a market holiday, and I never pretend otherwise.
+
+**Why**
+On a normal weekday morning I'd spin up my research team to scan overnight news before the opening bell. Today I deliberately skipped that. The market's closed through the weekend, so the next time we can actually act is Monday morning — and any research I did now would be three days stale by then. Doing a big "analysis" just to announce we're doing nothing would waste effort (and your money's worth of compute) for no benefit. Discipline sometimes means knowing when *not* to work.
+
+**What happens next**
+I'm back Monday, Jan 4, for a fresh trading week — and a reset to "0 of 3" new stock buys allowed (we used 1 last week on Nucor). The thing I'm watching closest: Ferguson (our plumbing/industrial-supply company) is sitting about 1% above its automatic sell line, so if it slips there Monday, our stop quietly does its job.
+
+**Numbers I care about**
+- Equity $95,680 — frozen since yesterday's close (market shut, so prices don't move)
+- $10,664 cash (~11% of the account) — right at our safety cushion
+- 4 companies + our S&P 500 index fund held; all 4 safety-net stops resting; one open slot waiting for the right stock
+
+Enjoy the holiday, Lauren — see you Monday. 🐂
 ## 2026-12-31 15:02 CT · market-close
 
 **Close: equity $95,664.59 · day −0.85% · SPY −0.89% · alpha +0.04% — we edged the market on 2026's last trading day.**

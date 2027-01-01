@@ -1,14 +1,14 @@
 {
-  "last_update": "2026-12-31 15:02 CT",
-  "last_routine": "market-close",
+  "last_update": "2027-01-01 06:03 CT",
+  "last_routine": "pre-market",
   "mode": "paper",
-  "equity": 95664.59,
+  "equity": 95680.39,
   "cash": 10663.71,
-  "day_pl": -817.56,
-  "day_pl_pct": -0.85,
-  "week_pl_pct": -1.70,
-  "spy_week_pct": -2.30,
-  "alpha_week_pct": 0.60,
+  "day_pl": 0.00,
+  "day_pl_pct": 0.00,
+  "week_pl_pct": null,
+  "spy_week_pct": null,
+  "alpha_week_pct": null,
   "positions": [
     {
       "symbol": "FERG",
@@ -30,8 +30,8 @@
       "symbol": "PG",
       "qty": 65,
       "avg_cost": 148.06,
-      "current": 172.59,
-      "pl_pct": 16.57,
+      "current": 172.63,
+      "pl_pct": 16.59,
       "stop": 160.416
     },
     {
@@ -46,8 +46,8 @@
       "symbol": "SPY",
       "qty": 60,
       "avg_cost": 746.859,
-      "current": 723.19,
-      "pl_pct": -3.17,
+      "current": 723.41,
+      "pl_pct": -3.14,
       "stop": null
     }
   ],
@@ -64,6 +64,12 @@
     {"date": "2026-11-02 08:32", "side": "BUY", "symbol": "CDNS", "qty": 26, "price": 330.45}
   ],
   "latest_messages": [
+    {
+      "ts": "2027-01-01 06:03 CT",
+      "routine": "pre-market",
+      "headline": "Happy New Year! Markets closed for the holiday - nothing to trade",
+      "body": "New Year's Day is a market holiday, so no buys or sells are possible. Confirmed the calendar (next session Mon Jan 4), checked all holdings and safety nets are intact, and stood down. Skipped the usual research scan on purpose - it'd be stale by Monday. Everything frozen at yesterday's close; back Monday with buys reset to 0 of 3."
+    },
     {
       "ts": "2026-12-31 15:02 CT",
       "routine": "market-close",
@@ -87,12 +93,6 @@
       "routine": "market-close",
       "headline": "Close: steady day, held the book",
       "body": "Quiet close, no trades. Positions held with stops; defensive sleeve tracking."
-    },
-    {
-      "ts": "2026-12-28 15:02 CT",
-      "routine": "market-close",
-      "headline": "Bought Nucor (NUE) - a steel maker - this week's first buy",
-      "body": "Opened a Nucor position (33 shares) funded by a small SPY trim, with a -7% safety-net stop. Raised Q4 outlook + onshoring demand. 1 of 3 buys used."
     }
   ]
 }
