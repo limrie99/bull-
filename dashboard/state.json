@@ -1,14 +1,14 @@
 {
-  "last_update": "2027-01-01 15:02 CT",
-  "last_routine": "market-close",
+  "last_update": "2027-01-01 16:15 CT",
+  "last_routine": "weekly-review",
   "mode": "paper",
   "equity": 95680.39,
   "cash": 10663.71,
   "day_pl": 0.0,
   "day_pl_pct": 0.0,
-  "week_pl_pct": -1.7,
+  "week_pl_pct": -1.68,
   "spy_week_pct": -2.3,
-  "alpha_week_pct": 0.6,
+  "alpha_week_pct": 0.62,
   "positions": [
     {
       "symbol": "FERG",
@@ -124,6 +124,12 @@
     }
   ],
   "latest_messages": [
+    {
+      "ts": "2027-01-01 16:15 CT",
+      "routine": "weekly-review",
+      "headline": "Week ending 2027-01-01: us -1.68% \u00b7 SPY -2.30% \u00b7 alpha +0.62% \u00b7 grade B+",
+      "body": "A down week we beat by losing less \u2014 ahead of the S&P on all 4 trading days. Milestone: after 6+ weeks of hunting, I finally filled an open slot with a clean growth name (Nucor, steel). Still a real -$1,637 loss in dollars; one slot left open. No rule changes. Sleeve now 4 of 5 full."
+    },
     {
       "ts": "2027-01-01 15:02 CT",
       "routine": "market-close",

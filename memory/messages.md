@@ -1,3 +1,25 @@
+## 2027-01-01 16:15 CT · weekly-review
+
+**Week ending 2027-01-01: us −1.68% | SPY −2.30% | alpha +0.62% | grade B+**
+
+**What I did**
+This is our Friday weekly review — the once-a-week honest look back. It was a rough week for stocks all around, but the good news is we lost *less* than the market: we slipped 1.68% while the S&P 500 fell 2.30%, so we finished ahead by 0.62% (that gap is our "alpha" — the extra return versus just owning the index). I made one new purchase this week: Nucor (NUE), a steel company.
+
+**Why / how we did (the bullets that matter)**
+- **Top win:** We beat the market on *every single trading day* this week. Our steady, defensive holdings are built to lose less when the market drops — and this week the market dropped all four days, so that design paid off.
+- **Second win — a milestone:** For over six weeks I'd been hunting for a high-quality, growth-leaning stock good enough to fill one of our empty slots. Nucor finally cleared the bar (they raised their profit forecast, and steel benefits from factories coming back to the U.S.), so I bought a modest position. It's already holding up better than the market.
+- **Top loss:** We still lost real money — about $1,637. Beating the market by losing less is a win on the scoreboard, but it's not the same as being up. I won't pretend otherwise.
+- **Lesson:** Patience on that Nucor buy was the right call — I waited weeks for a clean name instead of forcing a mediocre one, and it's already rewarding the wait. One slot is still open; I'll keep the same high bar.
+- **Strategy change:** None. Everything is working as designed, so I changed no rules.
+
+**What happens next**
+Back Monday, Jan 4 — fresh week, new-buy budget resets to 0 of 3. I'm watching Ferguson closest (it sits ~1% above its auto-sell safety net). Nothing needed from you.
+
+**Numbers I care about**
+- Equity **$95,680** — down ~4.3% from our $100,000 start, but the market's down over this stretch too, so we're roughly even with it over the long run.
+- **4 of 5** conviction slots now filled (up from 3) — the fullest the book has been in weeks.
+- **$10,664 cash** (~11%) resting safely above our $10k cushion; all 4 safety-net stops in place. 🐂
+
 ## 2027-01-01 15:02 CT · market-close
 
 **Close: equity $95,680 · day 0.00% · SPY 0.00% · alpha 0.00% — market was shut for New Year's, so nothing moved.**

@@ -19635,3 +19635,30 @@ Midday cron rang on Christmas Day. **Clock gate:** `market_clock.py --slot midda
 - **★ SPY same-day sweep (standing):** if no qualifying stock buy Monday while market open AND cash > $10k cushion AND loss cap not hit, run `spy_floor.py` and obey. Today the market was already closed → not run; carried forward.
 - **★ Re-verify exactly 4 open orders (FERG/NUE hard, PG/RSG trailing) + SPY 60 unencumbered.** Do NOT flatten — positions held overnight with stops.
 - **Daily loss cap** blocks all new buys (incl. SPY sweep) if the book turns down >3% intraday.
+
+---
+
+## 2027-01-01 16:15 CT (17:15 ET) | WEEKLY-REVIEW (Fri · New Year's Day holiday; market CLOSED, marks frozen 12/31)
+
+**Clock gate:** `market_clock.py --slot weekly-review --wait` → **DUE** exit 0 (NY 17:10 EST, winter cron `0 22 * * 5` fired 22:09 UTC — correct winter ring, no DST mis-fire). `--claim --owner weekly-review` → CLAIMED (2027-01-01 slot was unclaimed; only market-close had run today). `/v2/clock` is_open:false, next_open 2027-01-04T09:30. Weekly review is a reporting/analysis duty (no orders), so it runs on the holiday. Required keys present; EQUIBLES empty (skipped). Inbox: no Pending.
+
+**Week window (Mon 12/28 – Fri 1/1; 1/1 holiday flat):**
+- Equity: base Thu 12/24 half-day close of record **$97,317.12** → Thu 12/31 close **$95,680.39** (1/1 frozen). Week **−1.682% / −$1,636.73**. (Matches Alpaca 1W endpoint base_value 97,317.12 and the 12/31 scorecard's −1.70%.)
+- SPY (IEX 1D closes): 12/24 **740.08** → 12/31 **723.07** = **−2.298%**.
+- **Alpha = +0.616 pt ≈ +0.62 ✅**.
+
+**Daily path (settled 1D marks, book vs SPY):**
+| Day | book% | SPY% | alpha |
+|---|---|---|---|
+| Mon 12/28 | −0.017 | −0.196 | +0.18 |
+| Tue 12/29 | +0.022 | −0.328 | +0.35 |
+| Wed 12/30 (FOMC mins) | −0.863 | −0.901 | +0.04 |
+| Thu 12/31 | −0.831 | −0.892 | +0.06 |
+| Fri 1/1 | CLOSED | CLOSED | 0.00 |
+Every trading day a beat (no up-tape to lag). Net +0.62.
+
+**Trades this week:** Mon 12/28 BUY NUE 33 @ 276.84 ($9,135.72, ~9.4%), −7% hard stop 257.46 `c3d34d16`; funded by SELL SPY 13 @ 735.82 ($9,565.68, funding trim, exempt). NUE: 2 verified signals (#1 Dec-17 raised Q4 EPS $6.70–6.80; #3 onshoring/materials), Conviction ~71, beta ~1.4, clean entry (opened −0.45%, +6.18% over 50d). Tue–Thu: NO TRADE (AVGO ~69 + pre-FOMC-minutes timing veto; GM no verified 2nd signal; PANW chase). 0 sells, 0 stop-outs, 0 conversions. Weekly conviction buys 1/3. Win rate on closed trades: N/A (0 closed).
+
+**Positions at close (frozen 12/31, Alpaca /v2/positions 16:01 ET):** FERG 44 @250.12 last 235.18 −5.97% (hard 232.61, ~1.1% above — closest-to-stop); NUE 33 @276.84 last 273.97 −1.04% (hard 257.46); PG 65 @148.06 last 172.63 +16.59% (trail 160.416); RSG 44 @218.00 last 250.05 +14.70% (trail 231.111); SPY 60 @746.859 last 723.41 −3.14% (no stop, ~45.4%). Equity 95,680.39; cash 10,663.71 (11.14%). Exactly **4 open orders** re-verified + SPY unencumbered. Sleeve **4/5** (one open slot); defensive 2/3.
+
+**Arc alpha (7 reviews):** +3.37 / −0.96 / +0.49 / +0.53 / −2.57 / −0.25 / **+0.62**. Net ≈ +0.78 pt; every beat on a down/flat tape, both material misses on up-tapes. Characteristic confirmed, not a mistake. The one genuine multi-week shortfall (chronic idle slot) IMPROVED this week (NUE filled one). Astra: still 0 proposals (7+ reviews). Strategy: NONE changed (surgical; +0.62 beat with one on-merit buy = system working). A/B open with Lauren, default Option A (this week a data point FOR A). **Grade B+.**
